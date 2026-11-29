@@ -1,251 +1,317 @@
 {
-  "generatedAt": "2026-11-29T02:13:41.291914Z",
+  "generatedAt": "2026-11-29T10:38:19.437089Z",
   "items": [
     {
-      "title": "동해에 1.2GW AI 데이터센터 첫 삽…2029년 가동 목표",
-      "summary": "동해에 1.2GW 규모의 AI 데이터센터가 첫 삽을 뜨며 2029년 가동을 목표로 추진된다.",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976705&pWise=main&pWiseMain=A2",
-      "source": "대한민국 정책브리핑",
+      "title": "AI와 공존하기, 시간은 없는데 갈 길은 멀다",
+      "summary": "AI와 공존하기 위한 시간은 부족하지만 갈 길은 아직 멀다는 의견이 제기됐다.",
+      "url": "https://www.hani.co.kr/arti/opinion/column/1289642.html",
+      "source": "한겨레",
       "country": "한국",
       "category": "AI",
-      "publishedAt": "2026-11-29T02:00:09Z",
-      "storyKey": "동해에12gwai데이터센터첫삽2029년가동목표",
+      "publishedAt": "2026-11-29T10:31:00Z",
+      "storyKey": "ai와공존하기시간은없는데갈길은멀다세상읽기",
       "isNew": true
     },
     {
-      "title": "St. Cloud State 여자 하키팀, Vermont와의 시리즈 최종전에서 패배",
-      "summary": "11위 St. Cloud State 여자 하키팀이 (RV) Vermont와의 시리즈 최종전에서 패배했다.",
-      "url": "https://scsuhuskies.com/news/2026/11/28/womens-hockey-no-11-st-cloud-state-womens-hockey-falls-in-series-finale-at-rv-vermont",
-      "source": "St. Cloud State University Athletics",
+      "title": "미국이 오픈소스 AI로 중국을 이기는 법에 대한 리플렉션 AI CEO의 견해",
+      "summary": "리플렉션 AI의 CEO가 미국이 오픈소스 인공지능 분야에서 중국을 앞서기 위한 전략을 밝혔다.",
+      "url": "https://www.fastcompany.com/91648657/reflection-ais-ceo-on-how-america-can-beat-china-at-open-source-ai",
+      "source": "Fast Company",
       "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-11-29T01:40:02Z",
-      "storyKey": "no11stcloudstatewomenshockeyfallsinseriesfinaleatrvvermont",
+      "category": "AI",
+      "publishedAt": "2026-11-29T10:30:14Z",
+      "storyKey": "reflectionaisceoonhowamericacanbeatchinaatopensourceai",
       "isNew": true
     },
     {
-      "title": "안성시, 사회연대경제 발전 이끈다...“초협력 거버넌스 구축 앞장”",
-      "summary": "안성시가 초협력 거버넌스 구축에 앞장서며 사회연대경제 발전을 이끈다.",
-      "url": "https://www.sankyungilbo.com/news/articleView.html?idxno=541475",
-      "source": "산경일보",
+      "title": "경상북도교육청 인공지능교육관 의성에 문 열어",
+      "summary": "경상북도교육청 인공지능교육관이 의성 지역에 새롭게 문을 열었다.",
+      "url": "https://www.culturegb.com/news/view.php?idx=2676",
+      "source": "www.culturegb.com",
       "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-11-29T01:31:30Z",
-      "storyKey": "안성시사회연대경제발전이끈다초협력거버넌스구축앞장",
+      "category": "AI",
+      "publishedAt": "2026-11-29T10:30:00Z",
+      "storyKey": "경상북도교육청인공지능교육관의성에문열어",
       "isNew": true
     },
     {
-      "title": "카리나, 한 줌 허리에 반전 볼륨 산타걸 변신…뼈말라 저리가라",
-      "summary": "에스파의 카리나와 닝닝이 산타걸로 변신해 볼륨감 넘치는 몸매와 세련된 단발 스타일링을 선보였다.",
-      "url": "https://www.chosun.com/entertainments/celebrity/2026/11/29/GMYDAZJWHEZDGZTBGM4DOYZQME/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-11-29T01:28:00Z",
-      "storyKey": "카리나한줌허리에반전볼륨산타걸변신뼈말라저리가라",
-      "isNew": true
-    },
-    {
-      "title": "모든 클라우드에서 모든 비용을 빠짐없이 배분",
-      "summary": "모든 클라우드 환경에서 모든 비용을 빠짐없이 배분하는 기술이 다뤄졌다.",
-      "url": "https://www.ibm.com/kr-ko/case-studies/elo",
-      "source": "IBM",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-11-29T01:19:17Z",
-      "storyKey": "모든클라우드에서모든비용을빠짐없이배분",
-      "isNew": true
-    },
-    {
-      "title": "코스피 반등에도 '공포지수' 60선 안팎…증시 불안 여전",
-      "summary": "코스피가 반등했음에도 공포지수가 60선 안팎을 기록하며 증시 불안이 여전하다.",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2024567",
-      "source": "매일일보",
-      "country": "한국",
+      "title": "올해 S&P 500을 압도한 단 하나의 투자처: 스포츠",
+      "summary": "올해 스포츠 관련 투자가 S&P 500 지수의 성과를 크게 앞지른 것으로 나타났다.",
+      "url": "https://www.businessinsider.com/sports-investments-beat-the-sp500-wells-fargo-2026-11",
+      "source": "Business Insider",
+      "country": "미국",
       "category": "주식",
-      "publishedAt": "2026-11-29T01:00:00Z",
-      "storyKey": "코스피반등에도공포지수60선안팎증시불안여전",
+      "publishedAt": "2026-11-29T10:30:00Z",
+      "storyKey": "oneinvestmenthascrushedthesp500thisyearsports",
       "isNew": true
     },
     {
-      "title": "이강인, 엘체 원정서 시즌 3호골…아틀레티코 마드리드 2연승 이끌어",
-      "summary": "이강인이 엘체 원정 경기에서 시즌 3호 골이자 왼발 슈팅으로 득점하며 아틀레티코 마드리드의 승리와 2위 도약을 이끌었다.",
-      "url": "https://imnews.imbc.com/news/2026/sports/article/6869393_36946.html",
-      "source": "MBC 뉴스",
+      "title": "금, 채권, 치약까지—모든 것이 AI 관련 거래가 되는 시대",
+      "summary": "금과 채권부터 치약에 이르기까지 온갖 자산과 상품이 AI 테마와 연관되어 거래되고 있다.",
+      "url": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6",
+      "source": "WSJ",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-11-29T10:30:00Z",
+      "storyKey": "goldbondstoothpasteeverythingisanaitradenow",
+      "isNew": true
+    },
+    {
+      "title": "출입기자단과 산행·점심·간담회 진행한 이 대통령의 ‘1일 3소통’",
+      "summary": "이 대통령이 트럼프와의 골프 회동이 쉬운 일정이 아니었다고 소회하며 핵심지 부동산 가격 하락에 따른 공공매입 검토를 지시했다.",
+      "url": "https://www.khan.co.kr/article/202611291859001",
+      "source": "경향신문",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-11-29T09:59:00Z",
+      "storyKey": "출입기자단과산행점심간담회이대통령의1일3소통",
+      "isNew": true
+    },
+    {
+      "title": "대구FC, K리그2 4위로 정규리그 마감…화성FC와 준PO",
+      "summary": "대구FC가 천안과의 경기에서 무승부를 기록하며 정규리그 4위로 내려앉아 화성FC와 준플레이오프를 치르게 됐다.",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092464",
+      "source": "경북일보",
       "country": "한국",
       "category": "스포츠",
-      "publishedAt": "2026-11-29T00:35:25Z",
-      "storyKey": "이강인엘체원정에서시즌3호골아틀레티코마드리드2연승",
+      "publishedAt": "2026-11-29T09:00:50Z",
+      "storyKey": "대구fck리그24위로정규리그마감화성fc와준po",
       "isNew": true
     },
     {
-      "title": "클라우드 먹통에 속수무책인 기업들…기존 재해복구론 한계",
-      "summary": "클라우드 먹통 사태에 기업들이 속수무책으로 당하며 기존 재해복구 방식의 한계가 드러났다.",
-      "url": "https://zdnet.co.kr/view/?no=20261128080743",
-      "source": "지디넷코리아",
+      "title": "메타 섹터별 타이틀",
+      "summary": "메타 플랫폼의 섹터별 타이틀 관련 내용이다.",
+      "url": "https://finance.yahoo.com/sectors/technology/semiconductors/",
+      "source": "Yahoo Finance",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-11-29T09:00:20Z",
+      "storyKey": "metatitlesectors",
+      "isNew": true
+    },
+    {
+      "title": "미 공군 ‘클라우드 원’도 해킹 피해…전술·군수 데이터 유출됐나",
+      "summary": "미 공군의 클라우드 시스템인 '클라우드 원'이 해킹 피해를 입어 전술 및 군수 데이터의 유출 우려가 제기됐다.",
+      "url": "https://www.hani.co.kr/arti/international/international_general/1289617.html",
+      "source": "한겨레",
       "country": "한국",
       "category": "IT",
-      "publishedAt": "2026-11-29T00:22:51Z",
-      "storyKey": "클라우드먹통에속수무책인기업들기존재해복구론한계",
+      "publishedAt": "2026-11-29T09:00:00Z",
+      "storyKey": "미공군클라우드원도해킹피해전술군수데이터유출됐나",
       "isNew": true
     },
     {
-      "title": "미시간대 6승 6패 부진 속, 카일 위팅햄 감독 거취 논란 집중",
-      "summary": "미시간대가 6승 6패로 부진하며 오하이오주립대와의 대패 이후 카일 위팅햄 감독의 거취를 두고 논란이 이어지고 있다.",
-      "url": "https://www.espn.com/college-football/story/_/id/50626693/whittingham-focused-fixing-michigan-45-0-loss",
-      "source": "ESPN",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-11-28T23:47:00Z",
-      "storyKey": "kylewhittinghamfocusedongettingthingsfixedaftermichiganfallsto66",
-      "isNew": true
-    },
-    {
-      "title": "[정부 주요 일정] 경제·사회부처 주간 일정 (11월 30일 ~ 12월 4일)",
-      "summary": "11월 30일부터 12월 4일까지의 경제 및 사회부처 정부 주요 주간 일정이 공개됐다.",
-      "url": "https://www.etoday.co.kr/news/view/2654253",
-      "source": "이투데이",
+      "title": "삼성전자 휴머노이드, 내년 하반기 공장 투입…두뇌는 엔비디아 칩",
+      "summary": "삼성전자의 휴머노이드 로봇이 엔비디아 칩을 두뇌로 탑재해 내년 하반기부터 공장에 투입될 예정이다.",
+      "url": "https://www.hani.co.kr/arti/economy/marketing/1289561.html",
+      "source": "한겨레",
       "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-11-28T23:47:00Z",
-      "storyKey": "정부주요일정경제사회부처주간일정11월30일12월4일",
+      "category": "기술",
+      "publishedAt": "2026-11-29T08:42:00Z",
+      "storyKey": "단독삼성전자휴머노이드내년하반기부터공장투입두뇌는엔비디아칩",
       "isNew": true
     },
     {
-      "title": "미국 블랙프라이데이 쇼퍼들, 예산 부족에도 기술 제품에 지출 집중",
-      "summary": "미국 소비자들이 예산 제약 속에서도 블랙프라이데이 기간 동안 전자기기 등 기술 제품에 막대한 지출을 기록했다.",
-      "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-      "source": "The New York Times",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-11-28T22:43:59Z",
-      "storyKey": "blackfridayshoppersspendbigontechdespitetightbudgets",
-      "isNew": true
-    },
-    {
-      "title": "메이시스 퍼레이드 사상 첫 연기 후, 악천후 뚫고 행진 악단들 모금 활동",
-      "summary": "악천후로 메이시스 추수감사절 퍼레이드가 사상 처음으로 연기된 가운데, 뉴욕에 남은 행진 악단들이 체류 비용을 위한 모금에 나섰다.",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-      "source": "NPR",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-11-28T22:30:32Z",
-      "storyKey": "afterhistoricmacysparadepostponementmarchingbandsfundraisetostayinnewyork",
-      "isNew": true
-    },
-    {
-      "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 발언이 반등 시험대 될 것",
-      "summary": "미국 고용보고서 발표와 젠슨 황의 발언 등이 뉴욕증시와 코스피의 반등 여부를 가를 주요 변수로 주목받고 있다.",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447065",
+      "title": "이 대통령 \"서울 핵심지 집값 수십억씩 하락…폭락 대비 공공매입 검토\"",
+      "summary": "이재명 대통령이 서울 등 핵심지의 집값이 수십억 원씩 떨어졌다고 언급하며 부동산 시장 폭락에 대비한 공공매입 재강조 지시를 내렸다.",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447098",
       "source": "연합인포맥스",
       "country": "한국",
       "category": "경제",
-      "publishedAt": "2026-11-28T22:00:00Z",
-      "storyKey": "뉴욕증시주간전망고용보고서와젠슨황의입반등시험대",
+      "publishedAt": "2026-11-29T07:46:52Z",
+      "storyKey": "대통령서울핵심지집값수십억씩하락폭락대비공공매입검토",
       "isNew": true
     },
     {
-      "title": "마사 스튜어트, 추수감사절 게시물 오타 논란에 직접 해명",
-      "summary": "마사 스튜어트가 추수감사절 인스타그램 게시물에서 발생한 당황스러운 오타 논란에 대해 직접 유쾌하게 해명했다.",
-      "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/28/martha-stewart-nsfw-thanksgiving-post-typo/92995414007/",
-      "source": "USA Today",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-11-28T21:58:00Z",
-      "storyKey": "marthastewartsuffersnsfwthanksgivingtypoweeksafterhalloweenbacklash",
+      "title": "삼영물류, 지역사회공헌 인정기업 3년 연속 선정",
+      "summary": "삼영물류가 지역사회공헌 인정기업으로 3년 연속 선정되며 사회공헌 실천 성과를 인정받았다.",
+      "url": "http://www.cosinkorea.com/news/article.html?no=58828",
+      "source": "코스인코리아닷컴",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-11-29T07:14:10Z",
+      "storyKey": "삼영물류지역사회공헌인정기업3년연속선정사회공헌실천성과인정",
       "isNew": true
     },
     {
-      "title": "인공지능의 인간적 한계",
-      "summary": "인공지능이 가진 본질적인 인간적 한계에 대한 내용이 다뤄졌다.",
-      "url": "https://www.cpapracticeadvisor.com/2026/11/28/the-human-limitation-of-artificial-intelligence/194750/",
-      "source": "CPA Practice Advisor",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-11-28T20:49:25Z",
-      "storyKey": "thehumanlimitationofartificialintelligence",
-      "isNew": true
-    },
-    {
-      "title": "젠슨 황, 트럼프의 복귀 지원 속 의회 증언 직면",
-      "summary": "도널드 트럼프의 지원으로 복귀한 젠슨 황이 엔비디아 관련 논란 속에서 의회 증언을 마주했다.",
-      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
-      "source": "Fortune",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-11-28T20:16:00Z",
-      "storyKey": "jensenhuangfacescongressaftertrumpmadethedealtorestorehimnvidiagave25milliontohisballroom",
-      "isNew": true
-    },
-    {
-      "title": "‘헝거게임: 판엠의 노래’ 블랙프라이데이 박스오피스서 2,250만 달러 기록",
-      "summary": "영화 '헝거게임: 판엠의 노래'가 블랙프라이데이 박스오피스에서 2,250만 달러를 기록하며 흥행을 이어갔다.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/",
-      "source": "The Hollywood Reporter",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-11-28T18:39:39Z",
-      "storyKey": "hungergamessunriseonthereapingcartsaway225matblackfridayboxofficeashexedfizzles",
-      "isNew": true
-    },
-    {
-      "title": "픽셀 11 프로, 과거 플래그십 가격으로 구매 가능",
-      "summary": "블랙프라이데이 할인 기간 동안 픽셀 11 프로를 과거 플래그십 스마트폰 수준의 가격에 구매할 수 있게 됐다.",
-      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-      "source": "The Verge",
-      "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-11-28T17:15:00Z",
-      "storyKey": "youcangetapixel11proforwhatflagshipphonesusedtocost",
-      "isNew": false
-    },
-    {
-      "title": "S&P 500 지수, 정말 12월 강세 평판에 부응할까",
-      "summary": "S&P 500 지수가 12월에 전통적으로 강세를 보인다는 평판에 실제로 부응할지 관심이 모아지고 있다.",
-      "url": "https://www.fool.com/investing/2026/11/28/does-the-s-and-p-500-really-deserve-its-december-reputation/",
-      "source": "The Motley Fool",
+      "title": "S&P 500, 나스닥, 다우 전망: 월스트리트 반등의 주요 저항선 직면—불 트랩인가 돌파인가?",
+      "summary": "미국 주요 주가지수가 반등 과정에서 주요 저항선에 부딪히며 상승세가 함정일지 돌파일지 주목받고 있다.",
+      "url": "https://www.stonex.com/en-gb/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-faces-major-resistance-bull-trap-or-breakout/",
+      "source": "StoneX",
       "country": "미국",
       "category": "주식",
-      "publishedAt": "2026-11-28T16:27:02Z",
-      "storyKey": "doesthesp500reallydeserveitsdecemberreputation",
-      "isNew": true
-    },
-    {
-      "title": "블랙프라이데이의 가장 뜨거운 새 쇼퍼는 바로 인공지능",
-      "summary": "블랙프라이데이 쇼핑 시장에서 인공지능이 새로운 주요 쇼퍼로 등장했다.",
-      "url": "https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html",
-      "source": "Yahoo Finance",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-11-28T15:36:55Z",
-      "storyKey": "blackfridayshottestnewshopperartificialintelligence",
+      "publishedAt": "2026-11-29T06:57:49Z",
+      "storyKey": "sp500nasdaqdowforecastwallstreetreboundfacesmajorresistancebulltraporbreakout",
       "isNew": false
     },
     {
-      "title": "리만 가설 해결 예언 적중설과 내년 1월 세계 대공황설의 실체",
-      "summary": "4개월 전 리만 가설 해결 예언의 적중 여부와 함께 내년 1월 세계 대공황설의 실체가 언급됐다.",
+      "title": "이 대통령 \"강원, AI 산업 선도하는 핵심 거점으로 도약할 것\"",
+      "summary": "이 대통령이 강원 지역을 인공지능 산업을 선도하는 핵심 거점으로 도약시키겠다고 밝혔다.",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976706&pWise=sub&pWiseSub=R1",
+      "source": "대한민국 정책브리핑",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-11-29T06:22:30Z",
+      "storyKey": "이대통령강원ai산업선도하는핵심거점으로도약할것",
+      "isNew": true
+    },
+    {
+      "title": "UCLA가 1위라도 대학 순위보다 더 중요한 가치들이 있다",
+      "summary": "UCLA가 1위를 차지했음에도 불구하고 대학 순위보다 더 중요하게 여겨야 할 가치들이 존재한다.",
+      "url": "https://dailybruin.com/2026/11/28/some-things-matter-more-than-college-rankings-even-though-ucla-is-no-1",
+      "source": "Daily Bruin",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2026-11-29T06:12:00Z",
+      "storyKey": "somethingsmattermorethancollegerankingseventhoughuclaisno1",
+      "isNew": true
+    },
+    {
+      "title": "눈물과 저항: 쏟아지는 AI 해법 속에서 의미를 찾으려는 수학자들",
+      "summary": "인공지능이 내놓는 다양한 해법 홍수 속에서 수학자들이 학문의 진정한 의미를 찾기 위해 고군분투하고 있다.",
+      "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "source": "The Guardian",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-11-29T06:02:00Z",
+      "storyKey": "tearsanddefiancemathematiciansgrappletofindmeaningafterflurryofaisolutions",
+      "isNew": true
+    },
+    {
+      "title": "인공지능과 인권: AI 시대의 인간 존엄성 보호",
+      "summary": "인공지능 시대에 발맞추어 인간의 존엄성을 보호하기 위한 인권적 접근과 대책을 다루고 있다.",
+      "url": "https://www.unesco.org/en/articles/artificial-intelligence-and-human-rights-protecting-human-dignity-age-ai",
+      "source": "UNESCO",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-11-29T05:39:04Z",
+      "storyKey": "artificialintelligenceandhumanrightsprotectinghumandignityintheageofai",
+      "isNew": true
+    },
+    {
+      "title": "사이버 보안 침해로 마이콜로라도 앱 다운, 최대 15만 명 유저 데이터 노출 가능성",
+      "summary": "사이버 보안 사고로 인해 마이콜로라도 앱이 중단되며 최대 15만 명의 사용자 데이터가 유출되었을 가능성이 제기됐다.",
+      "url": "https://www.denver7.com/news/local-news/mycolorado-app-down-during-thanksgiving-travel-rush-at-dia-after-cybersecurity-breach-data-of-up-to-150-000-users-possibly-exposed",
+      "source": "Denver7",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-11-29T05:29:22Z",
+      "storyKey": "mycoloradoappdownaftercybersecuritybreachdataofupto150000userspossiblyexposed",
+      "isNew": true
+    },
+    {
+      "title": "한국 코스피, G20 국가 중 수익률 '꼴찌'·변동성 '1위'",
+      "summary": "한국 코스피 시장이 G20 국가 가운데 수익률 최하위와 변동성 최고를 기록했다.",
+      "url": "https://www.etnews.com/20261127000008",
+      "source": "전자신문",
+      "country": "한국",
+      "category": "주식",
+      "publishedAt": "2026-11-29T05:00:00Z",
+      "storyKey": "한국코스피g20국중수익률꼴찌변동성1위",
+      "isNew": true
+    },
+    {
+      "title": "클라우드 관리 기능이 침입 통로로 악용돼... 지엘아이넷 라우터·KVM에 악성코드 발견",
+      "summary": "클라우드 관리 기능이 해킹 침입 통로로 악용되면서 지엘아이넷의 라우터와 KVM에서 악성코드가 발견됐다.",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147477",
+      "source": "보안뉴스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-11-29T04:55:00Z",
+      "storyKey": "클라우드관리기능이침입통로로지엘아이넷라우터kvm에악성코드",
+      "isNew": true
+    },
+    {
+      "title": "LAFC 손흥민 15분 만에 멀티골…PO 승부 3차전으로 연장",
+      "summary": "LAFC의 손흥민이 전반 22분 만에 시즌 첫 멀티골을 터뜨리는 원맨쇼를 펼치며 팀을 구하고 플레이오프 승부를 3차전으로 이끌었다.",
+      "url": "https://www.ytn.co.kr/_ln/0107_202611291346015626",
+      "source": "YTN",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-11-29T04:46:00Z",
+      "storyKey": "lafc손흥민15분만에멀티골po승부3차전으로",
+      "isNew": true
+    },
+    {
+      "title": "안성, 제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스 참석",
+      "summary": "안성시가 제8회 대한민국 사회연대경제박람회와 국제컨퍼런스에 참석했다.",
+      "url": "https://www.seoulilbo.com/news/articleView.html?idxno=868108",
+      "source": "서울일보",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-11-29T04:40:38Z",
+      "storyKey": "안성제8회대한민국사회연대경제박람회국제컨퍼런스참석",
+      "isNew": true
+    },
+    {
+      "title": "미국인들 블랙프라이데이 온라인 쇼핑에 131억 달러 지출하며 예상치 뛰어넘어",
+      "summary": "미국 소비자들이 블랙프라이데이 온라인 쇼핑에 예상보다 많은 131억 달러를 지출하며 가성비 중심의 소비 경향을 보였다.",
+      "url": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations",
+      "source": "Fox Business",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-11-29T03:32:00Z",
+      "storyKey": "americanspour131bintoblackfridayonlineshoppingbeatingexpectations",
+      "isNew": true
+    },
+    {
+      "title": "카리나, 고화질 산타걸 사진 쏟아진 이유…촬영 제지에 직접 마이크 들었다",
+      "summary": "에스파 카리나가 촬영 제지 상황에서 직접 마이크를 잡고 팬들이 사진을 찍을 수 있게 하면서 산타걸로 변신한 모습이 화제가 됐다.",
+      "url": "https://www.chosun.com/entertainments/enter_general/2026/11/29/MVQTQY3FMU4DEYRTHA4TSMTDMQ/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-11-29T03:17:00Z",
+      "storyKey": "카리나고화질산타걸사진쏟아진이유있었네촬영제지에직접마이크들었다",
+      "isNew": true
+    },
+    {
+      "title": "연방 규제 당국, 2024년 이후 최대 규모 은행 폐쇄로 유나이티드 피델리티 인수",
+      "summary": "연방 규제 당국이 약 60억 달러 규모의 자산을 가진 인디애나주의 유나이티드 피델리티 은행을 폐쇄하며 2년여 만에 최대 규모의 은행 정리 조치를 단행했다.",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "source": "NPR",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-11-29T02:03:19Z",
+      "storyKey": "federalregulatorscloseunitedfidelityinbiggestusbankclosuresince2024",
+      "isNew": true
+    },
+    {
+      "title": "‘조희대 탄핵 반대’ vs ‘내부 성찰과 자성’…전국법관대표회의 30일 개최",
+      "summary": "조희대 대법원장 탄핵과 법관들의 내부 성찰을 두고 여야와 법조계의 공방이 이어지는 가운데국 전국법관대표회의가 개최된다.",
+      "url": "https://www.khan.co.kr/article/202611291058001",
+      "source": "경향신문",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-11-29T01:58:00Z",
+      "storyKey": "조희대탄핵반대냐내부성찰과자성이냐전국법관대표회의30일개최",
+      "isNew": true
+    },
+    {
+      "title": "나사·스페이스X, 노스롭 그루먼 시그너스 우주선을 국제우주정거장으로 발사 생중계",
+      "summary": "NASA와 스페이스X가 노스롭 그루먼의 시그너스 우주선을 국제우주정거장으로 발사하는 임무를 진행했다.",
+      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+      "source": "Spaceflight Now",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-11-28T19:17:04Z",
+      "storyKey": "livecoveragenasaspacextolaunchnorthropgrummancygnusspacecrafttotheinternationalspacestation",
+      "isNew": true
+    },
+    {
+      "title": "4개월 전 리만 가설 해결 예언 적중?…내년 1월 22일 세계 대공황 설의 실체",
+      "summary": "과거 리만 가설 해결 예언의 적중 여부와 함께 내년 1월 세계 대공황 설에 대한 소문의 실체를 다루고 있다.",
       "url": "https://weekly.khan.co.kr/article/202611290025001",
       "source": "주간경향",
       "country": "한국",
       "category": "과학",
       "publishedAt": "2026-11-28T15:25:00Z",
       "storyKey": "4개월전리만가설해결예언적중내년1월22일세계대공황설의실체",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "미국 피겨 스타 일리아 말리닌, 쇼트프로그램 세계 신기록 경신",
-      "summary": "미국 피겨스케이팅 스타 일리아 말리닌이 쇼트프로그램에서 세계 신기록을 경신했다.",
-      "url": "https://www.nytimes.com/athletic/7816475/2026/11/27/ilia-malinin-figure-skating-short-program-world-record-olympics/",
-      "source": "The New York Times",
-      "country": "미국",
-      "category": "사회",
-      "publishedAt": "2026-11-28T13:55:00Z",
-      "storyKey": "iliamalininusfigureskatingstarbreaksshortprogramworldrecord",
-      "isNew": true
-    },
-    {
-      "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다보는 교육의 미래",
-      "summary": "한 AI 과학자가 인공지능 시대로 인해 대다수에게 공부의 패러다임이 바뀔 것이라는 교육의 미래를 전망했다.",
+      "title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래",
+      "summary": "한 AI 과학자가 인공지능이 가져올 교육의 미래에 대해 대다수에게 공부의 종말이 올 것이라고 전망했다.",
       "url": "https://www.hani.co.kr/arti/culture/book/1289514.html",
       "source": "한겨레",
       "country": "한국",
@@ -255,128 +321,62 @@
       "isNew": false
     },
     {
-      "title": "이 대통령, 주문진시장 깜짝 방문해 온누리상품권으로 수산물 구입",
-      "summary": "이 대통령이 동해 주문진시장을 깜짝 방문해 온누리상품권으로 노가리와 마른 오징어 등을 구입했다.",
-      "url": "https://www.hani.co.kr/arti/society/environment/1289541.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-11-28T12:50:00Z",
-      "storyKey": "이대통령주문진시장깜짝방문온누리상품권으로노가리오징어구입",
-      "isNew": true
-    },
-    {
-      "title": "FC서울, 대전 완파하고 10년 만에 K리그 정상 탈환",
-      "summary": "FC서울이 대전과의 마지막 홈경기에서 대승을 거두며 10년 만에 K리그 정상을 차지했다.",
-      "url": "https://news.jtbc.co.kr/article/NB12330317",
-      "source": "JTBC",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-11-28T12:23:00Z",
-      "storyKey": "손정범이해냈다대전대파fc서울10년만에k리그정상",
-      "isNew": false
-    },
-    {
-      "title": "NASA 제트추진연구소 통제권을 둘러싼 경쟁 심화",
-      "summary": "NASA 제트추진연구소의 통제권을 차지하기 위한 경쟁이 치열하게 전개되고 있다.",
-      "url": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
-      "source": "Los Angeles Times",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-11-28T11:00:00Z",
-      "storyKey": "insidetheraceforcontrolofnasasjetpropulsionlaboratory",
-      "isNew": false
-    },
-    {
-      "title": "월스트리트 증시 반등, 주요 저항선 직면…불 트랩인가 돌파인가",
-      "summary": "S&P 500, 나스닥, 다우 등 월스트리트 증시가 반등세를 보이고 있으나 주요 저항선에 직면해 불 트랩인지 돌파인지 주목된다.",
-      "url": "https://www.stonex.com/en-gb/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-faces-major-resistance-bull-trap-or-breakout/",
-      "source": "StoneX",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-11-28T07:53:01Z",
-      "storyKey": "sp500nasdaqdowforecastwallstreetreboundfacesmajorresistancebulltraporbreakout",
-      "isNew": false
-    },
-    {
-      "title": "국민의힘, 민주당 내부에서도 반대하는 조희대 탄핵 즉각 중단 촉구",
-      "summary": "국민의힘이 민주당 일부에서도 반대하는 조희대 대법원장 탄핵 추진을 즉각 중단하라고 촉구했다.",
-      "url": "https://imnews.imbc.com/news/2026/politics/article/6869261_36911.html",
-      "source": "MBC 뉴스",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-11-28T00:19:18Z",
-      "storyKey": "국민의힘민주당서도반대하는조희대탄핵즉각중단해야",
-      "isNew": true
-    },
-    {
-      "title": "젠슨 황 관련 루머 속 중국 시설서 발견된 충격적인 물건",
-      "summary": "젠슨 황을 둘러싼 논란과 함께 중국 내 특정 시설에서 발견된 물건이 충격을 주고 있다.",
-      "url": "https://m.news.nate.com/view/20261128n02333",
-      "source": "네이트",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-11-27T22:26:00Z",
-      "storyKey": "젠슨황불륜녀무슨짓을한거야중국시설서발견된물건충격",
-      "isNew": false
-    },
-    {
-      "title": "헤라 탐사선, 우주선 충돌로 생긴 경기장 크기의 소행성 분화구 포착",
-      "summary": "유럽 우주선과 소행성 충돌 실험 후 헤라 탐사선이 소행성 표면에 생긴 경기장 크기의 거대한 분화구 사진을 공개했다.",
+      "title": "헤라, 우주선 충돌로 생긴 경기장 크기의 소행성 크레이터 공개",
+      "summary": "유럽우주국의 헤라 탐사선이 소행성 충돌 실험 이후 형성된 경기장 규모의 거대한 크레이터와 혼란스러운 현장 모습을 공개했다.",
       "url": "https://phys.org/news/2026-11-hera-reveals-stadium-sized-asteroid.html",
       "source": "Phys.org",
       "country": "미국",
       "category": "과학",
       "publishedAt": "2026-11-27T20:20:06Z",
       "storyKey": "herarevealsstadiumsizedasteroidcraterfromspacecraftimpact",
-      "isNew": true
+      "isNew": false
     }
   ],
   "briefing": [
-    "인공지능(AI) 분야에서는 동해의 대규모 데이터센터 착공부터 쇼핑 및 교육에 이르기까지 일상과 산업 전반으로 활용 범위가 빠르게 확장되고 있다.",
-    "경제 및 주식 시장에서는 코스피 반등과 뉴욕증시의 주요 변수 속에서도 증시 불안감과 경제적 불확실성이 지속되고 있다.",
-    "스포츠 및 문화계에서는 이강인의 골 소식과 FC서울의 우승 등 긍정적인 성과와 함께 다양한 글로벌 이슈들이 주목받고 있다."
+    "인공지능 분야는 오픈소스 전략, 교육 및 산업 거점 조성, 그리고 전 산업으로 확장되는 트렌드 속에서 빠르게 발전하고 있다.",
+    "국내외 정치·사회 분야에서는 대통령의 소통 행보와 부동산 정책 논란, 사법부 현안을 둘러싼 갈등이 주목받고 있다.",
+    "미국에서는 블랙프라이데이 소비 호조와 대형 은행 폐쇄 등 경제 동향과 함께 우주 탐사 및 스포츠 투자가 눈길을 끌고 있다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "여당이 조희대 대법원장 탄핵 추진 중단을 촉구한 가운데 대통령의 전통시장 방문 등 민생 행보가 이어지고 있다."
+      "summary": "대통령의 출입기자단 소통 및 부동산 공공매입 검토 지시와 함께 사법부 탄핵안을 둘러싼 정치권의 공방이 이어지고 있다."
     },
     {
       "category": "경제",
-      "summary": "미국 블랙프라이데이 소비가 전자기기를 중심으로 호조를 보인 가운데 뉴욕증시는 고용보고서와 주요 인물 발언을 주시하고 있다."
+      "summary": "미국 블랙프라이데이 온라인 쇼핑 지출이 예상을 웃돌았으나 대규모 은행 폐쇄 조치가 단행되는 등 경제 지표가 엇갈리고 있다."
     },
     {
       "category": "기술",
-      "summary": "클라우드 서비스의 안정성 문제와 재해복구의 한계가 지적되는 동시에 할인 폰 등 신제품 관련 기술 정보가 주목받고 있다."
+      "summary": "삼성전자가 엔비디아 칩을 탑재한 휴머노이드 로봇을 공장에 투입할 계획을 세우는 등 로보틱스 상용화가 가속화되고 있다."
     },
     {
       "category": "문화",
-      "summary": "스타들의 SNS 해명과 변신 소식이 화제를 모으는 가운데 영화 '헝거게임' 신작이 박스오피스 흥행을 이어가고 있다."
+      "summary": "아이돌 그룹 멤버의 적극적인 소통과 파격적인 연말 콘셉트 변신이 대중과 팬들의 뜨거운 관심을 받고 있다."
     },
     {
       "category": "스포츠",
-      "summary": "이강인의 시즌 3호골과 FC서울의 10년 만의 K리그 우승 등 국내외 축구계에서 낭보가 전해졌다."
+      "summary": "손흥민의 멀티골 활약과 K리그2 준플레이오프 진출 팀 확정 등 국내외 축구계 소식이 활발하다."
     },
     {
       "category": "과학",
-      "summary": "헤라 탐사선의 소행성 충돌 후속 관측 사진 공개와 함께 NASA 연구소 통제권 경쟁 등이 다뤄졌다."
+      "summary": "NASA와 스페이스X의 우주선 발사 및 소행성 충돌 탐사 결과가 공개되며 우주 과학 연구가 진전을 보이고 있다."
     },
     {
       "category": "IT",
-      "summary": "클라우드 비용 배분 및 먹통 대응 등 기업 IT 인프라의 안정성과 효율성 확보가 중요한 화두로 떠올랐다."
+      "summary": "미 공군 클라우드 시스템과 지방정부 앱 등이 사이버 보안 침해와 해킹 피해를 입어 데이터 유출 우려가 커지고 있다."
     },
     {
       "category": "주식",
-      "summary": "코스피가 반등했으나 공포지수가 높은 수준을 유지하는 등 증시 변동성에 대한 경계감이 지속되고 있다."
+      "summary": "미국 증시가 저항선 시험대에 오른 가운데 한국 코스피는 G20 국가 중 수익률 부진과 높은 변동성을 기록했다."
     },
     {
       "category": "사회",
-      "summary": "지자체의 사회연대경제 거버넌스 구축과 정부 부처의 주간 일정이 발표되며 지역 및 공공 부문 소식이 전해졌다."
+      "summary": "지역사회 공헌 기업 선정과 사회연대경제박람회 개최 등 민관의 사회적 가치 실천 활동이 이어지고 있다."
     },
     {
       "category": "AI",
-      "summary": "동해 1.2GW AI 데이터센터 착공과 쇼핑 시장 내 AI의 활약 등 인공지능의 산업적 적용이 가속화되고 있다."
+      "summary": "인공지능이 교육, 지자체 산업 거점, 그리고 전통 자산 거래에 이르기까지 전방위적인 영향을 미치며 확산하고 있다."
     }
   ]
 }
