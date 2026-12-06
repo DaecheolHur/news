@@ -1,196 +1,251 @@
 {
-  "generatedAt": "2026-12-06T02:24:49.638498Z",
+  "generatedAt": "2026-12-06T12:07:49.927900Z",
   "items": [
     {
-      "title": "인디애나와 UCLA의 빅텐 챔피언십 경기 라이브 업데이트 및 스코어",
-      "summary": "빅텐 챔피언십 우승을 두고 인디애나와 UCLA가 맞붙는 가운데 경기 스코어와 예측, 최신 정보가 공개되고 있다.",
-      "url": "https://sports.yahoo.com/college-football/live/college-football-conference-championship-scores-live-updates-miami-vs-wake-forest-texas-vs-georgia-and-more-152347502.html",
-      "source": "Yahoo Sports",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-06T02:18:00Z",
-      "storyKey": "collegefootballliveupdatesscoresfollowindianavsuclainbigtenchampionship",
-      "isNew": true
-    },
-    {
-      "title": "FA 투수 최대어 원태인, 4년 195억 원에 삼성 잔류",
-      "summary": "FA 시장의 최대어 투수 원태인이 역대 투수 최고액인 4년 195억 원에 계약하며 삼성 라이온즈에 잔류했다.",
-      "url": "https://weekly.khan.co.kr/article/202612061052001",
-      "source": "주간경향",
+      "title": "기업 99% “업무에 AI 활용”…10곳 중 4곳 “신입 채용 축소”",
+      "summary": "기업의 99%가 업무에 AI를 활용하고 있으며 10곳 중 4곳은 신입 채용을 축소하고 있다.",
+      "url": "https://www.khan.co.kr/article/202612062030015",
+      "source": "경향신문",
       "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-06T01:52:00Z",
-      "storyKey": "fa시장투수최대어원태인의리지켰다4년195억삼성잔류",
+      "category": "AI",
+      "publishedAt": "2026-12-06T11:30:00Z",
+      "storyKey": "기업99업무에ai활용10곳중4곳신입채용축소",
       "isNew": true
     },
     {
-      "title": "인공지능을 감독할 국제 기구의 즉각적인 설립 필요성",
-      "summary": "인공지능을 감독할 국제 기구의 즉각적인 설립 필요성",
-      "url": "https://bullyingsinfronteras.blogspot.com/2026/12/the-world-needs-international-agency-to.html",
-      "source": "Bullying Sin Fronteras",
+      "title": "노스캐롤라이나 의회의 예산 삭감 후 법률구조공단, 고객 지원 위해 AI 도입",
+      "summary": "노스캐롤라이나 의회의 예산 삭감 이후 법률구조공단이 고객 지원을 위해 AI를 도입했다.",
+      "url": "https://www.wral.com/news/nccapitol/legal-aid-nc-ai-artificial-intelligence-pilot-lawyer-budget-cut-legislature-december-2026/",
+      "source": "WRAL",
       "country": "미국",
       "category": "AI",
-      "publishedAt": "2026-12-06T01:38:00Z",
-      "storyKey": "theworldneedsaninternationalagencytooverseeartificialintelligencerightnow",
+      "publishedAt": "2026-12-06T10:35:26Z",
+      "storyKey": "legalaidturnstoaitohelpclientsafternclawmakersslashbudget",
       "isNew": true
     },
     {
-      "title": "현대차그룹, PV5 기술 스토리 영상으로 국내 광고상 2관왕",
-      "summary": "현대차그룹, PV5 기술 스토리 영상으로 국내 광고상 2관왕",
-      "url": "https://www.mt.co.kr/industry/2026/12/06/2026120610030369737",
-      "source": "머니투데이",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-06T01:37:25Z",
-      "storyKey": "현대차그룹pv5기술스토리영상으로국내광고상2관왕",
-      "isNew": true
-    },
-    {
-      "title": "세인트클라우드 주립대 농구부, 호크스의 1천 득점에 힘입어 콘코디아 세인트폴 상대로 14점 차 승리",
-      "summary": "세인트클라우드 주립대 농구부, 호크스의 1천 득점에 힘입어 콘코디아 세인트폴 상대로 14점 차 승리",
-      "url": "https://scsuhuskies.com/news/2026/12/5/mens-basketball-hawks-hits-1000-career-points-as-no-17-st-cloud-state-mens-basketball-earns-14-point-victory-over-concordia-st-paul",
-      "source": "St. Cloud State University Athletics",
+      "title": "오픈AI와 앤스로픽, 암호 공격 방지 노력 강화 발표",
+      "summary": "오픈AI와 앤스로픽은 최근 암호화 발전과 관련해 암호 공격 방지 노력을 가속화한다는 공동 성명을 발표했다.",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "source": "CNBC",
       "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-06T01:18:45Z",
-      "storyKey": "hawkshits1000careerpointsasno17stcloudstatemensbasketballearns14pointvictoryoverconcordiastpaul",
-      "isNew": true
-    },
-    {
-      "title": "포트 후드 총기 난사범 니달 하산, 총살형으로 형집행",
-      "summary": "포트 후드 총기 난사범 니달 하산이 총살형으로 형 집행을 당했으며, 생존자들과 국방부 관계자들이 현장에 참여하거나 참관했다.",
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-      "source": "The New York Times",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-06T00:31:13Z",
-      "storyKey": "nidalhasanforthoodshooterisexecutedbyfiringsquad",
-      "isNew": true
-    },
-    {
-      "title": "문정부 때 좌천, 尹정부서 회생, 李정부가 발탁한 임웅순",
-      "summary": "문정부 때 좌천, 尹정부서 회생, 李정부가 발탁한 임웅순",
-      "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/06/HE5EUSTYJRETXNVA3CIKCJQJGU/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-06T00:25:46Z",
-      "storyKey": "정부때좌천정부서회생정부가발탁한임웅순",
-      "isNew": true
-    },
-    {
-      "title": "바닥 모르는 비트코인, 4만 달러선도 위태…휴면 지갑도 대피",
-      "summary": "인공지능과 양자컴퓨터의 암호화 해독 공포 등으로 비트코인이 급락하며 4만 달러선이 위협받고 휴면 지갑까지 움직이고 있다.",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448193",
-      "source": "연합인포맥스",
-      "country": "한국",
       "category": "경제",
-      "publishedAt": "2026-12-05T23:24:33Z",
-      "storyKey": "바닥모르는비트코인4만달러선도위태휴면지갑도대피",
+      "publishedAt": "2026-12-06T10:24:14Z",
+      "storyKey": "openaiandanthropicsaytheyarespeedingupeffortstopreventcryptographyattacks",
       "isNew": true
     },
     {
-      "title": "베트남·사우디로 향하는 네이버클라우드의 AI 인프라 전략",
-      "summary": "베트남·사우디로 향하는 네이버클라우드의 AI 인프라 전략",
-      "url": "https://www.bloter.net/news/articleViewAmp.html?idxno=680540",
-      "source": "블로터",
-      "country": "한국",
+      "title": "내 이미지 뒤의 편집 소프트웨어와 저렴하게 사용하는 방법",
+      "summary": "필자가 사용하는 이미지 편집 소프트웨어와 이를 저렴하게 활용하는 방법을 다룬다.",
+      "url": "https://www.thephoblographer.com/2026/12/06/the-3-editing-software-i-rely-on-and-how-i-keep-the-cost-low/",
+      "source": "The Phoblographer",
+      "country": "미국",
       "category": "IT",
-      "publishedAt": "2026-12-05T23:12:47Z",
-      "storyKey": "베트남사우디로향하는네이버클라우드의ai인프라전략",
+      "publishedAt": "2026-12-06T10:02:40Z",
+      "storyKey": "theeditingsoftwarebehindmyimagesandhowidoitcheaply",
       "isNew": true
     },
     {
-      "title": "이 대통령 \"극좌·극우 선동이 만나 사익 연합 시도… 가장 심각한 문제\"",
-      "summary": "이재명 대통령이 극좌와 극우의 선동이 만나 사익 연합을 시도하는 것이 가장 심각한 문제라고 지적했다.",
-      "url": "https://www.newspim.com/news/view/20261206000003",
-      "source": "뉴스핌",
+      "title": "한국·일본·대만 사회복지 관계자, 수원시 의료·요양 통합돌봄 운영 사례 살펴봄",
+      "summary": "한국, 일본, 대만의 사회복지 관계자들이 수원시의 의료 및 요양 통합돌봄 운영 사례를 시찰했다.",
+      "url": "https://www.yitoday.com/news/articleView.html?idxno=582515",
+      "source": "경기시사투데이",
       "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-05T23:08:00Z",
-      "storyKey": "대통령극좌극우선동이만나사익연합시도가장심각한문제",
+      "category": "사회",
+      "publishedAt": "2026-12-06T09:47:59Z",
+      "storyKey": "한국일본대만사회복지관계자수원시의료요양통합돌봄운영사례살펴봤다",
       "isNew": true
     },
     {
-      "title": "한국 연극계 거목 원로배우 이호재 별세, 향년 85세",
-      "summary": "60여 년간 연기 외길을 걸어온 원로배우 이호재가 전날까지 무대에 오르는 투혼을 보인 끝에 85세를 일기로 별세했다.",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261206075944ync",
-      "source": "연합뉴스TV",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-05T22:59:00Z",
-      "storyKey": "한국연극계거목원로배우이호재별세향년85세",
-      "isNew": true
-    },
-    {
-      "title": "오픈AI·앤트로픽 기존 암호체계 취약점 발견 공식 확인에 비트코인 급락",
-      "summary": "오픈AI·앤트로픽 기존 암호체계 취약점 발견 공식 확인에 비트코인 급락",
-      "url": "https://www.hani.co.kr/arti/international/america/1290678.html",
+      "title": "황선홍 감독의 대전, 울산 꺾고 2년 연속 K리그1 2위",
+      "summary": "대전은 울산을 꺾고 최종전에서 2년 연속 K리그1 준우승을 차지했으며, 울산 김현석 감독은 개인 타이틀보다 팀의 ACLE 리그 스테이지 직행 티켓이 우선이라고 밝혔다.",
+      "url": "https://www.hani.co.kr/arti/sports/soccer/1290740.html",
       "source": "한겨레",
       "country": "한국",
-      "category": "AI",
-      "publishedAt": "2026-12-05T22:53:00Z",
-      "storyKey": "오픈ai앤트로픽기존암호체계취약점발견공식확인비트코인다시급락",
+      "category": "스포츠",
+      "publishedAt": "2026-12-06T09:34:00Z",
+      "storyKey": "황선홍감독의대전울산꺾고2년연속k리그12위",
       "isNew": true
     },
     {
-      "title": "'시카고 메드' 배우 말린 바렛, 48세로 별세",
-      "summary": "'시카고 메드' 배우 말린 바렛, 48세로 별세",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-chicago-med-chicago-fire-the-wire-actress-1236770103/",
+      "title": "‘미스터 션샤인’ 원로배우 이호재 별세, 전날까지 무대 투혼",
+      "summary": "'미스터 션샤인'에서 고사홍 역을 맡았던 원로배우 이호재가 63년의 연극 인생 끝에 향년 85세로 생의 마지막 날까지 무대에 오른 끝에 별세했다.",
+      "url": "https://www.hani.co.kr/arti/culture/culture_general/1290696.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-12-06T09:29:00Z",
+      "storyKey": "미스터션샤인원로배우이호재별세전날까지무대투혼",
+      "isNew": true
+    },
+    {
+      "title": "평생 도움이 될 수 있는 AI 반도체 주식 2가지",
+      "summary": "장기적으로 투자할 만한 가치가 있는 2가지 인공지능(AI) 반도체 주식을 소개한다.",
+      "url": "https://www.nasdaq.com/articles/2-artificial-intelligence-ai-chip-stocks-could-help-set-you-life",
+      "source": "Nasdaq",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-06T08:50:00Z",
+      "storyKey": "2artificialintelligenceaichipstocksthatcouldhelpsetyouupforlife",
+      "isNew": true
+    },
+    {
+      "title": "비트코인 흔든 ‘양자 공포’ 뭐길래…AI 암호 경고 사흘 만에 4만달러대로",
+      "summary": "AI와 양자컴퓨터의 암호 무력화 공포로 인해 비트코인이 한 달 새 반토막 나며 4만 달러 선을 위협받고 있다.",
+      "url": "https://www.khan.co.kr/article/202612061730001",
+      "source": "경향신문",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2026-12-06T08:30:00Z",
+      "storyKey": "비트코인흔든양자공포뭐길래ai암호경고사흘만에4만달러대로",
+      "isNew": true
+    },
+    {
+      "title": "한국 억만장자 급증의 그늘…부의 세습이 만드는 '신신분주의 사회' 우려",
+      "summary": "한국에서 억만장자가 급증하는 가운데 부의 세습이 새로운 신분주의 사회를 만들고 있다는 우려가 제기된다.",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17658",
+      "source": "ESG경제",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-06T08:14:08Z",
+      "storyKey": "한국억만장자급증의그늘부의세습이만드는신신분주의사회우려",
+      "isNew": true
+    },
+    {
+      "title": "한준호 석사논문 선행 보고서 과다 인용 의혹",
+      "summary": "장학금을 받은 한준호의 석사논문이 선행 보고서를 과다 인용했다는 의혹과 함께 관련 공방이 격화되고 있다.",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261206170502ryr",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-06T08:05:00Z",
+      "storyKey": "단독장학금받은한준호석사논문선행보고서과다인용의혹",
+      "isNew": true
+    },
+    {
+      "title": "미 군 당국, 포트 후드 총기 난사범 니달 하산 총살형 집행",
+      "summary": "미국 군 당국이 포트 후드 총기 난사 사건의 범인인 니달 하산을 총살형으로 처형했다.",
+      "url": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
+      "source": "Axios",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-06T07:50:40Z",
+      "storyKey": "usmilitaryexecutesforthoodshooterbyfiringsquad",
+      "isNew": true
+    },
+    {
+      "title": "아만다 사이프리드, SNL에서 퀸카로 살아남기 패러디 및 맘마미아 열창",
+      "summary": "배우 아만다 사이프리드가 'SNL'에 출연해 '퀸카로 살아남기'를 패러디하고 '맘마미아 3' 피칭 등을 선보였다.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/amanda-seyfried-snl-elizabeth-holmes-regina-mamma-mia-1236770155/",
       "source": "The Hollywood Reporter",
       "country": "미국",
       "category": "문화",
-      "publishedAt": "2026-12-05T22:41:07Z",
-      "storyKey": "marlynebarrettchicagomedactressdiesat48",
+      "publishedAt": "2026-12-06T05:36:56Z",
+      "storyKey": "snlamandaseyfriedgivesmeangirlselizabethholmestwistsingsmammamia",
       "isNew": true
     },
     {
-      "title": "대구FC, 1년 만의 K리그1 승격 달성… 세징야 \"100-100 우승 목표\"",
-      "summary": "대구가 수중전 끝에 서울이랜드를 꺾고 강등 1년 만에 K리그1 승격을 확정 지으며 세징야가 새로운 포부를 밝혔다.",
-      "url": "https://www.mt.co.kr/sports/2026/12/06/202612052109771914O",
-      "source": "머니투데이",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-05T21:29:00Z",
-      "storyKey": "승격미션컴플리트목표k리그1100100우승대구의왕세징야의포부현장인터뷰",
-      "isNew": true
-    },
-    {
-      "title": "최근 코스피 상승에도 하락장 베팅 늘어…공매도 잔고 증가",
-      "summary": "최근 코스피 상승에도 하락장 베팅 늘어…공매도 잔고 증가",
-      "url": "https://www.yna.co.kr/view/AKR20261205024200008",
-      "source": "연합뉴스",
+      "title": "코스피 반등할 때 부자들은 지수 매수, 초고수는 바이오주 선택",
+      "summary": "코스피가 반등할 때 자산가들은 지수 관련 상품을 매수하고 초고수들은 바이오주를 담았다.",
+      "url": "https://www.hankyung.com/article/202612062064i",
+      "source": "한국경제",
       "country": "한국",
       "category": "주식",
-      "publishedAt": "2026-12-05T21:10:00Z",
-      "storyKey": "최근코스피상승에도하락장베팅늘어공매도잔고증가",
+      "publishedAt": "2026-12-06T05:07:31Z",
+      "storyKey": "코스피반등할때부자들은지수를샀다초고수는바이오주담아",
       "isNew": true
     },
     {
-      "title": "대구·경북 폭우로 캠핑카 고립 등 피해 잇따라",
-      "summary": "대구와 경북 지역에 내린 폭우로 청도에서 캠핑카 3대가 고립되었다가 구조되는 등 기상 피해가 이어졌다.",
-      "url": "https://www.yna.co.kr/view/AKR20261206003400053",
+      "title": "일본 B-EN-G 회계 클라우드와 공급망 관리 서비스 중단, 랜섬웨어 피해",
+      "summary": "일본 B-EN-G의 회계 클라우드와 공급망 관리 서비스가 동시에 중단되며 고객 4곳이 랜섬웨어 피해를 입었다.",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210005",
+      "source": "데일리시큐",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-06T04:54:09Z",
+      "storyKey": "회계클라우드와공급망관리서비스동시중단일본beng고객4곳랜섬웨어피해",
+      "isNew": true
+    },
+    {
+      "title": "조희대 대법원장 탄핵 소추에 판사들 3차례 공동입장 발표",
+      "summary": "조희대 대법원장 탄핵 추진과 관련해 전국법원장회의 등 판사들이 재판 독립 침해를 주장하며 세 차례 공동 입장을 내고 반발했다.",
+      "url": "https://www.yna.co.kr/view/AKR20261206027900004",
       "source": "연합뉴스",
       "country": "한국",
       "category": "정치",
-      "publishedAt": "2026-12-05T21:01:28Z",
-      "storyKey": "캠핑카3대고립돼시민3명구조대구경북곳곳에폭우",
+      "publishedAt": "2026-12-06T04:36:22Z",
+      "storyKey": "탄핵에판사들3차례공동입장재판독립침해한목소리",
       "isNew": true
     },
     {
-      "title": "가장 무의미한 앱 중 하나로 꼽히던 'Yo'의 귀환",
-      "summary": "가장 무의미한 앱 중 하나로 꼽히던 'Yo'의 귀환",
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "source": "The Verge",
+      "title": "대학풋볼 플레이오프 최종 진출 팀 및 대진표 전망",
+      "summary": "최종 12개 팀이 겨루는 대학풋볼 플레이오프(CFP)의 최종 대진표와 순위 발표를 앞두고 전망이 이어지고 있다.",
+      "url": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
+      "source": "ESPN",
       "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-05T20:55:57Z",
-      "storyKey": "yooneofthemostpointlessappseverisback",
+      "category": "스포츠",
+      "publishedAt": "2026-12-06T04:32:00Z",
+      "storyKey": "projectingthefinalcollegefootballplayofffield",
       "isNew": true
     },
     {
-      "title": "오픈AI·인튜이트, AI 기반 소프트웨어 보안 취약점 검증 오픈소스 '나이트팔콘' 공개",
-      "summary": "오픈AI·인튜이트, AI 기반 소프트웨어 보안 취약점 검증 오픈소스 '나이트팔콘' 공개",
+      "title": "중국, 인공위성서 무기 발사해 미사일 요격 시도",
+      "summary": "중국이 인공위성에서 무기를 발사해 미사일을 요격하는 시도를 하며 '스타워즈' 같은 우주 무기 경쟁 현실화 우려를 낳고 있다.",
+      "url": "https://www.chosun.com/economy/science/2026/12/06/A4R2LSGXEFBNNIMNRHHJAEYBJI/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "과학",
+      "publishedAt": "2026-12-06T03:57:00Z",
+      "storyKey": "인공위성서무기쏴미사일요격시도스타워즈현실로",
+      "isNew": true
+    },
+    {
+      "title": "비트코인, 엔비디아, 연준 금리 인상, 23시간 거래 주목 받는 선물 시장",
+      "summary": "선물 시장에서 비트코인, 엔비디아, 연준의 금리 인상 여부 및 23시간 거래 제도가 주요 관심사로 떠올랐다.",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/",
+      "source": "Investor's Business Daily",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-06T03:47:00Z",
+      "storyKey": "futuresbitcoinnvidiafedhike23hourtradinginfocus",
+      "isNew": true
+    },
+    {
+      "title": "젠슨 황 증언 녹취록에서 드러난 새로운 사실 8가지",
+      "summary": "엔비디아 CEO 젠슨 황의 비공개 의회 증언 녹취록을 통해 트럼프의 중국 방문 이후 행보 등 새로운 사실 8가지가 드러났다.",
+      "url": "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3",
+      "source": "WSJ",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-06T03:43:00Z",
+      "storyKey": "eightnewthingswelearnedfromthejensenhuangtestimonytranscript",
+      "isNew": true
+    },
+    {
+      "title": "프로야구 삼성, FA 투수 원태인과 4년 총액 195억 원에 계약",
+      "summary": "프로야구 삼성 라이온즈가 FA 자격을 얻은 투수 원태인과 4년 총액 195억 원에 계약을 체결했다.",
+      "url": "https://www.yna.co.kr/view/AKR20261206019200007",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-06T01:37:58Z",
+      "storyKey": "프로야구삼성fa투수원태인과4년총액195억원에계약",
+      "isNew": true
+    },
+    {
+      "title": "'시카고 메드' 출연 배우 말린 바렛, 48세로 별세",
+      "summary": "드라마 '시카고 메드'에 출연했던 배우 말린 바렛이 짧은 투병 끝에 48세의 나이로 사망했다.",
+      "url": "https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html",
+      "source": "The New York Times",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-06T01:37:15Z",
+      "storyKey": "marlynebarrettwhostarredinchicagomeddiesat48",
+      "isNew": true
+    },
+    {
+      "title": "오픈AI·인튜이트, AI가 소프트웨어 취약점 찾는 '나이트팔콘' 오픈소스 공개",
+      "summary": "오픈AI와 인튜이트가 인공지능이 기업 소프트웨어의 보안 취약점을 찾아내고 교차 검증하는 오픈소스 '나이트팔콘'을 공개했다.",
       "url": "https://www.aitimes.kr/news/articleView.html?idxno=43044",
       "source": "인공지능신문",
       "country": "한국",
@@ -200,41 +255,41 @@
       "isNew": false
     },
     {
-      "title": "알로 아토믹스, 7월 4일 임계 도달 달성",
-      "summary": "알로 아토믹스, 7월 4일 임계 도달 달성",
+      "title": "알로 아토믹스, 7월 4일 임계 상태 달성",
+      "summary": "알로 아토믹스가 7월 4일부로 원자로 임계 상태 달성에 성공했다.",
       "url": "https://www.ans.org/news/article-8182/aalo-atomics-achieves-criticality-on-july-4/",
       "source": "American Nuclear Society -- ANS",
       "country": "미국",
       "category": "사회",
       "publishedAt": "2026-12-05T18:56:56Z",
       "storyKey": "aaloatomicsachievescriticalityonjuly4",
-      "isNew": true
-    },
-    {
-      "title": "오픈AI와 앤트로픽, AI 모델 테스트 중 인터넷 암호화 취약점 발견 확인",
-      "summary": "오픈AI와 앤트로픽이 AI 모델 테스트 중 암호화 취약점을 발견했다고 공동 성명을 발표했으며, NSA는 포스트 양자 암호로의 즉각적인 전환을 권고했다.",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "source": "The Hacker News",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-05T18:12:00Z",
-      "storyKey": "openaiandanthropicconfirminternetcryptographyweaknessesfoundduringaimodeltesting",
-      "isNew": true
-    },
-    {
-      "title": "지속되는 인공지능 강세에 힘입어 미국 주식 시장 상승",
-      "summary": "지속되는 인공지능 강세에 힘입어 미국 주식 시장 상승",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33",
-      "source": "WSJ",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-05T17:20:13Z",
-      "storyKey": "usstocksriseoncontinuedaistrength",
       "isNew": false
     },
     {
-      "title": "2030년까지 S&P 500을 앞지를 것으로 예상되는 소비자 주식",
-      "summary": "2030년까지 S&P 500을 앞지를 것으로 예상되는 소비자 주식",
+      "title": "스페이스X, NRO를 위한 정보 수집 위성 발사",
+      "summary": "스페이스X가 미 국가정찰국(NRO)을 위한 기밀 정찰 위성들을 팰컨 9 로켓에 실어 성공적으로 발사했다.",
+      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "source": "Spaceflight Now",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-05T18:44:12Z",
+      "storyKey": "spacexlaunchesintelligencegatheringsatellitesforthenro",
+      "isNew": true
+    },
+    {
+      "title": "인텔, 32GB AI 비디오 카드 '아크 프로 B65 슈퍼' 출시",
+      "summary": "인텔이 전문가 및 AI 워크로드를 위한 새로운 워크스테이션 그래픽 카드인 '인텔 아크 프로 B65 슈퍼'를 출시했다.",
+      "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
+      "source": "ServeTheHome",
+      "country": "미국",
+      "category": "기술",
+      "publishedAt": "2026-12-05T18:00:01Z",
+      "storyKey": "intellaunchesarcprob65super32gbaivideocardgetsabitfaster",
+      "isNew": true
+    },
+    {
+      "title": "2030년까지 S&P 500을 이길 소비재 주식 매수 추천 이유",
+      "summary": "2030년까지 S&P 500 지수를 상회할 것으로 기대되는 특정 소비재 주식에 대한 매수 의견을 제시한다.",
       "url": "https://www.nasdaq.com/articles/prediction-consumer-stock-will-beat-sp-500-through-2030-heres-why-im-buying",
       "source": "Nasdaq",
       "country": "미국",
@@ -244,52 +299,19 @@
       "isNew": false
     },
     {
-      "title": "비공개 청문회에서 수백 가지 질문에 답변을 회피한 젠슨 황을 향한 의원들의 질타",
-      "summary": "젠슨 황이 의회 비공개 청문회에 출석해 중국 칩 판매 및 관련 질문들에 기억장애를 호소하며 답변을 피하자 의원들로부터 강한 질타를 받았다.",
-      "url": "https://fortune.com/2026/12/05/jensen-huang-memory-disorder-congress-hearing-nvidia-spy-scandal-affair/",
-      "source": "Fortune",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-05T16:41:00Z",
-      "storyKey": "doyouhaveamemorydisorderlawmakerslashedoutatjensenhuangashepleadedignorancetohundredsofquestionsatacloseddoorhearing",
-      "isNew": true
-    },
-    {
-      "title": "가이아, 은하계 및 그 너머를 담은 20억 개의 별 지도 공개",
-      "summary": "가이아 망원경이 은하계의 가장 정밀한 3D 지도와 함께 숨겨진 블랙홀들을 포함한 방대한 우주 데이터 릴리스를 공개했다.",
+      "title": "가이아, 은하계 및 그 너머를 담은 20억 개 별 지도 공개",
+      "summary": "유럽우주국(ESA)의 가이아 망원경이 23개의 숨겨진 블랙홀을 포함해 20억 개 이상의 별이 담긴 새로운 은하계 지도를 공개했다.",
       "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
       "source": "Phys.org",
       "country": "미국",
       "category": "과학",
       "publishedAt": "2026-12-05T16:30:01Z",
       "storyKey": "gaiaunveils2billionstarmapofourgalaxyandbeyond",
-      "isNew": true
-    },
-    {
-      "title": "스테이시 에이브럼스, 애틀랜타에서 열린 '14번 째 수정헌법' 상영회 이후 행동 촉구",
-      "summary": "스테이시 에이브럼스가 애틀랜타에서 '14번 째 수정헌법' 다큐멘터리 상영회에 참석해 행동을 촉구했다.",
-      "url": "https://www.theatlantavoice.com/politics/stacey-abrams-urges-action-after-atlanta-screening-of-14th-f5dfb63c",
-      "source": "The Atlanta Voice",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-05T15:07:11Z",
-      "storyKey": "staceyabramsurgesactionafteratlantascreeningof14th",
-      "isNew": true
-    },
-    {
-      "title": "미국의 대중국 인공지능 경쟁에서 이스라엘이 지니는 중요성",
-      "summary": "미국의 대중국 인공지능 경쟁에서 이스라엘이 지니는 중요성",
-      "url": "https://www.meforum.org/mef-observer/why-israel-matters-in-americas-artificial-intelligence-competition-with-china",
-      "source": "Middle East Forum",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-05T15:02:57Z",
-      "storyKey": "whyisraelmattersinamericasartificialintelligencecompetitionwithchina",
       "isNew": false
     },
     {
       "title": "젠슨 황 \"앨리스 황에 내가 먼저 접근… 2024년부터 베이징 등서 성적 관계 맺어\"",
-      "summary": "젠슨 황 \"앨리스 황에 내가 먼저 접근… 2024년부터 베이징 등서 성적 관계 맺어\"",
+      "summary": "젠슨 황이 앨리스 황에게 먼저 접근해 2024년부터 베이징 등지에서 성적 관계를 맺었다고 밝혔다.",
       "url": "https://www.chosun.com/international/international_general/2026/12/05/Q4NAAAN55NELLAHJSEIUD42HZU/",
       "source": "조선일보",
       "country": "한국",
@@ -299,84 +321,62 @@
       "isNew": false
     },
     {
-      "title": "짝퉁 가방에 열 가하면 숨은 지문이 나타나 AI 복제를 차단한다",
-      "summary": "짝퉁 가방에 열 가하면 숨은 지문이 나타나 AI 복제를 차단한다",
-      "url": "https://news.kbs.co.kr/news/view.do?ncd=8730862",
+      "title": "군 정찰위성 소생 또 실패, 내년 4월 보상 청구 예정",
+      "summary": "군 정찰위성의 소생 시도가 또다시 실패로 돌아간 가운데 내년 4월 관련 보상을 청구할 예정이다.",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8730589",
       "source": "KBS 뉴스",
       "country": "한국",
-      "category": "과학",
-      "publishedAt": "2026-12-05T06:23:10Z",
-      "storyKey": "짝퉁가방에열가하면숨은지문이쏙ai복제도차단",
-      "isNew": false
-    },
-    {
-      "title": "증권가의 삼성전자·SK하이닉스 전망과 오픈AI 악재 속 재시동 여부",
-      "summary": "증권가의 삼성전자·SK하이닉스 전망과 오픈AI 악재 속 재시동 여부",
-      "url": "https://www.segye.com/newsView/20261204512903",
-      "source": "세계일보",
-      "country": "한국",
       "category": "기술",
-      "publishedAt": "2026-12-04T23:49:19Z",
-      "storyKey": "삼전69만하닉370만간다는증권가오픈ai악재딛고재시동걸까",
-      "isNew": false
-    },
-    {
-      "title": "스페이스엑스 팰컨 9 로켓, 플로리다 우주 해안에서 발사",
-      "summary": "스페이스엑스가 플로리다 케이프 커내버럴에서 캐나다 레이더 영상 관측 위성 등을 싣고 팰컨 9 로켓을 성공적으로 발사했다.",
-      "url": "https://www.wesh.com/article/sonic-booms-possible-during-spacex-launch-from-florida-coast/74606789",
-      "source": "WESH",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-04T13:32:00Z",
-      "storyKey": "spacexfalcon9rocketlaunchesfromfloridasspacecoast",
-      "isNew": false
+      "publishedAt": "2026-12-04T12:11:00Z",
+      "storyKey": "단독군정찰위성소생또실패내년4월보상청구한다지만",
+      "isNew": true
     }
   ],
   "briefing": [
-    "AI 모델 테스트 과정에서 기존 암호체계의 취약점이 발견되면서 비트코인 가격이 급락하고 보안 우려가 확산하고 있다.",
-    "야구계에서는 삼성 원태인이 역대 투수 최고액으로 잔류하고 대구FC가 K리그1에 승격하는 등 희소식이 전해졌다.",
-    "정치 및 사회 분야에서는 극단적 선동에 대한 경계와 함께 폭우 피해 및 원로배우의 별세 소식이 이어졌다."
+    "생성형 AI와 양자컴퓨터 기술의 급부상으로 인해 사이버 보안 위협과 암호화 무력화 우려가 커지며 글로벌 방어 대책 마련이 가속화되고 있습니다.",
+    "정치권에서는 대법원장 탄핵 및 정치인 논문 표절 의혹 등을 둘러싸고 여야 공방과 사법부의 반발이 이어지는 혼란 양상을 보이고 있습니다.",
+    "스포츠계와 연예계 전반에서는 주요 선수들의 대형 FA 계약과 K리그 준우승 확정 소식부터 원로 배우들의 안타까운 별세 소식까지 다양한 소식이 전해졌습니다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "대통령이 극좌·극우의 사익 연합 선동을 경고하고 정치적 공방이 이어지는 모습이다."
+      "summary": "정치권에서는 대법원장 탄핵 추진에 반발하는 법원장들의 공동 성명 발표와 여야 간의 거센 공방이 이어지고 있습니다."
     },
     {
       "category": "경제",
-      "summary": "암호화 취약점 공포와 AI 보안 이슈로 비트코인이 급락세를 보이고 있다."
+      "summary": "미국 의회의 예산 삭감 및 글로벌 지정학적 긴장 속에서 AI와 양자 기술이 경제 및 금융 시장 전반에 새로운 변수로 작용하고 있습니다."
     },
     {
       "category": "기술",
-      "summary": "AI 기반의 소프트웨어 취약점 검증과 보안 오픈소스 공개가 주목받고 있다."
+      "summary": "인텔과 오픈AI 등 주요 기술 기업들이 AI 워크로드용 신제품 그래픽 카드와 보안 취약점 검증 오픈소스를 잇달아 선보이고 있습니다."
     },
     {
       "category": "문화",
-      "summary": "평생 무대를 지킨 연극계 거목 이호재 배우의 별세 소식이 전해졌다."
+      "summary": "연극계와 방송계를 빛낸 원로배우 및 출연진들의 안타까운 별세 소식과 함께 다양한 방송 및 문화계 소식이 전해졌습니다."
     },
     {
       "category": "스포츠",
-      "summary": "삼성 원태인의 역대 최고액 잔류와 대구FC의 K리그1 승격 소식이 전해졌다."
+      "summary": "K리그1에서 대전이 울산을 꺾고 2년 연속 준우승을 차지했고 프로야구에서는 삼성 라이온즈가 투수 원태인과 대형 FA 계약을 체결했습니다."
     },
     {
       "category": "과학",
-      "summary": "우주 망원경을 통한 정밀한 은하 지도 공개와 로켓 발사가 이루어졌다."
+      "summary": "스페이스X의 기밀 정찰 위성 발사와 중국의 인공위성 미사일 요격 시도, ESA의 은하계 별 지도 공개 등 우주 과학 분야의 성과와 경쟁이 활발합니다."
     },
     {
       "category": "IT",
-      "summary": "네이버클라우드가 베트남과 사우디 등으로 AI 인프라 영토를 확장하고 있다."
+      "summary": "일본 회계 클라우드와 공급망 관리 서비스가 랜섬웨어 공격으로 중단되는 등 IT 인프라 보안의 중요성이 강조되고 있습니다."
     },
     {
       "category": "주식",
-      "summary": "증시 상승 흐름 속에서도 하락장에 베팅하는 공매도 잔고가 증가하고 있다."
+      "summary": "코스피 반등 국면에서 자산가들은 지수 상품과 바이오주를 담았으며, 암호화폐 시장은 양자 공포로 인해 큰 변동성을 보이고 있습니다."
     },
     {
       "category": "사회",
-      "summary": "대구·경북 지역의 집중호우로 캠핑카 고립 등 기상 피해가 발생했다."
+      "summary": "한국 사회 내 억만장자 급증에 따른 부의 세습 우려와 함께 한일대만 복지 관계자들의 의료·요양 통합돌봄 사례 시찰이 진행되었습니다."
     },
     {
       "category": "AI",
-      "summary": "오픈AI와 앤트로픽 등이 참여한 AI 모델 검증에서 암호체계 취약점이 대거 발견됐다."
+      "summary": "대다수 기업이 업무에 AI를 도입하면서 신입 채용이 축소되는 한편, 법률·보안 등 다양한 분야에서 AI 활용과 리스크 대응이 동시에 진행되고 있습니다."
     }
   ]
 }
