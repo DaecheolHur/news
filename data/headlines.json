@@ -1,306 +1,317 @@
 {
-  "generatedAt": "2026-12-06T20:40:13.275413Z",
+  "generatedAt": "2026-12-07T02:39:07.476096Z",
   "items": [
     {
-      "title": "AI 커닝 비상인데 국내 시험 규정에 'AI 금지' 없어… 기준 고쳐야",
-      "summary": "AI 커닝 문제에 대응하기 위해 국내 시험 규정의 미비점을 지적하며 기준을 고쳐야 한다는 목소리가 나온다.",
-      "url": "https://stock.mk.co.kr/news/view/1212166",
-      "source": "매일경제 마켓",
+      "title": "최저가 비교 후 자동 후기까지 작성하는 AI 비서 간의 경쟁 심화",
+      "summary": "AI 비서들이 최저가를 골라내고 자동으로 후기를 작성하는 등 서비스 경쟁이 본격화되고 있다.",
+      "url": "https://imnews.imbc.com/news/2026/econo/article/6871463_36932.html",
+      "source": "MBC 뉴스",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-07T02:09:58Z",
+      "storyKey": "최저가골라내더니자동후기줄줄이이젠ai비서끼리싸워요",
+      "isNew": true
+    },
+    {
+      "title": "LG에너지솔루션, 외부 사이버 공격으로 글로벌 생산 활동 중단 및 안전성 점검",
+      "summary": "LG에너지솔루션이 외부의 사이버 공격을 받아 국내외 모든 사업장의 생산 활동을 중단하고 안전성 점검에 들어갔다.",
+      "url": "https://imnews.imbc.com/news/2026/econo/article/6871461_36932.html",
+      "source": "MBC 뉴스",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2026-12-07T02:05:15Z",
+      "storyKey": "lg에너지솔루션외부사이버공격으로글로벌생산활동중단",
+      "isNew": true
+    },
+    {
+      "title": "NHN두레이에 이어 NHN클라우드도 엔비디아 GPU 드라이버 취약점으로 해킹 피해 발생",
+      "summary": "NHN두레이에 이어 NHN클라우드 역시 엔비디아 GPU 드라이버 취약점으로 인해 해킹 피해를 입었다.",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147808",
+      "source": "보안뉴스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-07T02:01:35Z",
+      "storyKey": "nhn두레이이어nhn클라우드해킹엔비디아gpu드라이버취약점때문",
+      "isNew": true
+    },
+    {
+      "title": "데이터 보안 우려와 암호화 투자 증가로 호주 사이버 보안 관련 주가 상승세 지속",
+      "summary": "데이터 보안에 대한 우려가 커지고 암호화 관련 투자가 늘어나면서 호주 사이버 보안 기업들의 주가가 상승세를 이어가고 있다.",
+      "url": "https://www.reuters.com/legal/litigation/australian-cybersecurity-stocks-extend-rally-data-security-fears-stoke-2026-12-07/",
+      "source": "Reuters",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-07T01:57:56Z",
+      "storyKey": "australiancybersecuritystocksextendrallyasdatasecurityfearsstokeencryptionbets",
+      "isNew": true
+    },
+    {
+      "title": "오현규 교체 출전해 2골 1도움 맹활약…이강인·조규성도 도움 기록",
+      "summary": "오현규가 후반전에 투입되어 2골 1도움을 기록하며 팀의 대승을 이끌었고 이강인과 조규성도 도움을 보탰다.",
+      "url": "https://www.ytn.co.kr/_ln/0107_202612071035062944",
+      "source": "YTN",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-07T01:35:00Z",
+      "storyKey": "오현규후반만뛰고도2골1도움이강인조규성도움",
+      "isNew": true
+    },
+    {
+      "title": "SK에코플랜트, 지속가능경영 국내외 평가에서 연이어 호평 받아",
+      "summary": "SK에코플랜트가 국내외 지속가능경영 평가에서 긍정적인 평가를 받으며 경쟁력을 입증했다.",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261207049600003",
+      "source": "연합뉴스",
       "country": "한국",
       "category": "사회",
-      "publishedAt": "2026-12-06T20:30:01Z",
-      "storyKey": "ai커닝비상인데국내시험규정엔ai금지없어기준고쳐야",
+      "publishedAt": "2026-12-07T01:10:04Z",
+      "storyKey": "sk에코플랜트지속가능경영국내외평가서연이어호평",
       "isNew": true
     },
     {
-      "title": "NHN클라우드 해킹 사고… 긴급 보안 조치 진행",
-      "summary": "NHN클라우드에서 해킹 사고가 발생해 긴급 보안 조치가 진행되고 있다.",
-      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261207052307ndY",
-      "source": "연합뉴스TV",
+      "title": "브루클린 지하철역에서 셰프가 무차별 폭행으로 사망하며 승객들의 공포 확산",
+      "summary": "브루클린 지하철 승강장에서 12세 소년을 포함한 청소년들에게 무차별 폭행을 당한 셰프가 머리 부상을 입고 사망했다.",
+      "url": "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html",
+      "source": "The New York Times",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-07T01:03:36Z",
+      "storyKey": "fatalbeatingofchefonsubwayplatformrekindlespassengersfears",
+      "isNew": true
+    },
+    {
+      "title": "코스피, 급락 이후 반등하며 1.9% 오른 5341선으로 출발",
+      "summary": "코스피가 최근의 급락세를 딛고 1.9% 상승한 5341선에서 장을 시작했다.",
+      "url": "https://www.sisajournal-e.com/news/articleViewAmp.html?idxno=425588",
+      "source": "시사저널e",
       "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-06T20:23:00Z",
-      "storyKey": "nhn클라우드해킹사고긴급보안조치진행",
+      "category": "주식",
+      "publishedAt": "2026-12-07T00:38:01Z",
+      "storyKey": "e마켓오프닝코스피19올라5341출발급락뒤반등",
       "isNew": true
     },
     {
-      "title": "AI 시대, 사이버 보안 패러다임을 바꿔야",
-      "summary": "AI 시대의 도래에 따라 기존의 사이버 보안 패러다임을 전면적으로 전환해야 한다.",
-      "url": "https://www.sedaily.com/article/20123269",
-      "source": "서울경제",
+      "title": "미국 의회 청문회 출석한 젠슨 황 엔비디아 CEO, 국가 안보 이익 무시 질타 받아",
+      "summary": "엔비디아 CEO 젠슨 황이 미국 의회 청문회에 출석해 국가 안보 이익을 무시했다는 질타를 받았으며 관련 조사가 이어지고 있다.",
+      "url": "https://www.cbsnews.com/news/jensen-huang-lingering-questions-affair-china-chips-60-minutes/",
+      "source": "CBS News",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-07T00:37:07Z",
+      "storyKey": "nvidiaceojensenhuangshowedcompletedisregardforussecurityinterestslawmakersays",
+      "isNew": true
+    },
+    {
+      "title": "LA 비평가협회상 최우수작품상에 '포시블 러브' 선정…전도연 배우상 수상",
+      "summary": "LA 비평가협회상에서 '포시블 러브'가 최우수작품상을 차지했고 배우 전도연이 연기상을 수상했다.",
+      "url": "https://deadline.com/2026/12/los-angeles-film-critics-association-2026-awards-winners-list-1237241916/",
+      "source": "Deadline",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-06T23:55:00Z",
+      "storyKey": "possiblelovewinsbestpictureatlosangelesfilmcriticsassociation2026awardsfullwinnerslist",
+      "isNew": true
+    },
+    {
+      "title": "지역사회공헌 인정 기업 및 기관 총 771개소 선정",
+      "summary": "사회 공헌 활동에 기여한 기업과 기관 총 771개소가 지역사회공헌 인정 기업으로 선정되었다.",
+      "url": "http://www.bokjitimes.com/news/articleView.html?idxno=45024",
+      "source": "복지타임즈",
       "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-06T20:00:00Z",
-      "storyKey": "백상논단ai시대사이버보안패러다임을바꿔야",
+      "category": "사회",
+      "publishedAt": "2026-12-06T23:50:53Z",
+      "storyKey": "지역사회공헌인정기업기관771개소선정",
       "isNew": true
     },
     {
-      "title": "강금실 “국보법 폐지, 안보 지형상 현명한 선택 아니야”",
-      "summary": "강금실 전 장관이 청문회를 앞두고 국가보안법 폐지는 안보 지형상 현명한 선택이 아니라고 밝혔다.",
-      "url": "https://www.donga.com/news/Politics/article/all/20261207/135152183/2",
-      "source": "동아일보",
+      "title": "대통령 지지율 35.3%로 하락, 국민의힘은 4주 연속 민주당 오차범위 밖 우세",
+      "summary": "대통령 지지율이 35.3%로 하락한 가운데 국민의힘이 4주 연속 오차범위 밖에서 민주당을 앞섰다.",
+      "url": "https://www.khan.co.kr/article/202612070837001",
+      "source": "경향신문",
       "country": "한국",
       "category": "정치",
-      "publishedAt": "2026-12-06T19:30:00Z",
-      "storyKey": "강금실국보법폐지안보지형상현명한선택아냐",
+      "publishedAt": "2026-12-06T23:37:00Z",
+      "storyKey": "이대통령지지율3531p하락국민의힘4주연속오차범위밖민주당앞서리얼미터",
       "isNew": true
     },
     {
-      "title": "엔비디아 CEO 의회 청문회 이후 혼조세 마감한 미 증시",
-      "summary": "엔비디아 CEO의 미 의회 청문회 출석 이후 미국 주식시장이 혼조세를 기록했다.",
+      "title": "미국에서 '세이브 아워 베이컨 법안' 최종 부결",
+      "summary": "미국 의회에서 추진되던 '세이브 아워 베이컨 법안'이 최종적으로 부결됐다.",
+      "url": "https://www.humaneworld.org/en/blog/save-our-bacon-act-defeated-farm-bill-prop-12",
+      "source": "Humane World for Animals",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2026-12-06T23:32:20Z",
+      "storyKey": "majorvictorythesaveourbaconacthasbeendefeated",
+      "isNew": true
+    },
+    {
+      "title": "뉴욕증시, 사상 첫 23시간 거래 도입과 연방준비제도 회의를 앞두고 상승세",
+      "summary": "미국 증시가 하루 23시간 거래되는 새로운 시스템의 도입과 연준 회의를 앞두고 소폭 상승했다.",
+      "url": "https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0",
+      "source": "Barron's",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-06T23:27:00Z",
+      "storyKey": "stockfuturesedgehigheraheadofhistoric23hourtradinglaunchandfedweek",
+      "isNew": true
+    },
+    {
+      "title": "NHN클라우드 광주 데이터센터 해킹 피해 발생…개인정보 유출 여부는 미확인",
+      "summary": "NHN클라우드 광주 데이터센터가 해킹 피해를 입었으나 개인정보 유출 여부는 아직 확인되지 않았다.",
+      "url": "https://www.yna.co.kr/view/AKR20261207016800017",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-06T23:05:06Z",
+      "storyKey": "nhn클라우드광주데이터센터해킹개인정보유출은미확인",
+      "isNew": true
+    },
+    {
+      "title": "비트코인 가격 4만 달러대로 폭락…일각서 전량 매도 소문 확산",
+      "summary": "비트코인이 4만 달러대로 급락하며 대량 매도와 손절 사태가 이어지고 있다.",
+      "url": "https://www.mk.co.kr/news/stock/12227368",
+      "source": "매일경제",
+      "country": "한국",
+      "category": "기술",
+      "publishedAt": "2026-12-06T22:09:24Z",
+      "storyKey": "비트코인다팔았다4만달러대로폭락부자아빠도손절했다는데",
+      "isNew": true
+    },
+    {
+      "title": "가수 이승기가 전세금 분쟁과 재산 관련 질문에 솔직한 심경을 밝혀",
+      "summary": "이승기가 105억 원의 전세금 분쟁과 재산을 묻는 학생들의 질문에 자신의 생각을 솔직하게 털어놓았다.",
+      "url": "https://www.mk.co.kr/news/entertain/12227365",
+      "source": "매일경제",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-12-06T21:49:27Z",
+      "storyKey": "이승기1박2일다시본다는05년생들앞에서되돌리다열창내가뭐라고참",
+      "isNew": true
+    },
+    {
+      "title": "인공지능의 암호 해킹 우려 현실화되며 비트코인 한 달 새 반토막",
+      "summary": "인공지능 기술로 인해 암호가 뚫릴 수 있다는 우려가 현실화되면서 비트코인 가격이 한 달 만에 반토막 났다.",
+      "url": "https://www.donga.com/news/Economy/article/all/20261207/135152457/2",
+      "source": "동아일보",
+      "country": "한국",
+      "category": "기술",
+      "publishedAt": "2026-12-06T19:30:00Z",
+      "storyKey": "ai에암호뚫릴수있다소문이사실로비트코인한달새반토막",
+      "isNew": true
+    },
+    {
+      "title": "미국 와이오밍주 기업들, 일상 업무에 인공지능 도입 가속화",
+      "summary": "미국 와이오밍주의 기업들이 초급 단계의 업무를 인공지능에 맡기는 사례가 늘고 있다.",
+      "url": "https://cowboystatedaily.com/2026/12/06/artificial-intelligence-is-already-doing-entry-level-jobs-for-wyoming-businesses/",
+      "source": "Cowboy State Daily",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-06T19:00:00Z",
+      "storyKey": "artificialintelligenceisalreadydoingentryleveljobsforwyomingbusinesses",
+      "isNew": true
+    },
+    {
+      "title": "'시카고 매드' 출연 배우 말린 배럿 향년 48세로 별세",
+      "summary": "드라마 '시카고 매드'에 출연했던 배우 말린 배럿이 48세를 일기로 세상을 떠났다.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-dead-chicago-med-cast-tributes-1236770310/",
+      "source": "The Hollywood Reporter",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-06T18:46:09Z",
+      "storyKey": "chicagomedstarspaytributetomarlynebarrettatrulygiftedactor",
+      "isNew": true
+    },
+    {
+      "title": "엔비디아 CEO의 상원 증언 여파로 미국 주식 시장 혼조세 마감",
+      "summary": "엔비디아 CEO의 미국 상원 증언 이후 불확실성이 커지면서 미국 주식 시장이 혼조세를 보였다.",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470",
       "source": "WSJ",
       "country": "미국",
       "category": "주식",
       "publishedAt": "2026-12-06T18:41:11Z",
       "storyKey": "usstocksmixedafternvidiaceossenatetestimony",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "엔비디아 CEO 의회 증언을 둘러싼 논란과 관심",
-      "summary": "엔비디아 CEO 젠슨 황의 미 의회 청문회 증언을 두고 정치권의 공방과 함께 백악관의 사전 가이드라인 제공 및 각국 언론의 비상한 관심이 이어졌다.",
-      "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448",
-      "source": "ABC News - Breaking News, Latest News and Videos",
+      "title": "대학풋볼 플레이오프 최종 순위 발표…웨이크 포레스트 4위, 텍사스 5위 기록",
+      "summary": "대학풋볼 플레이오프 최종 랭킹에서 웨이크 포레스트가 4위에 올랐고 텍사스가 5위를 기록했다.",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-top-25-selection-sunday-2026/",
+      "source": "CBS Sports",
       "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-06T18:06:32Z",
-      "storyKey": "nvidiaceojensenhuangcertainlydidnttellusthewholetruthgoprepmoolenaarsays",
+      "category": "스포츠",
+      "publishedAt": "2026-12-06T18:07:19Z",
+      "storyKey": "collegefootballplayoffrankingswakeforestsurgesintotopfourtexaslandsatno5infinaltop25",
       "isNew": true
     },
     {
-      "title": "인공지능 주식 폭락… 투자자들의 대응 방안은",
-      "summary": "인공지능 관련 주식이 급락세를 보이는 가운데 투자자들의 적절한 대응 방안이 주목받고 있다.",
+      "title": "인공지능 관련 주가 급락 속 투자자들의 대응 방안 고심",
+      "summary": "인공지능 관련 주식이 하락세를 보이면서 투자자들의 고민이 깊어지고 있다.",
       "url": "https://www.nasdaq.com/articles/artificial-intelligence-stocks-are-crashing-what-should-investors-do-now",
       "source": "Nasdaq",
       "country": "미국",
       "category": "AI",
       "publishedAt": "2026-12-06T17:58:00Z",
       "storyKey": "artificialintelligencestocksarecrashingwhatshouldinvestorsdonow",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "미국 대학 플레이오프에서 텍사스를 제치고 4번 시드 차지한 웨이크 포레스트",
-      "summary": "웨이크 포레스트가 텍사스를 제치고 대학 미니언즈 플레이오프 4번 시드에 올랐으며 12개 팀이 내셔널 타이틀을 두고 경쟁하게 되었다.",
-      "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff",
-      "source": "ESPN",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-06T17:32:00Z",
-      "storyKey": "wakeforestgetsno4seedovertexasincollegefootballplayoff",
-      "isNew": true
-    },
-    {
-      "title": "로드킬 막고 보행자 지킨다… 교통안전 지키는 AI",
-      "summary": "인공지능 기술이 로드킬을 방지하고 보행자의 안전을 지키는 교통안전 분야에 활용되고 있다.",
-      "url": "https://www.ytn.co.kr/_ln/0115_202612070223250231",
-      "source": "YTN",
-      "country": "한국",
-      "category": "AI",
-      "publishedAt": "2026-12-06T17:23:00Z",
-      "storyKey": "로드킬막고보행자지킨다교통안전지키는ai",
-      "isNew": true
-    },
-    {
-      "title": "앨라배마 항만청, 사이버 보안 강화 추진",
-      "summary": "미국 앨라배마 항만청이 사이버 보안 역량을 강화하고 있다.",
-      "url": "https://www.fox10tv.com/2026/12/06/alabama-port-authority-strengthening-cybersecurity/",
-      "source": "FOX10 News",
-      "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-06T16:30:00Z",
-      "storyKey": "alabamaportauthoritystrengtheningcybersecurity",
-      "isNew": true
-    },
-    {
-      "title": "원태인 잡은 삼성, 외부 FA 없이 우승 공신 전병우와 C등급 유지 총력전",
-      "summary": "삼성 라이온즈가 원태인과 4년 최대 195억 원에 계약한 가운데, 외부 FA 없이 보상선수가 없는 C등급인 전병우를 지키기 위한 총력전에 돌입했다.",
-      "url": "https://www.chosun.com/sports/baseball/2026/12/07/G5TGKYZUHE3WIOJQMIYDOZBQMU/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-06T16:19:00Z",
-      "storyKey": "외부fa없습니다195억원원태인잡은삼성이제우승공신전병우에총력전보상선수없는c등급지켜낼까",
-      "isNew": true
-    },
-    {
-      "title": "포트후드 총기 난사범 니달 하산, 총살형 집행에 증인들의 반응 이어져",
-      "summary": "미국 군 역사상 수십 년 만에 포트후드 총기 난사범 니달 하산에 대한 총살형이 집행되면서 생존자와 증인들의 소감이 이어졌다.",
-      "url": "https://theintercept.com/2026/12/06/nidal-hasan-firing-squad-execution/",
-      "source": "The Intercept",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-06T15:38:24Z",
-      "storyKey": "witnessesreacttonidalhasanssurrealfiringsquadexecution",
-      "isNew": true
-    },
-    {
-      "title": "5000선 유지할까? 코스피 심층 진단",
-      "summary": "코스피 지수가 5000선을 계속 유지할 수 있을지에 대한 심층적인 진단이 이뤄지고 있다.",
-      "url": "https://www.chosun.com/economy/money/2026/12/07/JPLRF33Y5NDJDNSLUHAW424CLI/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "주식",
-      "publishedAt": "2026-12-06T15:36:00Z",
-      "storyKey": "5000선유지할까코스피심층진단",
-      "isNew": true
-    },
-    {
-      "title": "애플, 아이폰 교체 대신 AI를 위한 iOS 재설계 필요",
-      "summary": "애플이 아이폰을 대체하는 대신 인공지능 시대에 맞춰 iOS를 새롭게 재구상해야 한다는 분석이 제기됐다.",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
-      "source": "Bloomberg",
+      "title": "애플, 인조 가죽 대체할 새로운 친환경 소재 개발 추진",
+      "summary": "애플이 기존 소재를 대체하기 위해 버섯 섬유 등을 활용한 새로운 친환경 인조 가죽 소재 개발에 나섰다.",
+      "url": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/",
+      "source": "MacRumors",
       "country": "미국",
       "category": "기술",
-      "publishedAt": "2026-12-06T15:00:01Z",
-      "storyKey": "appleneedstoreinventiosforainotreplacetheiphone",
+      "publishedAt": "2026-12-06T17:49:42Z",
+      "storyKey": "appleworkingonnewmaterialfollowingfinewovenandtechwoven",
       "isNew": true
     },
     {
-      "title": "인공지능 시대를 맞이할 준비가 된 대학가",
-      "summary": "대학들이 본격적인 인공지능 시대를 맞아 교육 환경을 어떻게 준비하고 있는지 점검하고 있다.",
-      "url": "https://www.unesco.org/en/articles/are-universities-ready-age-artificial-intelligence-regional-dialogue-artificial-intelligence-higher",
-      "source": "UNESCO",
+      "title": "모건스탠리 수석 전략가, 지금 미국 주식 매수할 시점이라 조언",
+      "summary": "모건스탠리의 수석 전략가가 현재 미국 주식을 매수해야 한다며 긍정적인 투자 의견을 제시했다.",
+      "url": "https://www.nasdaq.com/articles/top-morgan-stanley-strategist-says-buy-us-stocks-now-should-you-be-bullish",
+      "source": "Nasdaq",
       "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-06T13:53:37Z",
-      "storyKey": "areuniversitiesreadyfortheageofartificialintelligence",
+      "category": "주식",
+      "publishedAt": "2026-12-06T15:15:00Z",
+      "storyKey": "topmorganstanleystrategistsaysbuyusstocksnowshouldyoubebullish",
       "isNew": true
     },
     {
-      "title": "케냐 암 환자 단체, WHO 사무총장 후보로 게보르크 타마미안 지지 선언",
-      "summary": "케냐 암 단체들이 글로벌 보건 공약을 실천할 리더십으로 게보르크 타마미안을 WHO 사무총장 후보로 지지한다고 밝혔다.",
-      "url": "https://oncodaily.com/positive/gevorg-tamamyan-kenco-647133",
-      "source": "Oncodaily",
-      "country": "미국",
-      "category": "사회",
-      "publishedAt": "2026-12-06T13:31:33Z",
-      "storyKey": "westandinsupportofleadershipthattranslatesglobalhealthcommitmentsintotangibleimprovementsinthelivesofpatientskenyannetworkofcancerorganizationsendorsesdrgevorgtamamyanasawhodgcandidate",
-      "isNew": true
-    },
-    {
-      "title": "‘사랑이 온다’ 안희연, 아들을 빼앗기고 환청 속 친부모 앞에 무릎 꿇고 오열",
-      "summary": "드라마 '사랑이 온다'에서 안희연이 아들을 떠나보낸 뒤 환청에 시달리며 친부모 앞에서 오열하는 장면이 그려졌다.",
-      "url": "https://sports.khan.co.kr/article/202612062134003",
-      "source": "스포츠경향",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-06T12:34:00Z",
-      "storyKey": "사랑이온다안희연빼앗기자환청까지친부모앞무릎까지꿇고빌었다",
-      "isNew": true
-    },
-    {
-      "title": "암호 체계 무력화 우려에 비트코인 급락… AI·양자 컴퓨터 공포 확산",
-      "summary": "AI와 양자 컴퓨터의 발전에 따른 암호 체계 무력화 우려가 커지면서 비트코인이 급락하고 4만 달러 선이 위협받고 있다.",
-      "url": "https://news.kbs.co.kr/news/view.do?ncd=8731247",
-      "source": "KBS 뉴스",
-      "country": "한국",
-      "category": "경제",
-      "publishedAt": "2026-12-06T12:11:00Z",
-      "storyKey": "암호체계무력화우려비트코인급락ai사이버혼란경고",
-      "isNew": true
-    },
-    {
-      "title": "버크셔 해서웨이의 전설 워런 버퍼트, 96세로 별세",
-      "summary": "투자계의 거물 워런 버핏이 96세를 일기로 별세했으며, 그가 버크셔 해서웨이에서 남긴 주요 투자 성과들이 재조명되고 있다.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-died-age-96-112002425.html",
-      "source": "Yahoo Finance",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-06T11:20:02Z",
-      "storyKey": "warrenbuffettdiedatage96hereare5oftheoracleofomahasbestinvestmentsatberkshirehathaway",
-      "isNew": true
-    },
-    {
-      "title": "가이아 우주망원경이 발견한 지구에서 가장 가까운 블랙홀",
-      "summary": "가이아 우주망원경이 수십억 개의 별을 매핑하는 과정에서 지구에 가장 가까운 블랙홀을 발견했다.",
+      "title": "가이아 우주망원경 지도에서 지구와 가장 가까운 블랙홀 발견",
+      "summary": "가이아 우주망원경이 수십억 개의 별을 관측한 지도에서 지구와 가장 가까운 블랙홀을 새롭게 발견했다.",
       "url": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
       "source": "Live Science",
       "country": "미국",
       "category": "과학",
       "publishedAt": "2026-12-06T11:00:00Z",
       "storyKey": "closestblackholetoearthuncoveredingaiatelescopesmapof28billionmilkywaystars",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "대전하나시티즌, 울산 꺾고 2년 연속 K리그1 준우승 달성",
-      "summary": "대전하나시티즌이 울산을 꺾고 2년 연속 K리그1 준우승을 차지하며 내년 ACLE 본선 진출 등 유종의 미를 거두었다.",
+      "title": "대전하나시티즌, 울산 상대로 승리 거두며 2년 연속 K리그1 준우승 달성",
+      "summary": "대전하나시티즌이 울산을 꺾고 K리그1 최종전 승리를 거두며 2년 연속 준우승과 AFC 챔피언스리그 엘리트 진출권을 확보했다.",
       "url": "https://www.tjb.co.kr/news06/category/view/id/106955",
       "source": "티제이비",
       "country": "한국",
       "category": "스포츠",
       "publishedAt": "2026-12-06T09:25:41Z",
       "storyKey": "r대전하나시티즌2년연속준우승으로유종의미",
-      "isNew": true
-    },
-    {
-      "title": "삼성전자·SK하이닉스 이익 증가 전망 속 인내 필요",
-      "summary": "삼성전자와 SK하이닉스의 이익이 늘어날 것으로 전망되며 투자자들에게 조금 더 인내할 것을 조언하고 있다.",
-      "url": "https://www.chosun.com/opinion/economic_focus/2026/12/06/3JW5PMTCBBDL3DHOL3XJREIF5U/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-06T09:15:25Z",
-      "storyKey": "삼전닉스이익늘어난다조금만더참고버티시길",
-      "isNew": true
-    },
-    {
-      "title": "제시 아이젠버그, 과거 함께 일한 오만한 동료 배우에 대한 소신 발언",
-      "summary": "배우 제시 아이젠버그가 과거 함께 작업했던 잘못된 이유로 유명한 오만한 공동 출연자에 대한 두려움을 밝혔다.",
-      "url": "https://www.imdb.com/news/ni66142530/?ref_=nmnw_art_perm",
-      "source": "IMDb",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-06T08:48:18Z",
-      "storyKey": "jesseeisenbergsayshisbiggestfearisturningintotheblowhardcostarheonceworkedwith",
-      "isNew": true
-    },
-    {
-      "title": "한국 억만장자 급증 속 부의 세습이 낳은 신신분주의 사회 우려",
-      "summary": "한국 내 억만장자가 급증하면서 부의 세습이 고착화되어 새로운 신분주의 사회를 만들 수 있다는 우려가 제기된다.",
-      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17658",
-      "source": "ESG경제",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-06T08:14:08Z",
-      "storyKey": "한국억만장자급증의그늘부의세습이만드는신신분주의사회우려",
       "isNew": false
     },
     {
-      "title": "제주와 호남에 탁구공만 한 기습 우박 내려 감귤 농가 등 피해 발생",
-      "summary": "제주와 호남 지역에 탁구공만 한 기습 우박과 강풍이 쏟아져 차량이 도랑에 빠지고 감귤 농가가 큰 피해를 입었다.",
-      "url": "https://www.hani.co.kr/arti/area/honam/1290735.html",
-      "source": "한겨레",
+      "title": "한준호 후보자 석사논문 선행 보고서 과다 인용 의혹 제기",
+      "summary": "한준호 행안부 장관 후보자의 석사 논문이 선행 보고서를 과다 인용했다는 의혹이 제기됐다.",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261206170502ryr",
+      "source": "연합뉴스TV",
       "country": "한국",
       "category": "정치",
-      "publishedAt": "2026-12-06T08:14:00Z",
-      "storyKey": "제주에탁구공만한우박차도랑에빠지고감귤피해도",
+      "publishedAt": "2026-12-06T08:05:00Z",
+      "storyKey": "단독장학금받은한준호석사논문선행보고서과다인용의혹",
       "isNew": true
     },
     {
-      "title": "메타 주가 및 시장 동향 관련 소식",
-      "summary": "메타의 주식 시장 동향과 관련된 최신 정보가 제공되었다.",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "source": "Yahoo Finance",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-06T08:10:05Z",
-      "storyKey": "metatitlequote",
-      "isNew": true
-    },
-    {
-      "title": "아만다 사이프리드, SNL에서 엘리자베스 홈즈 풍자와 맘마미아 열창",
-      "summary": "아만다 사이프리드가 'SNL'에 출연해 엘리자베스 홈즈를 패러디하고 '맘마미아' 노래를 선보였다.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/amanda-seyfried-snl-elizabeth-holmes-regina-mamma-mia-1236770155/",
-      "source": "The Hollywood Reporter",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-06T05:36:56Z",
-      "storyKey": "snlamandaseyfriedgivesmeangirlselizabethholmestwistsingsmammamia",
-      "isNew": false
-    },
-    {
-      "title": "중국, 인공위성 무기 발사로 미사일 요격 시도하며 '스타워즈' 현실화 우려",
-      "summary": "중국이 인공위성에서 무기를 발사해 미사일을 요격하는 시도를 하면서 우주 전쟁 우려가 현실화되고 있다.",
+      "title": "중국, 인공위성 무기 활용 미사일 요격 시도하며 우주 경쟁 심화",
+      "summary": "중국이 인공위성에서 무기를 발사해 미사일을 요격하는 실험을 시도했다.",
       "url": "https://www.chosun.com/economy/science/2026/12/06/A4R2LSGXEFBNNIMNRHHJAEYBJI/",
       "source": "조선일보",
       "country": "한국",
@@ -310,19 +321,8 @@
       "isNew": false
     },
     {
-      "title": "AI가 로봇 동선과 택배 상자 크기까지 결정하는 아마존 로보틱스 물류센터",
-      "summary": "아마존 물류센터에서 AI가 로봇의 이동 동선과 택배 상자 크기까지 스스로 결정하는 현장이 포착됐다.",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/06/TOPKGSPWPFGU7OWXOGJI7E3AC4/",
-      "source": "Chosunbiz",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-05T22:03:15Z",
-      "storyKey": "르포ai가로봇동선짜고택배상자크기까지결정아마존로보틱스물류센터가보니",
-      "isNew": true
-    },
-    {
-      "title": "스페이스X, 미 국가정찰국을 위한 정보 수집 위성 발사 성공",
-      "summary": "스페이스X가 미국 국가정찰국(NRO)을 위한 기밀 정보 수집 위성들을 성공적으로 발사했다.",
+      "title": "스페이스X, 국가정찰국을 위한 기밀 정보 수집 위성 발사 성공",
+      "summary": "스페이스X가 미국 국가정찰국을 위한 기밀 정찰 위성들을 성공적으로 발사했다.",
       "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
       "source": "Spaceflight Now",
       "country": "미국",
@@ -333,50 +333,50 @@
     }
   ],
   "briefing": [
-    "인공지능(AI) 기술의 급격한 발전과 함께 사이버 보안, 시험 규정 미비, 암호 체계 위협 등 사회 전반의 구조적 변화와 부작용 대응이 화두로 떠올랐습니다.",
-    "미국에서는 엔비디아 CEO 청문회와 주요 기업의 동향을 비롯해 빅테크 및 인공지능 관련 주식 시장의 변동성과 투자 심리가 주목받고 있습니다.",
-    "국내외적으로 스포츠 리그의 순위 확정과 함께 자연재해 및 산업 현장의 신기술 도입 등 다양한 분야의 현안들이 보도되었습니다."
+    "국내외 주요 기업과 클라우드 서비스들이 사이버 공격과 해킹 피해를 입어 보안 강화를 위한 대응책 마련에 부심하고 있다.",
+    "인공지능 기술의 급격한 발전이 암호화폐 시장의 보안 우려와 전통 산업의 업무 자동화 등 다양한 분야에서 파장을 일으키고 있다.",
+    "미국 증시의 23시간 거래 도입과 주요 기업 CEO들의 의회 증언 등이 맞물리며 글로벌 금융 시장의 변동성이 커지고 있다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "국가보안법 폐지 등 안보 현안과 고위 공직자 청문회를 둘러싼 정치권의 공방이 이어지고 있습니다."
+      "summary": "대통령 지지율이 하락하고 여당이 우세를 보이는 가운데 정치권 공방과 후보자 관련 의혹이 이어지고 있다."
     },
     {
       "category": "경제",
-      "summary": "암호화폐 시장의 급락과 함께 거물 투자자의 별세 및 글로벌 경제 불확실성이 주목받고 있습니다."
+      "summary": "기업들의 사이버 보안 사고와 사상 첫 23시간 주식 거래 도입 등 금융 및 산업 전반의 변화가 나타나고 있다."
     },
     {
       "category": "기술",
-      "summary": "아마존 물류센터의 AI 로봇 도입 등 첨단 물류 및 운영 기술의 현장 적용이 가속화되고 있습니다."
+      "summary": "AI 기술 발전으로 인한 암호화폐 해킹 우려와 애플의 친환경 신소재 개발 노력이 주목받고 있다."
     },
     {
       "category": "문화",
-      "summary": "방송가에서는 인기 드라마의 극적인 전개와 해외 예능 프로그램의 화제성 있는 출연진 소식이 관심을 모으고 있습니다."
+      "summary": "영화제 수상 소식과 함께 대중문화 예술인들의 근황 및 안타까운 별세 소식이 전해졌다."
     },
     {
       "category": "스포츠",
-      "summary": "국내 프로축구의 시즌 준우승 확정 및 프로야구 구단의 FA 계약과 스토브리그 행보가 이어지고 있습니다."
+      "summary": "오현규의 멀티골 맹활약과 대전하나시티즌의 K리그1 준우승 등 축구계 소식이 전해졌다."
     },
     {
       "category": "과학",
-      "summary": "우주 망원경을 통한 블랙홀 발견과 스페이스X의 정찰위성 발사 등 우주 과학 탐사가 활발히 진행 중입니다."
+      "summary": "우주망원경을 통한 블랙홀 발견과 스페이스X의 정찰 위성 발사 등 우주 탐사 성과가 이어지고 있다."
     },
     {
       "category": "IT",
-      "summary": "클라우드 서비스 해킹 사고 발생과 항만청의 사이버 보안 강화 등 디지털 인프라 보호의 중요성이 커지고 있습니다."
+      "summary": "클라우드 서비스 기업들을 겨냥한 연이은 해킹과 보안 취약점 문제가 주요 현안으로 떠올랐다."
     },
     {
       "category": "주식",
-      "summary": "엔비디아 CEO 청문회 영향과 인공지능 관련 주식의 변동성 속에서 증시 방향성에 대한 진단이 이어지고 있습니다."
+      "summary": "코스피의 반등과 미국 증시의 혼조세 속에서 전문가들의 매수 전망이 엇갈리고 있다."
     },
     {
       "category": "사회",
-      "summary": "시험에서의 AI 커닝 우려와 기습적인 우박 피해, 부의 세습에 따른 사회적 갈등 요인이 조명받고 있습니다."
+      "summary": "지하철역 무차별 폭행 사건과 지역사회공헌 기업 선정 등 사회적 사건 사고와 소식이 전해졌다."
     },
     {
       "category": "AI",
-      "summary": "교통안전, 대학 교육, 물류 등 다양한 분야에 AI가 도입되는 동시에 보안 및 윤리적 기준 정비가 시급한 과제로 대두되었습니다."
+      "summary": "최저가 비교 및 자동 후기 작성 등 AI 비서의 실무 도입과 경쟁이 가속화되고 있다."
     }
   ]
 }
