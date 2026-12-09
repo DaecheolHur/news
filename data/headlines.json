@@ -1,382 +1,382 @@
 {
-  "generatedAt": "2026-12-08T15:38:13.380394Z",
+  "generatedAt": "2026-12-09T01:55:03.010185Z",
   "items": [
     {
-      "title": "S&P 500 지수",
-      "summary": "S&P 500 지수 관련 동향이다.",
-      "url": "https://www.businessinsider.com/markets/indices/s&p_500",
-      "source": "Business Insider",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-08T15:17:45Z",
-      "storyKey": "sp500index",
-      "isNew": true
-    },
-    {
-      "title": "AOC, 2028년 대선 불참하고 상원의원 출마 선언",
-      "summary": "알렉산드리아 오카시오코르테스가 2028년 대선 출마 추측을 일축하고 미국 상원의원에 출마한다고 밝혔다.",
-      "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president",
-      "source": "The New York Times",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-08T15:10:31Z",
-      "storyKey": "liveupdatesaocsaysshewillrunforsenatein2028forgoingapresidentialbid",
-      "isNew": true
-    },
-    {
-      "title": "UCO, 인공지능 분야 3년제 학사 과정 신설로 노동력 수요 대응",
-      "summary": "UCO가 노동력 수요에 대응하기 위해 인공지능 분야의 3년제 학사 학위 과정을 도입했다.",
-      "url": "https://news.uco.edu/uco-responds-to-workforce-needs-with-three-year-bachelors-degree-in-artificial-intelligence",
-      "source": "news.uco.edu",
+      "title": "미국 중앙정보국(CIA), 주요 AI 기업들과 비밀 경제 정보 공유해",
+      "summary": "CIA가 주요 인공지능 기업들과 비밀 경제 정보를 공유하고 있는 것으로 나타났다.",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "source": "The Washington Post",
       "country": "미국",
       "category": "AI",
-      "publishedAt": "2026-12-08T15:02:44Z",
-      "storyKey": "ucorespondstoworkforceneedswiththreeyearbachelorsdegreeinartificialintelligence",
+      "publishedAt": "2026-12-09T01:32:09Z",
+      "storyKey": "ciaissharingsecreteconomicintelligencewithtopaicompaniesofficialssay",
       "isNew": true
     },
     {
-      "title": "미시간 대학 차기 미식축구 감독 후보 배당률 갱신",
-      "summary": "캘린 디보어가 앨라배마에 잔류하고 다른 학교와 대화하지 않았다고 밝히면서 미시간 대학의 차기 감독 인선에 관심이 쏠리고 있다.",
-      "url": "https://www.maizenbrew.com/football/130969/michigan-football-coach-betting-odds-jake-dickert-will-stein-jedd-fisch-kalen-deboer",
-      "source": "Maize n Brew",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-08T14:00:00Z",
-      "storyKey": "updatedbettingoddsformichiganfootballsnextheadcoach",
-      "isNew": true
-    },
-    {
-      "title": "MS 사장 \"AI, 통제 범위 벗어나고 있어\"…美 의회에 규제 촉구",
-      "summary": "마이크로소프트 사장이 AI가 통제 범위를 벗어나고 있다며 미국 의회에 규제를 촉구했다.",
-      "url": "https://news.einfomax.co.kr/news/articleViewAmp.html?idxno=4448618",
-      "source": "연합인포맥스",
-      "country": "한국",
-      "category": "AI",
-      "publishedAt": "2026-12-08T13:59:52Z",
-      "storyKey": "ms사장ai통제범위벗어나고있어의회에규제촉구",
-      "isNew": true
-    },
-    {
-      "title": "12월 13일 밤 절정에 달하는 쌍둥이자리 유성우, 얇은 초승달이 해가 진 직후 지는 관측 적기",
-      "summary": "12월 13일 밤 쌍둥이자리 유성우가 절정에 달하며, 올해는 얇은 초승달이 해가 진 직후 져서 관측하기 좋은 조건을 갖췄다.",
-      "url": "https://www.futura-sciences.com/en/the-geminids-peak-on-the-night-of-december-13-this-year-a-thin-crescent-moon-sets-right-after-the-sun-c1_904128/",
-      "source": "Futura, le média qui explore le monde",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-08T13:50:13Z",
-      "storyKey": "thegeminidspeakonthenightofdecember13thisyearathincrescentmoonsetsrightafterthesun",
-      "isNew": true
-    },
-    {
-      "title": "중소형 병·의원 대상 랜섬웨어(NightSpire) 감염 확산에 따른 보안 권고문 배포",
-      "summary": "중소형 병·의원을 대상으로 랜섬웨어 나이트스파이어 감염이 확산됨에 따라 보안 권고문이 배포됐다.",
-      "url": "https://www.newsdaily.kr/news/articleView.html?idxno=263725",
-      "source": "뉴스데일리",
+      "title": "서울시 ‘라이브서울’, 한국공공브랜드대상 공공부문 대상 수상",
+      "summary": "서울시의 ‘라이브서울’이 한국공공브랜드대상 공공부문 대상을 수상했다.",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123602",
+      "source": "BBS불교방송",
       "country": "한국",
       "category": "사회",
-      "publishedAt": "2026-12-08T13:13:36Z",
-      "storyKey": "중소형병의원대상랜섬웨어nightspire감염확산에따른보안권고문배포",
+      "publishedAt": "2026-12-09T01:08:14Z",
+      "storyKey": "서울시라이브서울한국공공브랜드대상공공부문대상수상",
       "isNew": true
     },
     {
-      "title": "가장 멋지고 실용적인 플립폰 코모도어 콜백",
-      "summary": "코모도어의 399달러짜리 복트로 플립폰인 콜백 8020이 돕스크롤링을 막기 위한 디지털 디톡스 기기로 주목받고 있다.",
-      "url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
-      "source": "TechCrunch",
-      "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-08T13:00:00Z",
-      "storyKey": "thecommodorecallbackisthecoolestandmostfunctionalflipphone",
-      "isNew": true
-    },
-    {
-      "title": "테슬라-스페이스X 합병: 댄 아이브스, 주당 430~450달러 제안이 양측을 다시 협상 테이블로 이끌 수 있어",
-      "summary": "스페이스X와의 합병 협상이 결렬되면서 테슬라의 시가총액이 크게 감소한 가운데, 주당 430~450달러의 제안이 협상 재개의 돌파구가 될 수 있다는 분석이 나왔다.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-dan-ives-123330195.html",
-      "source": "Yahoo Finance",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-08T12:33:30Z",
-      "storyKey": "teslaspacexmergerdanivessays430to450pershareoffercouldbringbothsidesbacktothetable",
-      "isNew": true
-    },
-    {
-      "title": "한준호 ‘투포환 체전 1등’ 기록 없고 육아휴직 중 홀로 해외 연수도 논란",
-      "summary": "한준호 의원을 둘러싸고 투포환 체전 1등 기록 부존재, 육아휴직 중 홀로 싱가포르 유학 및 급여 반납 발언, 아내의 제주 과수원 실경작 의혹 등이 논란이 되고 있다.",
-      "url": "https://www.hani.co.kr/arti/politics/assembly/1291108.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-08T12:16:00Z",
-      "storyKey": "한준호투포환체전1등한기록없고육아휴직중홀로해외연수도논란",
-      "isNew": true
-    },
-    {
-      "title": "“조진웅 처음 보자마자…” 두 번째 시그널 엇갈린 반응",
-      "summary": "논란이 된 배우 조진웅이 편집 없이 등장하고 김혜수가 본방사수를 인증한 가운데, 기대작 '두 번째 시그널'이 조용한 첫 출발을 보이며 엇갈린 반응을 얻고 있다.",
-      "url": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-08T12:15:00Z",
-      "storyKey": "조진웅처음보자마자두번째시그널엇갈린반응",
-      "isNew": true
-    },
-    {
-      "title": "계정 하나 뚫리면 전체가?…AI가 노리는 클라우드",
-      "summary": "AI를 악용한 클라우드 보안 위협이 고조되고 있다.",
-      "url": "https://news.kbs.co.kr/news/view.do?ncd=8733407",
+      "title": "코스피, 1%대 하락 출발하며 코스닥도 약세 보여",
+      "summary": "코스피가 1%대 하락 출발한 가운데 코스닥도 1%대 약세를 기록했다.",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8733891",
       "source": "KBS 뉴스",
       "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-08T12:10:00Z",
-      "storyKey": "계정하나뚫리면전체가ai가노리는클라우드",
+      "category": "주식",
+      "publishedAt": "2026-12-09T00:34:00Z",
+      "storyKey": "코스피1대하락출발코스닥도1대약세",
       "isNew": true
     },
     {
-      "title": "복지부, 의료정보보호 협의체 첫 회의…보안 관제 확대 논의",
-      "summary": "보건복지부가 의료정보보호 협의체 첫 회의를 열고 보안 관제 확대 방안을 논의했다.",
-      "url": "https://www.medifonews.com/news/article.html?no=220191",
-      "source": "메디포뉴스",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-08T12:08:55Z",
-      "storyKey": "복지부의료정보보호협의체첫회의보안관제확대논의",
-      "isNew": true
-    },
-    {
-      "title": "지속적인 AI 강세에 힘입어 상승 마감한 미국 증시",
-      "summary": "지속적인 AI 부문의 강세로 미국 증시가 상승세를 보였다.",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33",
-      "source": "WSJ",
+      "title": "월스트리트 주요 지수, 기술주 반등과 연준 결정 대기 속 상승",
+      "summary": "기술주가 반등하고 투자자들이 연방준비제도의 결정을 기다리는 가운데 월스트리트 지수들이 상승했다.",
+      "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
+      "source": "Reuters",
       "country": "미국",
       "category": "주식",
-      "publishedAt": "2026-12-08T12:06:06Z",
-      "storyKey": "usstocksriseoncontinuedaistrength",
+      "publishedAt": "2026-12-09T00:30:03Z",
+      "storyKey": "wallstreetindexesadvanceastechreboundsinvestorsawaitfeddecision",
       "isNew": true
     },
     {
-      "title": "마이크로소프트 사장 \"AI가 통제력 잃고 있다\"며 안전 규제 촉구",
-      "summary": "마이크로소프트 사장이 AI가 궤도를 이탈하고 있다고 경고하며 핵기술처럼 강력한 정부 규제가 필요하다고 촉구했다.",
-      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "source": "CNBC",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-08T12:00:01Z",
-      "storyKey": "microsoftpresidentsaysaiisslippingbeyondourcontrolcallsforsafetyregulation",
-      "isNew": true
-    },
-    {
-      "title": "핀테크 속 인공지능: 미국 법률 및 규제적 관점",
-      "summary": "핀테크 산업 내 인공지능 도입과 관련된 미국의 법적 및 규제적 관점을 다룬다.",
-      "url": "https://www.whitecase.com/insight-our-thinking/artificial-intelligence-fintech-united-states",
-      "source": "White & Case LLP",
-      "country": "미국",
+      "title": "[단독] AI 무단 번역으로 저자도 모르게 가짜 번역자까지 등장",
+      "summary": "인공지능을 이용한 무단 번역으로 인해 저자도 모르는 가짜 번역자가 등장하는 일이 발생했다.",
+      "url": "https://www.hani.co.kr/arti/society/labor/1291141.html",
+      "source": "한겨레",
+      "country": "한국",
       "category": "AI",
-      "publishedAt": "2026-12-08T12:00:00Z",
-      "storyKey": "artificialintelligenceinfintechuslegalandregulatoryperspectives",
+      "publishedAt": "2026-12-09T00:19:00Z",
+      "storyKey": "단독ai로딸깍번역하고가짜번역자까지저자도몰랐다",
       "isNew": true
     },
     {
-      "title": "[속보] 민주당 \"조희대 대법원장 탄핵안, 지체 없이 이번 주 처리\"",
-      "summary": "더불어민주당이 조희대 대법원장 탄핵안을 이번 주 내에 지체 없이 처리하겠다고 밝힌 가운데 법조계와 정치권에서 우려와 비판의 목소리가 나오고 있다.",
-      "url": "https://imnews.imbc.com/news/2026/politics/article/6871919_36911.html",
+      "title": "여당, 조희대 대법원장 탄핵소추안 발의 추진…야권과 사법부 반발",
+      "summary": "여당이 조희대 대법원장 탄핵소추안을 본회의에 올리려 추진하는 가운데, 유엔 특별보고관과 야권 등은 이를 사법부 독립 위협으로 규반하며 강하게 반발하고 있다.",
+      "url": "https://imnews.imbc.com/news/2026/politics/article/6872014_36911.html",
       "source": "MBC 뉴스",
       "country": "한국",
       "category": "정치",
-      "publishedAt": "2026-12-08T11:59:34Z",
-      "storyKey": "속보민주당조희대대법원장탄핵안지체없이이번주처리",
+      "publishedAt": "2026-12-09T00:10:51Z",
+      "storyKey": "269쪽조희대탄핵안살펴보니한덕수재판은소추사유아냐",
       "isNew": true
     },
     {
-      "title": "NHN페이코 606만 명 정보 유출…광주 AIDC ‘GPU 구멍’ 타고 판교까지",
-      "summary": "NHN클라우드 데이터센터 해킹 여파로 NHN페이코 회원 570만~606만 명의 이름, 주민등록번호, 계좌 정보 및 신분증 사본까지 대거 유출되어 금감원이 현장 조사에 착수했다.",
-      "url": "https://www.hani.co.kr/arti/economy/it/1291093.html",
-      "source": "한겨레",
+      "title": "미국 법무부, 엔비디아 기술 중국 유출 공모 혐의로 중국인 CEO 기소",
+      "summary": "미국 법무부는 엔비디아 고객사인 메가스피드의 중국인 CEO가 중국 첩보국과 접촉하며 엔비디아 기술을 중국으로 빼돌리려 한 혐의로 기소했다고 밝혔다.",
+      "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
+      "source": "Reuters",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-09T00:07:21Z",
+      "storyKey": "usallegeschineseceoworkedwithmegaspeedtodivertnvidiatechnologytochina",
+      "isNew": true
+    },
+    {
+      "title": "950만 뷰 기록한 카리나의 산타걸 의상, 17만 원대에 정식 출시 결정",
+      "summary": "950만 조회수를 기록하며 화제가 된 카리나의 산타복 의상이 17만 원대에 정식 판매되기로 결정됐다.",
+      "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120805505694965",
+      "source": "머니투데이",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-12-08T23:49:33Z",
+      "storyKey": "950만뷰터진카리나영상산타걸옷결국판매결정가격은",
+      "isNew": true
+    },
+    {
+      "title": "모건스탠리 \"기업 AI 도입 확대로 소프트웨어 및 사이버 보안 수혜 전망\"",
+      "summary": "모건스탠리는 기업들의 인공지능 도입 확산이 지속되면서 소프트웨어와 사이버 보안 분야가 수혜를 입을 것이라고 전망했다.",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448659",
+      "source": "연합인포맥스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-08T23:33:31Z",
+      "storyKey": "모건스탠리기업ai도입확대지속소프트웨어사이버보안수혜",
+      "isNew": true
+    },
+    {
+      "title": "삼성전자, 역대 최대 19조 원 규모 미국 데이터센터 냉각업체 모덱서스 인수",
+      "summary": "삼성전자가 미래 AI 공조 사업 강화를 위해 역대 최대 규모인 19조 원을 투자해 미국 데이터센터 냉각업체 모덱서스를 인수했다.",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01964726645676880&mediaCodeNo=257",
+      "source": "이데일리",
+      "country": "한국",
+      "category": "기술",
+      "publishedAt": "2026-12-08T23:21:43Z",
+      "storyKey": "삼성전자역대최대145억빅딜ai공조에미래건다종합",
+      "isNew": true
+    },
+    {
+      "title": "삼성전자, 19조 원 들여 미국 데이터센터 냉각업체 모덱서스 인수",
+      "summary": "삼성전자가 성장을 위해 미국 데이터센터 냉각업체 모덱서스를 19조 원에 전격 인수했다.",
+      "url": "https://www.yna.co.kr/view/AKR20261209022000003",
+      "source": "연합뉴스",
       "country": "한국",
       "category": "경제",
-      "publishedAt": "2026-12-08T11:17:00Z",
-      "storyKey": "nhn페이코606만명정보유출광주aidcgpu구멍타고판교까지",
+      "publishedAt": "2026-12-08T22:56:10Z",
+      "storyKey": "1보삼성전자미국데이터센터냉각업체모덱서스19조원에인수",
       "isNew": true
     },
     {
-      "title": "NASA 국장, 최초의 로만 우주망원경 이미지는 놀랍고 큰 안도감을 준다고 밝혀",
-      "summary": "나사의 로만 우주망원경이 촬영한 최초의 우주 이미지가 공개되면서 광대한 우주의 신비로운 모습이 드러났다.",
-      "url": "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
+      "title": "미국 주식 시장, 연방준비제도 결정을 앞두고 상승세 기록",
+      "summary": "연방준비제도의 금리 결정을 앞두고 미국 주식 시장이 상승세를 나타냈다.",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5",
+      "source": "WSJ",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-08T22:50:41Z",
+      "storyKey": "usstocksupaheadoffeddecision",
+      "isNew": true
+    },
+    {
+      "title": "뉴욕 지하철서 중국계 남성 피살 사건 발생 후 주 방위군 및 경찰 순찰 강화",
+      "summary": "뉴욕 지하철에서 중국계 남성이 살해당하는 사건이 발생하자 당국이 주 방위군과 경찰 순찰 인력을 추가로 배치했다.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten",
+      "source": "Al Jazeera",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-08T22:42:41Z",
+      "storyKey": "nationalguardpatrolsaddedtonycsubwayafterchinesemanfatallybeaten",
+      "isNew": true
+    },
+    {
+      "title": "트럼프의 AI 태스크포스, 사이버보안 원탁회의에 주요 CEO 소집",
+      "summary": "트럼프 행정부의 인공지능 태스크포스가 사이버보안 관련 논의를 위해 주요 기업 CEO들을 소집했다.",
+      "url": "https://www.politico.com/news/2026/12/08/trumps-ai-task-force-summons-ceos-cybersecurity-roundtable-01199614",
+      "source": "Politico",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-08T22:27:00Z",
+      "storyKey": "trumpsaitaskforcesummonsceosforcybersecurityroundtable",
+      "isNew": true
+    },
+    {
+      "title": "‘씬 시티’와 ‘배트맨’의 전설적인 만화가 프랭크 밀러 별세",
+      "summary": "‘씬 시티’, ‘배트맨: 다크 나이트 리턴즈’ 등을 탄생시킨 전설적인 만화가 프랭크 밀러가 사망했다.",
+      "url": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
+      "source": "The New York Times",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-08T22:25:48Z",
+      "storyKey": "frankmillercomicbookforcebehindsincitybatmanandmorehasdied",
+      "isNew": true
+    },
+    {
+      "title": "삼성 라이온즈, 전천후 내야수 전병우와 4년 최대 14억 원에 FA 계약 체결",
+      "summary": "삼성 라이온즈가 내야수 전병우와 4년 최대 14억 원의 조건으로 FA 계약을 마무리했다.",
+      "url": "https://dgmbc.com/NewsArticle/877663",
+      "source": "대구MBC",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-08T22:19:54Z",
+      "storyKey": "전천후내야수전병우4년최대14억fa계약마무리한삼성라이온즈",
+      "isNew": true
+    },
+    {
+      "title": "구자욱, 308억 규모 계약 소감 밝히며 삼성 팬들을 향해 눈물의 눈물 흘려",
+      "summary": "308억 원의 대형 계약을 맺은 구자욱이 손편지를 읽다 눈물을 흘리며 삼성 팬들에게 미안함과 진심을 전했다.",
+      "url": "https://www.mt.co.kr/sports/2026/12/09/2026120906401653665",
+      "source": "머니투데이",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-08T21:53:09Z",
+      "storyKey": "308억구자욱손편지읽다가눈물터졌다삼성팬에죄송",
+      "isNew": true
+    },
+    {
+      "title": "NHN페이코 해킹 사태로 드러난 클라우드 보안 취약성과 고객사 위험 경고",
+      "summary": "NHN페이코 해킹 사고를 계기로 클라우드 보안이 뚫릴 경우 연쇄적으로 고객사까지 위험해질 수 있다는 경고가 나왔다.",
+      "url": "https://www.yna.co.kr/view/AKR20261208155600017",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-08T21:31:00Z",
+      "storyKey": "nhn페이코해킹의경고클라우드뚫리면고객사도위험하다",
+      "isNew": true
+    },
+    {
+      "title": "UC샌디에이고, 모든 전공 학생을 위한 인공지능 신설 과목 도입",
+      "summary": "미국 UC샌디에이고가 학문 분야 전반에 걸쳐 인공지능을 다루는 새로운 전공 교육 과정을 도입했다.",
+      "url": "https://today.ucsd.edu/story/ai-is-for-every-major-new-uc-san-diego-course-brings-artificial-intelligence-across-disciplines",
+      "source": "UC San Diego Today",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-08T21:24:59Z",
+      "storyKey": "aiisforeverymajornewucsandiegocoursebringsartificialintelligenceacrossdisciplines",
+      "isNew": true
+    },
+    {
+      "title": "스페이스X 합병 무산 여파로 테슬라 주가 하락세 지속",
+      "summary": "스페이스X와의 대형 합병 계획이 무산되면서 테슬라 주가가 하락세를 보이고 있다.",
+      "url": "https://www.barrons.com/articles/tesla-stock-price-spacex-deal-0bdc1d6d",
+      "source": "Barron's",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-08T21:10:00Z",
+      "storyKey": "whyteslastockcoulddropto300nowthataspacexdealisdead",
+      "isNew": true
+    },
+    {
+      "title": "[단독] 책을 통해 한국 사회의 지난 24년을 되돌아보다",
+      "summary": "책 속에 담긴 내용을 통해 한국 사회가 지나온 지난 24년의 변화와 흐름을 조명했다.",
+      "url": "https://www.khan.co.kr/article/202612090600171",
+      "source": "경향신문",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-08T21:00:00Z",
+      "storyKey": "단독부의미래를꿈꾸다정의를묻고미움받을용기찾았다책에담긴한국사회24년",
+      "isNew": true
+    },
+    {
+      "title": "미국 NASA 우주비행사, 무중력 우주 공간에서 하누카 전통 팽이 돌리기 시연",
+      "summary": "NASA 우주비행사가 우주 공간의 무중력 상태에서 하누카 명절을 기념하는 팽이 돌리기를 선보였다.",
+      "url": "https://www.nytimes.com/2026/12/08/science/nasa-astronaut-dreidel-zero-gravity-hannukah.html",
+      "source": "The New York Times",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-08T20:42:31Z",
+      "storyKey": "watchthisnasaastronautspinadreidelinzerogravity",
+      "isNew": true
+    },
+    {
+      "title": "NASA 로마 우주망원경이 포착한 경이롭고 생생한 우주 초기 이미지 공개",
+      "summary": "NASA의 로마 우주망원경이 촬영한 아름다운 은하와 성운 등 경이로운 첫 우주 이미지들이 공개되었다.",
+      "url": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
       "source": "Space",
       "country": "미국",
       "category": "과학",
-      "publishedAt": "2026-12-08T11:00:00Z",
-      "storyKey": "nasachiefsaysthe1stromanspacetelescopeimagesareamazingandabigrelief",
+      "publishedAt": "2026-12-08T20:30:00Z",
+      "storyKey": "zoominscientistsurgeyoutoexploreamazing1stimagesfromtheromanspacetelescope",
       "isNew": true
     },
     {
-      "title": "눈물 삼킨 구자욱의 수상 소감…\"삼성 팬들께 감사한 마음만큼은 진심\"",
-      "summary": "삼성 라이온즈의 구자욱이 팀의 우승에도 골든글러브에서 빈손에 그치고 계약 후 대처 논란 속에 눈물의 고별 소감을 전했다.",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261208191420EJu",
-      "source": "연합뉴스TV",
+      "title": "가수 핑크, 결혼 20년 만에 캐리 하트와 이혼 발표",
+      "summary": "가수 핑크가 남편 캐리 하트와 결혼 생활 20년 만에 이혼 소송을 제기하며 파경을 맞았다.",
+      "url": "https://abcnews.com/GMA/Culture/pink-announces-end-marriage-carey-hart-after-20/story?id=130540852",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-08T19:29:47Z",
+      "storyKey": "pinkannouncesendofmarriagetocareyhartafter20years",
+      "isNew": true
+    },
+    {
+      "title": "구글, 사용자 맞춤형 스타일 지원하는 AI 이미지 생성기 ‘나노 바나나 3’ 공개",
+      "summary": "구글이 사용자의 커스텀 스타일을 정밀하게 반영할 수 있는 인공지능 이미지 생성 모델 ‘나노 바나나 3’를 발표했다.",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "source": "The Verge",
+      "country": "미국",
+      "category": "기술",
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "storyKey": "googlesnanobanana3aiimagegeneratorcanmatchyourcustomstyle",
+      "isNew": true
+    },
+    {
+      "title": "한준호 의원, 육아휴직 중 싱가포르 교환학생 연수 논란에 사과 및 급여 반납",
+      "summary": "육아휴직 기간 중 해외 교환학생 프로그램에 참여해 논란이 된 한준호 의원이 취지에 맞지 않았음을 인정하고 사과와 함께 급여 반납 의사를 밝혔다.",
+      "url": "https://www.hani.co.kr/arti/area/area_general/1291120.html",
+      "source": "한겨레",
       "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-08T10:14:00Z",
-      "storyKey": "눈물삼킨구자욱의수상소감삼성팬들께감사한마음만큼은진심",
+      "category": "정치",
+      "publishedAt": "2026-12-08T14:55:00Z",
+      "storyKey": "한준호육아휴직중싱가포르교환학생본래취지와다른사용사과",
       "isNew": true
     },
     {
-      "title": "미국 인구 감소가 번영을 위협한다는 경제학자들의 경고와 백악관의 반응",
-      "summary": "미국의 인구 감소가 국가 번영을 위협한다는 경제학자들의 지적이 나오는 가운데 백악관의 태도가 주목받고 있다.",
+      "title": "오하이오주립대 제러마이아 스미스, 하이즈먼 트로피 유력 후보로 거론",
+      "summary": "오하이오주립대의 제러마이아 스미스가 대학 아메리칸풋볼 최고 영예인 하즈먼 트로피의 강력한 수상 후보로 꼽혔다.",
+      "url": "https://www.espn.com/college-football/story/_/id/50721968/ohio-state-jeremiah-smith-favorite-win-heisman-trophy",
+      "source": "ESPN",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-08T14:11:00Z",
+      "storyKey": "ohiostatesjeremiahsmithfavoritetowinheismantrophy",
+      "isNew": true
+    },
+    {
+      "title": "미국 인구 감소가 번영 위협한다는 경고 속 백악관의 상반된 반응",
+      "summary": "경제학자들이 미국의 인구 감소가 국가 번영을 위협한다고 지적하는 가운데 백악관의 입장을 두고 의문이 제기되고 있다.",
       "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
       "source": "NPR",
       "country": "미국",
       "category": "사회",
       "publishedAt": "2026-12-08T10:00:00Z",
       "storyKey": "economistssayuspopulationlossthreatensprosperitywhyisthewhitehousecelebrating",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "'슈퍼스타' 김도영, 97％ 최고 득표율로 3루수 골든글러브",
-      "summary": "기아 타이거즈의 김도영이 국내 선수 최초로 MVP, 수비상에 이어 97%의 최고 득표율로 3루수 골든글러브를 석권했다.",
-      "url": "https://www.yna.co.kr/view/AKR20261208178800007",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-08T09:45:52Z",
-      "storyKey": "슈퍼스타김도영97최고득표율로3루수골든글러브",
-      "isNew": true
-    },
-    {
-      "title": "유럽연합 집행위원회, 아마존과 마이크로소프트의 클라우드 서비스를 디지털시장법 대상로 지정",
-      "summary": "유럽연합 집행위원회가 아마존과 마이크로소프트의 클라우드 서비스를 디지털시장법(DMA) 규제 대상으로 지정했다.",
-      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
-      "source": "Digital Markets Act",
-      "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-08T08:09:02Z",
-      "storyKey": "commissiondesignatesamazonsandmicrosoftscloudservicesunderthedigitalmarketsact",
-      "isNew": true
-    },
-    {
-      "title": "트럼프, 시내 다른 곳으로 이전된 케네디 센터 명예 시상식 축하",
-      "summary": "도널드 트럼프가 장소가 변경되어 개최된 케네디 센터 명예 시상식과 향후 건물 보수 계획을 자찬했다.",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
-      "source": "NPR",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-08T08:04:48Z",
-      "storyKey": "trumpcelebrateskennedycenterhonorsthatwasmovedacrosstown",
-      "isNew": true
-    },
-    {
-      "title": "NHN클라우드 데이터센터 해킹에 NHN페이코도 570만 명 대규모 유출 사고",
-      "summary": "NHN클라우드 센터 해킹으로 인해 NHN페이코에서 570만 명 이상의 대규모 정보 유출 사고가 발생했다.",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147856",
-      "source": "보안뉴스",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-08T07:06:00Z",
-      "storyKey": "nhn클라우드데이터센터해킹에nhn페이코도570만명대규모유출사고",
-      "isNew": true
-    },
-    {
-      "title": "[증시-마감] 외국인 1조 원 '팔자'에도 코스피 2% 반등…코스닥도 3%↑",
-      "summary": "외국인의 대규모 매도세에도 불구하고 코스피와 코스닥 지수가 각각 반등하며 상승 마감했다.",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448567",
-      "source": "연합인포맥스",
-      "country": "한국",
-      "category": "주식",
-      "publishedAt": "2026-12-08T06:58:59Z",
-      "storyKey": "증시마감외국인1조원팔자에도코스피2반등코스닥도3",
-      "isNew": true
-    },
-    {
-      "title": "현대차마저 CATL 쓰니… K-배터리, 내년에도 전기차 ‘보릿고개’ 우려",
-      "summary": "현대차의 중국산 배터리 채택 등으로 인해 국내 K-배터리 업계의 내년 전기차 보릿고개 우려가 커지고 있다.",
+      "title": "현대차의 중국산 배터리 도입에 국내 배터리 업계 내년 전기차 보릿고개 우려 심화",
+      "summary": "현대차마저 CATL 배터리를 채택하면서 국내 배터리 업계의 내년 전기차 시장 침체 우려가 커지고 있다.",
       "url": "https://biz.chosun.com/industry/company/2026/12/08/C3WRQZN32ND4RGPENETF5WQLL4/",
       "source": "Chosunbiz",
       "country": "한국",
       "category": "기술",
-      "publishedAt": "2026-12-07T21:03:55Z",
+      "publishedAt": "2026-12-07T21:00:00Z",
       "storyKey": "현대차마저catl쓰니k배터리내년에도전기차보릿고개우려",
       "isNew": false
     },
     {
-      "title": "톰 크루즈부터 '당신은 모든 것을 볼 수 있다'까지 골든글로브 이변과 탈락작",
-      "summary": "골든글로브 후보 발표에서 비영어권 영화들이 기록을 세운 반면 일부 작품들이 탈락하는 등 다양한 이변과 화제가 발생했다.",
-      "url": "https://www.pbs.org/newshour/arts/golden-globes-snubs-and-surprises-from-tom-cruise-to-you-can-see-everything",
-      "source": "PBS",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-07T19:46:27Z",
-      "storyKey": "goldenglobessnubsandsurprisesfromtomcruisetoyoucanseeeverything",
-      "isNew": false
-    },
-    {
-      "title": "미중 안보 문제로 번진… AI 발 암호 체계 쇼크",
-      "summary": "AI 기술 발전에 따른 암호 체계의 위협이 미·중 간 안보 문제로 확산되고 있다.",
-      "url": "https://www.donga.com/news/Economy/article/all/20261208/135159248/2",
-      "source": "동아일보",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-07T19:30:00Z",
-      "storyKey": "미중안보문제번진ai암호체계쇼크",
-      "isNew": true
-    },
-    {
-      "title": "지구의 쌍둥이는 어쩌다 ‘불지옥’이 됐나…금성 46억 년 역사 5만 번 돌려봤다",
-      "summary": "금성의 46억 년 역사를 대규모 시뮬레이션을 통해 분석하여 지구의 쌍둥이로 불리던 금성이 불지옥이 된 과정을 추적했다.",
+      "title": "금성의 46억 년 진화 과정을 5만 번 시뮬레이션해 밝힌 불지옥의 역사",
+      "summary": "지구의 쌍둥이로 불리던 금성이 어쩌다 극단적인 불지옥 환경으로 변했는지 규명하기 위해 46억 년 역사를 5만 번 시뮬레이션했다.",
       "url": "https://www.chosun.com/economy/science/2026/12/08/6VRGG6DTUNFW5LFL7WUKZGV4EU/",
       "source": "조선일보",
       "country": "한국",
       "category": "과학",
-      "publishedAt": "2026-12-07T16:04:25Z",
+      "publishedAt": "2026-12-07T16:00:00Z",
       "storyKey": "지구의쌍둥이는어쩌다불지옥이됐나금성46억년역사5만번돌려봤더니",
       "isNew": false
     }
   ],
   "briefing": [
-    "인공지능(AI)의 급격한 발전과 함께 마이크로소프트 등 빅테크와 각국 의회를 중심으로 통제 불능 우려에 따른 강력한 규제 필요성과 보안 위협 대응이 핵심 화두로 부상하고 있다.",
-    "국내외에서 대규모 클라우드 및 결제 플랫폼 해킹으로 인한 개인정보 유출 사고가 잇따르며 보안 및 데이터 관리 강화의 시급성이 대두되고 있다.",
-    "미국 대선 지형 변화, 한국 야당의 대법원장 탄핵 추진 및 정치인 관련 논란 등 주요국의 정치적 갈등과 격변이 이어지고 있다."
+    "삼성전자가 19조 원 규모의 미국 데이터센터 냉각업체 모덱서스를 인수하며 미래 인공지능 공조 시장 공략에 나섰다.",
+    "여당이 추진하는 조희대 대법원장 탄핵소추안과 야권 및 국제사회의 반발이 맞물려 정국 갈등이 고조되고 있다.",
+    "미국 연방준비제도의 금리 결정을 앞두고 뉴욕 증시가 반등세를 보이고 국내 증시는 약세를 기록하는 등 글로벌 금융시장이 변동성을 보이고 있다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "미국에서는 AOC의 상원 출마 선언이 나온 한편, 한국에서는 야당의 조희대 대법원장 탄핵 추진과 정치인 관련 논란이 정국을 흔들고 있다."
+      "summary": "여당의 대법원장 탄핵 추진과 국회의원의 육아휴직 논란 등으로 정치권 공방이 이어지고 있다."
     },
     {
       "category": "경제",
-      "summary": "미국 스페이스X와의 합병 협상 결렬로 테슬라의 시총이 급감했고, 한국에서는 클라우드 해킹 여파로 대규모 정보 유출 사태가 발생했다."
+      "summary": "삼성전자의 대규모 인수합병과 테슬라의 합병 무산 등 주요 기업들의 자본 거래가 활발하다."
     },
     {
       "category": "기술",
-      "summary": "디지털 디톡스를 내세운 복고풍 플립폰이 등장하고, AI 발 암호 체계 쇼크가 미·중 안보 문제로 번지고 있다."
+      "summary": "구글의 신규 AI 이미지 생성기 공개와 현대차의 배터리 수급 다변화 등 기술 혁신과 공급망 변화가 나타나고 있다."
     },
     {
       "category": "문화",
-      "summary": "출연진 논란 속에도 '두 번째 시그널'이 방영을 시작했으며, 골든글로브 후보 발표와 케네디 센터 시상식 등이 주목받고 있다."
+      "summary": "대중문화계 스타들의 연이은 화제와 함께 전설적인 만화가 프랭크 밀러의 별세 소식이 전해졌다."
     },
     {
       "category": "스포츠",
-      "summary": "KIA의 김도영이 역대급 득표율로 골든글러브를 수상한 반면, 구자욱은 아쉬운 소감을 전했고 대학 미식축구 감독 인선이 진행 중이다."
+      "summary": "프로야구 구단들의 FA 계약 체결과 선수들의 거취 이동 소식이 주목받고 있다."
     },
     {
       "category": "과학",
-      "summary": "NASA의 로만 우주망원경이 첫 우주 이미지를 공개했고 12월 쌍둥이자리 유성우 관측이 다가왔으며 금성의 진화 과정이 분석됐다."
+      "summary": "NASA의 로마 우주망원경이 촬영한 초기 우주 이미지 공개와 금성 진화 역사 시뮬레이션 결과가 발표되었다."
     },
     {
       "category": "IT",
-      "summary": "유럽연합이 아마존과 마이크로소프트의 클라우드를 디지털시장법 대상으로 지정했으며, AI를 겨냥한 클라우드 보안 위협이 대두됐다."
+      "summary": "기업들의 클라우드 및 보안 취약성에 대한 경고와 함께 AI 도입 확산에 따른 수혜 전망이 제기되고 있다."
     },
     {
       "category": "주식",
-      "summary": "미국 증시는 AI 강세에 힘입어 상승했고, 한국 증시는 외국인의 대규모 매도 속에서도 반등 마감했다."
+      "summary": "미국 증시는 연준 결정을 대기하며 반등한 반면, 국내 코스피와 코스닥은 하락 출발하며 약세를 보였다."
     },
     {
       "category": "사회",
-      "summary": "국내 중소형 병·의원을 노린 랜섬웨어 감염이 확산되면서 보건복지부가 의료정보보호 협의체를 열고 대응에 나섰다."
+      "summary": "뉴욕 지하철 범죄 발생에 따른 치안 강화 조치와 서울시 브랜드 대상 수상 소식이 전해졌다."
     },
     {
       "category": "AI",
-      "summary": "마이크로소프트 경영진이 AI 통제 상실을 경고하며 규제를 촉구했고, 대학들은 AI 교육 과정을 신설하며 인력 수요에 대응하고 있다."
+      "summary": "CIA의 AI 기업 정보 공유와 무단 AI 번역 피해 등 인공지능 기술의 영향력과 부작용이 동시에 대두되고 있다."
     }
   ]
 }
