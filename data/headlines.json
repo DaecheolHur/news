@@ -1,382 +1,382 @@
 {
-  "generatedAt": "2026-12-10T23:00:01.364747Z",
+  "generatedAt": "2026-12-11T12:06:28.503296Z",
   "items": [
     {
-      "title": "AI 데이터센터는 '물 먹는 하마'…인프라 기술 자립해야",
-      "summary": "AI데이터센터는 막대한 물을 소비하는 인프라로 지적받으며 기술 자립의 필요성이 제기되고 있다.",
-      "url": "https://www.dongascience.com/ko/news/81359",
-      "source": "DongA Science",
+      "title": "아파치 취약점과 새로운 연구를 통해 본 IT 현대화를 강제하는 수정 패치의 영향",
+      "summary": "아파치 취약점과 새로운 연구는 수정 패치가 어떻게 IT 현대화를 강제하는지 보여줍니다.",
+      "url": "https://www.techtarget.com/news/apache-flaw-new-research-show-how-fixes-can-force-it-modernization/876991/",
+      "source": "TechTarget",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-11T12:03:33Z",
+      "storyKey": "apacheflawnewresearchshowhowfixescanforceitmodernization",
+      "isNew": true
+    },
+    {
+      "title": "웰스파고: S&P 500이 7,400선을 넘지 않는 한 CTA는 여전히 미국 주식 숏 포지션을 유지하고 있습니다",
+      "summary": "웰스파고에 따르면 S&P 500 지수가 7,400선을 돌파하지 못하면 CTA들은 여전히 미국 주식 하락세에 베팅하고 있습니다.",
+      "url": "https://www.investing.com/news/stock-market-news/ctas-remain-short-us-stocks-unless-sp-500-clears-7400-wells-fargo-5081756",
+      "source": "Investing.com",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-11T12:00:29Z",
+      "storyKey": "ctasremainshortusstocksunlesssp500clears7400wellsfargo",
+      "isNew": true
+    },
+    {
+      "title": "시스코 지투 파텔: 인간이 설계한 사이버 보안은 더 이상 AI 공격 속도를 따라잡을 수 없다",
+      "summary": "시스코의 지투 파텔은 인간이 설계한 사이버 보안이 인공지능 기반의 공격 속도를 더 이상 따라잡을 수 없다고 밝혔습니다.",
+      "url": "https://www.linkedin.com/posts/cnbc-tv18_ciscos-jeetu-patel-says-human-designed-cybersecurity-activity-7537124000137752576-yBSN",
+      "source": "LinkedIn",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-11T11:59:54Z",
+      "storyKey": "ciscosjeetupatelsayshumandesignedcybersecuritycannolongerkeeppacewithaiattackscnbctv18",
+      "isNew": true
+    },
+    {
+      "title": "방사선학에서의 인공지능과 설명 가능성: 신뢰할 수 있는 진단 영상 시스템에 대한 종합적 검토",
+      "summary": "신뢰할 수 있는 진단 영상 시스템을 위해 인공지능과 설명 가능성을 종합적으로 검토한 연구입니다.",
+      "url": "https://www.cureus.com/articles/547754-artificial-intelligence-and-explainability-in-radiology-a-comprehensive-review-of-trustworthy-diagnostic-imaging-systems",
+      "source": "Cureus",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-11T11:47:41Z",
+      "storyKey": "artificialintelligenceandexplainabilityinradiologyacomprehensivereviewoftrustworthydiagnosticimagingsystems",
+      "isNew": true
+    },
+    {
+      "title": "인공지능이 읽기를 가르칠 수 있을까? 알파 스쿨에서는 그 답이 '그렇다'일 수 있습니다",
+      "summary": "알파 스쿨에서는 인공지능이 학생들에게 읽기를 가르칠 수 있다는 가능성을 보여주고 있습니다.",
+      "url": "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes/",
+      "source": "The 74 Million",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-11T11:30:00Z",
+      "storyKey": "canartificialintelligenceteachreadingatalphaschoolanswercouldbeyes",
+      "isNew": true
+    },
+    {
+      "title": "미국 군사 사이버 방어가 외국 해킹 공격의 표적이 되다",
+      "summary": "미국 군사 사이버 방어 시스템이 외국발 사이버 공격의 표적이 되었습니다.",
+      "url": "https://www.plataformamedia.com/en/2026/12/11/us-military-cyber-defense-targeted-by-foreign-cyberattack-media/",
+      "source": "Plataforma Media",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2026-12-11T11:27:10Z",
+      "storyKey": "usmilitarycyberdefensetargetedbyforeigncyberattack",
+      "isNew": true
+    },
+    {
+      "title": "[청년뉴스] 한국문화예술위원회, 2027년 청년문화패스 확대 앞두고 현장 소통 토론회 개최 외",
+      "summary": "한국문화예술위원회가 2027년 청년문화패스 확대를 앞두고 현장 소통 토론회를 개최했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zVm5WOWVnTHlSeGc2aGNscnhPcDcwTmhGNTZMWjc5UUltck1ySEhGOS1UMmljNTE3bGJ2dGJEakN6N19kb2tidVRWbzVqLUt6Wl84bXlCekMzbHRfRWU3X2JHelZIVnM0eU1uNQ?oc=5",
+      "source": "베이비뉴스",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-11T10:56:48Z",
+      "storyKey": "청년뉴스한국문화예술위원회2027년청년문화패스확대앞두고현장소통토론회개최",
+      "isNew": true
+    },
+    {
+      "title": "AI 투자 우려가 글로벌 시장을 강타한 후 주가지수 선물은 큰 변동 없이 보합세를 보였습니다",
+      "summary": "연방준비제도의 금리 기조와 인공지능 투자 열풍에 대한 우려로 투자자들이 주식을 매도하며 증시가 큰 폭으로 하락했습니다.",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "source": "CNBC",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-11T10:51:05Z",
+      "storyKey": "stockfutureslittlechangedafteraifundingfearsripplethroughglobalmarketsliveupdates",
+      "isNew": true
+    },
+    {
+      "title": "오늘의 증시: 트럼프 위원회의 11월 환상적 인플레이션 평가 속 다우·S&P 500 선물 하락",
+      "summary": "트럼프의 위원회가 11월 인플레이션을 긍정적으로 평가한 가운데, 다우존스와 S&P 500 선물 지수가 하락했습니다.",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64066206/stock-market-today-dow-jones-sp-500-futures-fall-as-trumps-council-hails-fantastic-november-inflation-numbers-gme-cost-pl-in-focus",
+      "source": "Benzinga",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-11T10:15:04Z",
+      "storyKey": "stockmarkettodaydowjonessp500futuresfallastrumpscouncilhailsfantasticnovemberinflati",
+      "isNew": true
+    },
+    {
+      "title": "코스피 5% 급락 5천 선 턱걸이… 미국 긴축·AI 투자 불안",
+      "summary": "미국의 긴축 우려와 인공지능 유동성 위기가 겹치면서 외국인이 대거 이탈해 코스피가 5% 이상 급락하며 5,000선에 턱걸이했습니다.",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8736626",
+      "source": "KBS 뉴스",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2026-12-11T10:13:00Z",
+      "storyKey": "코스피5급락5천선턱걸이미긴축ai투자불안",
+      "isNew": true
+    },
+    {
+      "title": "연방 대마초 THC 금지 조치로 소비자와 기업들에 타격",
+      "summary": "연방정부의 대마초 성분 THC 규제 시행을 앞두고 소비자들이 음료를 사재기하는 등 관련 업계와 소비자들에게 혼란이 빚어지고 있습니다.",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+      "source": "NPR",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-11T10:00:00Z",
+      "storyKey": "federalthcbanisabuzzkillforcustomersandbusinesses",
+      "isNew": true
+    },
+    {
+      "title": "코스피 5000부터 검찰청 폐지까지… 격동의 2026년",
+      "summary": "코스피 5000 달성과 검찰청 폐지 등 굵직한 사건들이 이어진 격동의 2026년 관련 소식입니다.",
+      "url": "https://www.kgnews.co.kr/mobile/article.html?no=923423",
+      "source": "경기신문",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-11T09:41:20Z",
+      "storyKey": "코스피5000부터검찰청폐지까지격동의2026년",
+      "isNew": true
+    },
+    {
+      "title": "한준호, 민주당 의원들에 사과 문자… \"내가 감당할 책임 돌리지 않겠다\"",
+      "summary": "청문회 과정 등에서 논란이 커지고 사퇴 요구가 이어지는 가운데, 한준호 의원이 민주당 의원들에게 사과 문자를 보냈습니다.",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261211174209iV5",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-11T08:42:00Z",
+      "storyKey": "한준호민주당의원들에사과문자제가감당할책임돌리지않겠다",
+      "isNew": true
+    },
+    {
+      "title": "[단독] 소설가 김금희 “가톨릭출판사가 AI 삽화 무단 사용, 계약 해지 요구”···출판사 “사과 후 정리 중 출간”",
+      "summary": "소설가 김금희가 가톨릭출판사의 인공지능 삽화 무단 사용을 이유로 계약 해지를 요구했으며, 출판사는 사과 후 정리를 거쳐 출간할 입장을 밝혔습니다.",
+      "url": "https://www.khan.co.kr/article/202612111735001",
+      "source": "경향신문",
       "country": "한국",
       "category": "AI",
-      "publishedAt": "2026-12-10T22:55:53Z",
-      "storyKey": "사이언스얼라이브2026ai데이터센터는물먹는하마인프라기술자립해야",
+      "publishedAt": "2026-12-11T08:35:00Z",
+      "storyKey": "단독소설가김금희가톨릭출판사가ai삽화무단사용계약해지요구출판사사과후정리중출간",
       "isNew": true
     },
     {
-      "title": "더 게임 어워드 2026 라이브 업데이트: 수상자 및 대형 게임 공개",
-      "summary": "게임 어워드 2026 프리뷰에서는 GTA 6가 세울 수 있는 기록들과 수상작 발표에 대한 관심이 집중되었다.",
-      "url": "https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148",
-      "source": "Kotaku",
+      "title": "“조희대 탄핵 소추, 충분히 숙고했나”… 대학가 시국선언 잇따라",
+      "summary": "사상 초유의 대법원장 탄핵 소추안 추진과 관련해 고려대, 연세대, 한양대 등 대학가에서 잇따라 시국선언이 발표되었습니다.",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1291647.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-11T08:28:00Z",
+      "storyKey": "조희대탄핵소추충분히숙고했나대학가시국선언잇따라",
+      "isNew": true
+    },
+    {
+      "title": "[단독] 미 공군, 중국산 코드 발견 후 소프트웨어 배포 플랫폼 제한",
+      "summary": "미 공군이 중국산 코드가 발견된 이후 소프트웨어 배포 플랫폼의 사용을 제한조치했습니다.",
+      "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/",
+      "source": "Reuters",
       "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-10T22:46:13Z",
-      "storyKey": "thegameawards2026liveupdatesallofthewinnersbiggamerevealsandsurprises",
+      "category": "IT",
+      "publishedAt": "2026-12-11T08:19:08Z",
+      "storyKey": "exclusiveusairforcerestrictssoftwaredeliveryplatformafterchinesecodediscoverysourcessay",
       "isNew": true
     },
     {
-      "title": "초반 고전 딛고 미야자키 꺾은 안세영, 57연승 질주",
-      "summary": "안세영은 월드투어 파이널스에서 1세트를 내주며 고전했으나 미야자키를 꺾고 왕중왕전 2연승 및 57연승을 달성했다.",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736100",
-      "source": "KBS 뉴스",
+      "title": "외국인 7거래일 연속 매도에 코스피 5%대 급락… 미국 AI 부채 공포 직격탄",
+      "summary": "외국인 투자자가 7거래일 연속 매도세를 이어간 가운데, 미국의 인공지능 부채 공포가 직격탄이 되어 코스피가 5% 이상 급락했습니다.",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/11/7F66X5ROMFETREKBNBKJJYYGB4/",
+      "source": "조선일보",
       "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-10T22:42:00Z",
-      "storyKey": "자비란없다초반에고전한안세영미야자키꺾고57연승질주",
+      "category": "주식",
+      "publishedAt": "2026-12-11T06:58:18Z",
+      "storyKey": "외국인7거래일연속매도에코스피5대급락ai부채공포직격탄",
       "isNew": true
     },
     {
-      "title": "추가 긴축 및 AI 투자 불안에 뉴욕증시 급락",
-      "summary": "돈줄 경색과 고물가에 따른 긴축 공포로 뉴욕증시 3대 지수가 3% 안팎으로 급락했다.",
-      "url": "https://news.kbs.co.kr/news/view.do?ncd=8736062",
-      "source": "KBS 뉴스",
-      "country": "한국",
-      "category": "경제",
-      "publishedAt": "2026-12-10T22:15:00Z",
-      "storyKey": "추가긴축ai투자불안에뉴욕증시급락트럼프금리인상탓",
-      "isNew": true
-    },
-    {
-      "title": "젠슨 황, 밀수 방지를 위한 엔비디아 칩 사업 개편 약속",
-      "summary": "젠슨 황 엔비디아 CEO는 의회에 출석해 부적절한 처신에 대해 사과하고 광범위한 수출 통제 및 칩 판매 개편안을 밝혔다.",
-      "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+      "title": "‘아메리칸 파이’로 유명한 싱어송라이터 돈 맥클린 별세",
+      "summary": "명곡 '아메리칸 파이'를 부른 싱어송라이터 돈 맥클린이 81세를 일기로 별세했습니다.",
+      "url": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
       "source": "The New York Times",
       "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-10T21:53:02Z",
-      "storyKey": "jensenhuangpledgestoremakenvidiaschipbusinesstopreventsmuggling",
+      "category": "문화",
+      "publishedAt": "2026-12-11T06:55:29Z",
+      "storyKey": "donmcleansingersongwriterfamedforamericanpiehasdied",
       "isNew": true
     },
     {
-      "title": "AI 공포와 금리 인상 우려에 월스트리트 증시 3% 하락",
-      "summary": "AI 관련 우려와 추가 금리 인상 전망이 맞물리며 월스트리트 증시가 약 3% 하락했다.",
+      "title": "[2027 ETF 전략] ① AI 에이전트 시대 사이버 보안 '큰 장' 열린다",
+      "summary": "인공지능 에이전트 시대가 도래함에 따라 사이버 보안 시장에 큰 장이 열릴 것이라는 전망입니다.",
+      "url": "https://www.newspim.com/news/view/20261211000834",
+      "source": "뉴스핌",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-11T06:42:00Z",
+      "storyKey": "2027etf전략ai에이전트시대사이버보안큰장열린다",
+      "isNew": true
+    },
+    {
+      "title": "바이오쇼크 메모멘토 모리부터 신작 아머드 코어까지, 2026 게임 어워드 모든 발표 내용 정리",
+      "summary": "바이오쇼크와 아머드 코어 등 다양한 신작 트레일러와 발표가 공개된 2026 게임 어워드 소식입니다.",
+      "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock",
+      "source": "Game Informer",
+      "country": "미국",
+      "category": "기술",
+      "publishedAt": "2026-12-11T06:35:00Z",
+      "storyKey": "hereseveryannouncementfromthegameawards2026frombioshockmementomoritonewarmoredcoreandmore",
+      "isNew": true
+    },
+    {
+      "title": "티오리 ‘진트’ 팀, 클라우드 해킹 대회 ‘제로데이 클라우드 2026’ 최종 3위",
+      "summary": "티오리의 '진트' 팀이 클라우드 해킹 대회 '제로데이 클라우드 2026'에서 최종 3위를 차지했습니다.",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147949",
+      "source": "보안뉴스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-11T05:52:01Z",
+      "storyKey": "티오리진트팀클라우드해킹대회제로데이클라우드2026최종3위",
+      "isNew": true
+    },
+    {
+      "title": "트럼프, 다음 주 회담을 앞두고 갈등 고조 속 중국 시진핑 주석과 통화",
+      "summary": "다음 주 양국 회담을 앞두고 마찰이 대두되는 가운데 트럼프 대통령이 시진핑 중국 주석과 통화했습니다.",
+      "url": "https://www.wsj.com/world/china/trump-calls-chinas-xi-jinping-as-friction-emerges-ahead-of-meeting-week-e45796f4",
+      "source": "WSJ",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-11T05:17:00Z",
+      "storyKey": "trumpcallschinasxijinpingasfrictionemergesaheadofmeetingnextweek",
+      "isNew": true
+    },
+    {
+      "title": "저스틴 팀버레이크, 브리트니 스피어스의 바람기로 인해 자신이 '성장하지 못했다'며 회고록의 주장을 반박",
+      "summary": "저스틴 팀버레이크가 브리트니 스피어스의 바람기로 인해 자신이 정서적으로 성장이 멈췄었다고 언급하며 회고록의 내용을 반박했습니다.",
+      "url": "https://variety.com/2026/tv/news/justin-timberlake-britney-spears-cheating-memoir-documentary-1236969621/",
+      "source": "Variety",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-11T03:45:00Z",
+      "storyKey": "justintimberlakesayshewasstuntedbybritneyspearscheatinganddisputesclaimsfromhermemoirjustnotthewayithappened",
+      "isNew": true
+    },
+    {
+      "title": "미시간 대학, 웨이크 포레스트의 제이크 디커트를 신임 감독으로 선임",
+      "summary": "미시간 대학이 웨이크 포레스트의 제이크 디커트를 새로운 미식축구 감독으로 영입했습니다.",
+      "url": "https://sports.yahoo.com/college-football/breaking-news/article/michigan-to-hire-wake-forests-jake-dickert-as-head-coach-025659040.html",
+      "source": "Yahoo Sports",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-11T02:56:59Z",
+      "storyKey": "michigantohirewakeforestsjakedickertasheadcoach",
+      "isNew": true
+    },
+    {
+      "title": "갤럭시코퍼레이션, 지드래곤 소속사 이적설 부인… “전속계약 유효”",
+      "summary": "갤럭시코퍼레이션이 지드래곤의 소속사 이적설을 부인하며 전속계약이 여전히 유효하다고 밝혔습니다.",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8736428",
+      "source": "KBS 뉴스",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-12-11T02:18:00Z",
+      "storyKey": "갤럭시코퍼레이션지드래곤소속사이적설부인전속계약유효",
+      "isNew": true
+    },
+    {
+      "title": "머스크 \"부채 위기 이미 왔다\"... 영국 데이터센터 좌초 악재에 미 증시 3%대 급락",
+      "summary": "일론 머스크의 부채 위기 경고와 영국 데이터센터 관련 악재가 겹치면서 미국 증시가 3%대 급락했습니다.",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/11/7WVPLF35DFGDBFF5EBXXOBL7TA/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "기술",
+      "publishedAt": "2026-12-11T00:47:46Z",
+      "storyKey": "머스크부채위기이미왔다영국데이터센터좌초악재에미증시3대급락",
+      "isNew": true
+    },
+    {
+      "title": "월스트리트, AI 우려로 기술주 충격 받고 추가 금리 인상 전망 속에 약 3% 하락",
+      "summary": "인공지능에 대한 우려가 기술주를 강타하고 추가 금리 인상 전망이 제기되면서 월스트리트 증시가 약 3% 하락했습니다.",
       "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
       "source": "Reuters",
       "country": "미국",
       "category": "주식",
-      "publishedAt": "2026-12-10T21:46:52Z",
+      "publishedAt": "2026-12-11T00:32:15Z",
       "storyKey": "wallsttumblesaround3asaifearsjolttechmoreratehikesseen",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "'아메리칸 파이' 싱어송라이터 돈 맥린, 81세로 별세",
-      "summary": "'아메리칸 파이'와 '빈센트' 등을 부른 싱어송라이터 돈 맥린이 향년 81세로 사망했다.",
-      "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
-      "source": "The Guardian",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-10T21:35:00Z",
-      "storyKey": "donmcleanamericanpieandvincentsingersongwriterdiesaged81",
-      "isNew": true
-    },
-    {
-      "title": "미국 인플레이션 지속 속 월스트리트 S&P500 2.9% 하락",
-      "summary": "인플레이션이 지속되는 가운데 S&P500이 2.9% 하락하고 다우지수가 1,500포인트 내리는 등 월스트리트가 급락했다.",
-      "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919",
-      "source": "AP News",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-10T21:25:00Z",
-      "storyKey": "thesp500sinks29andthedowdrops1500inawipeoutonwallstreetasinflationstayshigh",
-      "isNew": true
-    },
-    {
-      "title": "미시간 대학, 웨이크포레스트의 제이크 디커트 감독 선임",
-      "summary": "미시간 대학은 칼 위팅햄의 후임으로 칼리지풋볼플레이오프 진출을 앞둔 웨이크포레스트의 제이크 디커트 감독을 영입했다.",
-      "url": "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-wolverines-football-coach-wake-forest/",
-      "source": "CBS Sports",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-10T21:19:00Z",
-      "storyKey": "michiganhiresjakedickertwolverinespoachcfpboundwakeforestcoachtoreplacekylewhittingham",
-      "isNew": true
-    },
-    {
-      "title": "유튜브 복귀 조세호 “악플 많아…나를 왜 이렇게 싫어할까”",
-      "summary": "조폭 친분 논란 이후 유튜브로 복귀한 조세호가 쏟아지는 악플과 인간관계에 대한 불안한 심경을 고백했다.",
-      "url": "https://news.jtbc.co.kr/article/NB12332452",
-      "source": "JTBC",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-10T21:00:00Z",
-      "storyKey": "유튜브복귀조세호악플많아날왜이렇게싫어할까",
-      "isNew": true
-    },
-    {
-      "title": "100억 FA 홍창기의 KIA 이적, 김도영 타점왕 만들기가 과제",
-      "summary": "KIA로 이적한 100억 출루머신 홍창기가 김도영 앞 타순에 배치되어 막강 상위 타선을 구축할 계획이다.",
-      "url": "https://m.newspim.com/news/view/20261210000670",
-      "source": "뉴스핌",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-10T20:49:00Z",
-      "storyKey": "핌포커스4년100억kia홍창기의과제는김도영타점왕만들기",
-      "isNew": true
-    },
-    {
-      "title": "코스피, 5,350선 상승 마감…코스닥은 730선",
-      "summary": "코스피는 5,350선에서 상승 마감했고 코스닥은 730선을 기록했다.",
-      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261211052745Ahs",
-      "source": "연합뉴스TV",
-      "country": "한국",
-      "category": "주식",
-      "publishedAt": "2026-12-10T20:27:00Z",
-      "storyKey": "코스피5350선상승마감코스닥은730선",
-      "isNew": true
-    },
-    {
-      "title": "뉴욕 지하철 셰프 피살 사건 유발 혐의 청소년 재판 연기",
-      "summary": "뉴욕 지하철에서 이민자 셰프를 사망에 이르게 한 사건과 관련된 청소년들의 재판이 연기되었다.",
-      "url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781",
-      "source": "NBC News",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-10T20:23:01Z",
-      "storyKey": "trialdelayedforteenaccusedofprovokingchefsfatalnycsubwayattack",
-      "isNew": true
-    },
-    {
-      "title": "사이버보안 사고 여파로 미 여러 주 실업 사이트 접속 불가",
-      "summary": "사이버보안 사고로 인해 미국의 여러 주 실업 관련 웹사이트가 접속 불능 상태에 빠졌다.",
-      "url": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-10T20:13:40Z",
-      "storyKey": "multiplestateunemploymentsitesunavailableamidcybersecurityincidents",
-      "isNew": true
-    },
-    {
-      "title": "심장질환 예방은 평생에 걸쳐 실천해야 한다는 새 지침 발표",
-      "summary": "심장질환 예방을 위해 전 생애에 걸쳐 대응해야 한다는 주요 지침 변화가 발표되었다.",
-      "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
-      "source": "STAT",
-      "country": "미국",
-      "category": "사회",
-      "publishedAt": "2026-12-10T19:49:34Z",
-      "storyKey": "preventingheartdiseasemeansactingacrossalifetimeguidelinessayinamajorshift",
-      "isNew": true
-    },
-    {
-      "title": "인공지능의 헌법: 라마크리슈난과 웨스트의 저서",
-      "summary": "라마크리슈난과 웨스트가 저술한 인공지능의 규범과 헌법에 관한 읽을거리다.",
-      "url": "https://www.yalejreg.com/nc/ad-law-reading-room-the-constitution-of-artificial-intelligence-by-ramakrishnan-and-west/",
-      "source": "Yale Journal on Regulation",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-10T18:13:01Z",
-      "storyKey": "adlawreadingroomtheconstitutionofartificialintelligencebyramakrishnanandwest",
-      "isNew": true
-    },
-    {
-      "title": "미국 2026년 11월 인플레이션 세부 내역 공개",
-      "summary": "11월 소비자물가가 5개월 만에 처음 하락했으나 여전히 광범위한 가격 상승세가 이어지고 있다.",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-      "source": "CNBC",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-10T16:46:10Z",
-      "storyKey": "herestheinflationbreakdownfornovember2026inonechart",
-      "isNew": true
-    },
-    {
-      "title": "골수기증이라던 한준호 “헌혈이었다”…청와대 문자도 구설",
-      "summary": "골수기증이라고 밝혔던 한준호 의원이 성분 헌혈이었다고 정정하며 사과한 가운데, 청와대 관계자와 나눈 문자가 구설에 올랐다.",
-      "url": "https://imnews.imbc.com/news/2026/politics/article/6872554_36911.html",
-      "source": "MBC 뉴스",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-10T16:06:18Z",
-      "storyKey": "골수기증했다던한준호헌혈이었다관계자문자도구설",
-      "isNew": true
-    },
-    {
-      "title": "나스카 로만 망원경 이미지에서 천문학자가 새 은하 발견",
-      "summary": "나스카의 낸시 그레이스 로만 우주망원경이 촬영한 첫 이미지들을 통해 방대한 우주의 모습이 공개되었다.",
-      "url": "https://www.nbcnews.com/science/space/nasa-roman-space-telescope-image-new-galaxy-rcna613792",
-      "source": "NBC News",
+      "title": "이번 주말 절정 이르는 쌍둥이자리 유성우, 텍사스 남중부 관측 가이드",
+      "summary": "이번 주말 밤하늘을 수놓을 쌍둥이자리 유성우의 절정기와 관측 정보가 공개되었습니다.",
+      "url": "https://www.kens5.com/article/weather/geminid-meteor-shower-peaks-this-weekend-when-to-watch-in-south-central-texas/273-aa7cee7a-958f-4f50-a451-dddaad5311e0",
+      "source": "kens5.com",
       "country": "미국",
       "category": "과학",
-      "publishedAt": "2026-12-10T16:00:00Z",
-      "storyKey": "inanimagefromnasasromantelescopeanastronomerdiscoversanewgalaxy",
+      "publishedAt": "2026-12-10T23:44:14Z",
+      "storyKey": "geminidmeteorshowerpeaksthisweekendwhentowatchinsouthcentraltexas",
       "isNew": true
     },
     {
-      "title": "변혁의 행정가들: 인공지능 정책의 현주소",
-      "summary": "현재 인공지능 정책의 동향과 변화를 다루고 있다.",
-      "url": "https://judiciary.house.gov/committee-activity/hearings/agents-change-current-state-artificial-intelligence-policy",
-      "source": "House Judiciary Committee Republicans | (.gov)",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "storyKey": "agentsofchangethecurrentstateofartificialintelligencepolicy",
-      "isNew": true
-    },
-    {
-      "title": "윤동열 교수, 한국 사회 구조적 불안 진단한 신간 출간",
-      "summary": "윤동열 교수가 평범한 삶이 어려워진 이유를 분석하며 한국 사회의 구조적 불안을 진단하는 책을 출간했다.",
-      "url": "https://www.newspim.com/news/view/20261210001510",
-      "source": "뉴스핌",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-10T14:33:00Z",
-      "storyKey": "윤동열교수평범한삶은왜어려워졌을까출간한국사회구조적불안진단",
-      "isNew": true
-    },
-    {
-      "title": "사상 첫 대법원장 탄핵안 가결…여야 공방 지속",
-      "summary": "조희대 대법원장 탄핵안이 국회를 통과하면서 헌법재판소의 위법성 판단과 사법부 독립성 우려가 제기되고 있다.",
-      "url": "https://www.hani.co.kr/arti/politics/politics_general/1291510.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-10T14:18:00Z",
-      "storyKey": "사상첫대법원장탄핵안통과역사적사명감역사의죄인",
-      "isNew": true
-    },
-    {
-      "title": "공장 멈춘 LG에너지솔루션, 멀티클라우드 등 집중화 위험 재고해야",
-      "summary": "공장 가동이 중단된 LG에너지솔루션을 계기로 IT 인프라의 멀티클라우드 집중화 위험성을 다시 살펴봐야 한다는 지적이 나왔다.",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147858",
-      "source": "보안뉴스",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-10T13:48:00Z",
-      "storyKey": "공장멈춘lg엔솔멀티클라우드등집중화위험재고해야",
-      "isNew": true
-    },
-    {
-      "title": "이 대통령, 철통 방어망 및 국가사이버보안 AI 모델 개발 주문",
-      "summary": "대통령이 철통 같은 사이버 방어망 구축을 지시하며 국가사이버보안을 위한 AI 모델 개발을 추진하도록 했다.",
-      "url": "https://www.hani.co.kr/arti/politics/politics_general/1291513.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-10T13:02:00Z",
-      "storyKey": "이대통령철통방어막구축을국가사이버보안ai모델개발도",
-      "isNew": true
-    },
-    {
-      "title": "사우디아라비아 사막에서 고대 화학 물질 코팅 무기 발견",
-      "summary": "고고학자들이 사우디아라비아의 12만 5천 년 된 호수 근처에서 독성 식물 추출물이 사용되었을 가능성이 있는 석기와 무기를 발견했다.",
-      "url": "https://www.nytimes.com/2026/12/10/science/oldest-poisoned-weapons-saudi-arabia.html",
-      "source": "The New York Times",
+      "title": "기술적 오류와 긴장 속 10년 가까운 여정 끝에 수성 탐사 공동 임무 성공",
+      "summary": "기술적 오류와 긴장된 순간을 딛고 약 8년이 넘는 여 끝에 베피콜롬보 공동 탐사선이 수성 궤도 진입 및 분리에 성공했습니다.",
+      "url": "https://www.cbsnews.com/news/bepicolombo-spacecraft-mercury-orbit-esa-photo/",
+      "source": "CBS News",
       "country": "미국",
       "category": "과학",
-      "publishedAt": "2026-12-10T10:01:58Z",
-      "storyKey": "saudiarabiansandsyieldancientchemicalcoatedweapons",
+      "publishedAt": "2026-12-10T16:25:00Z",
+      "storyKey": "jointmissionreachesmercuryaftertechnicalerrortensesilenceandnearlydecadelongjourney",
       "isNew": true
     },
     {
-      "title": "다이애나 비의 복수의 드레스, 경매서 720만 달러에 낙찰",
-      "summary": "다이애나 왕세자비의 상징적인 검은색 복수의 드레스가 경매에서 역대 최고가인 720만 달러에 팔렸다.",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
-      "source": "NPR",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-10T09:44:25Z",
-      "storyKey": "whyprincessdianasbelovedrevengedresssoldfor72million",
-      "isNew": true
-    },
-    {
-      "title": "한준호 휴대전화에 포착된 청와대 관계자의 붉은 하트 문자",
-      "summary": "인사청문회를 앞둔 한준호 의원의 휴대전화 화면에서 청와대 관계자와 주고받은 문자 메시지가 포착되었다.",
+      "title": "\"나 지금 상황이 어떤가요?\" 한준호 휴대전화에 포착된 붉은 하트",
+      "summary": "한준호 의원의 휴대전화 화면에 포착된 메시지와 붉은 하트 관련 보도입니다.",
       "url": "https://www.chosun.com/video_photo/2026/12/10/UUGRABPCXJE6FHXN7YW7IJJOFQ/",
       "source": "조선일보",
       "country": "한국",
       "category": "기술",
       "publishedAt": "2026-12-10T09:14:00Z",
       "storyKey": "나지금상황이어떤가요한준호휴대전화에포착된붉은하트",
-      "isNew": true
-    },
-    {
-      "title": "기본사회위원회, 교육·문화 현장에서 기본사회 실현 정책 모색",
-      "summary": "기본사회위원회는 교육과 문화 현장을 중심으로 기본사회를 실현하기 위한 구체적인 정책 방안을 논의했다.",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793204&pWise=sub&pWiseSub=C3",
-      "source": "정책브리핑",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-10T06:40:00Z",
-      "storyKey": "기본사회위원회교육문화현장에서기본사회실현을위한정책방안모색",
-      "isNew": true
-    },
-    {
-      "title": "올해 수능 만점자 총 4명…재학생 2명·졸업생 2명",
-      "summary": "올해 대학수학능력시험 만점자는 총 4명으로 재학생과 졸업생이 각각 2명씩 배출되었다.",
-      "url": "https://www.donga.com/news/Society/article/all/20261210/135176151/1",
-      "source": "동아일보",
-      "country": "한국",
-      "category": "과학",
-      "publishedAt": "2026-12-10T05:13:00Z",
-      "storyKey": "올해수능만점자4명재학생2명졸업생2명",
-      "isNew": true
-    },
-    {
-      "title": "코닥, 파산 14년 만에 500년 보존 마이크로필름 사업 재개",
-      "summary": "필름 명가 코닥이 파산한 지 14년 만에 500년 보존이 가능한 마이크로필름 사업을 재개하며 복귀했다.",
-      "url": "https://biz.chosun.com/international/international_economy/2026/12/10/XPX3FNIJZZGLTOMA2UDWNUXSXY/",
-      "source": "Chosunbiz",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-10T01:59:00Z",
-      "storyKey": "필름명가코닥파산14년만에복귀500년보존마이크로필름사업재개",
-      "isNew": true
+      "isNew": false
     }
   ],
   "briefing": [
-    "미국 증시가 인플레이션 지속과 추가 긴축 공포, AI 관련 투자 불안으로 인해 3% 안팎 급락했다.",
-    "한국 정치권에서는 사상 첫 대법원장 탄핵안 가결과 여당 의원의 논란 등으로 사법 및 정치적 갈등이 고조되고 있다.",
-    "스포츠와 문화계에서는 안세영의 연승 행진과 돈 맥린의 별세, 다이애나 비의 드레스 경매 낙찰 등 다양한 화제가 이어졌다."
+    "미국과 한국 증시 모두 AI 관련 투자 불안과 부채 우려, 긴축 기조의 직격탄을 맞아 급락세를 보였습니다.",
+    "정치 및 사법 분야에서는 한준호 의원의 사과와 대학가의 조희대 대법원장 탄핵 소추 반대 시국선언 등 갈등이 이어졌습니다.",
+    "사이버 보안과 AI 기술 확산에 따라 새로운 규제와 위협 대응, 소프트웨어 공급망 보안의 중요성이 커지고 있습니다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "조희대 대법원장 탄핵안 통과와 여당 의원의 헌혈 논란 및 문자 메시지 구설로 정국이 혼란스럽다."
+      "summary": "트럼프와 시진핑 주석의 통화 및 국내에서 한준호 의원 논란과 대법원장 탄핵을 둘러싼 정계의 갈등이 보도되었습니다."
     },
     {
       "category": "경제",
-      "summary": "미국 11월 물가 상승세 지속과 긴축 우려로 뉴욕증시가 급락하는 등 경제적 불확실성이 커졌다."
+      "summary": "미국과 한국 증시에서 AI 투자 우려와 연준의 긴축 및 부채 불안으로 인해 주가지수와 코스피가 큰 폭으로 급락했습니다."
     },
     {
       "category": "기술",
-      "summary": "게임 어워드 2026 개막과 함께 주요 대형 게임들의 공개 및 기록 경신 전망에 이목이 쏠리고 있다."
+      "summary": "게임 어워드 2026의 신작 발표와 더불어 수성 탐사선 궤도 진입 성공 등 기술 및 우주 분야의 성과가 전해졌습니다."
     },
     {
       "category": "문화",
-      "summary": "싱어송라이터 돈 맥린의 별세와 다이애나 비의 '복수의 드레스' 경매 낙찰 소식이 전해졌다."
+      "summary": "싱어송라이터 돈 맥클린의 별세 소식과 저스틴 팀버레이크의 회고록 반박, 지드래곤 이적설 부인 등이 보도되었습니다."
     },
     {
       "category": "스포츠",
-      "summary": "배드민턴 안세영이 월드투어 파이널스에서 연승을 달리며 57연승을 기록했고 미시간대학은 새 감독을 선임했다."
+      "summary": "미시간 대학이 미식축구 팀의 신임 감독으로 제이크 디커트를 선임했습니다."
     },
     {
       "category": "과학",
-      "summary": "나사 망원경이 포착한 새로운 은하 발견과 사우디 사막에서의 고대 무기 발굴 성과가 발표됐다."
+      "summary": "이번 주말 밤하늘에서 절정을 맞이하는 쌍둥이자리 유성우 관측 정보가 안내되었습니다."
     },
     {
       "category": "IT",
-      "summary": "사이버보안 사고로 미 주 정부 실업 사이트가 먹통이 되고 국내에서는 클라우드 집중화 위험 지적이 나왔다."
+      "summary": "아파치 취약점 대응과 미 공군의 중국산 코드 발견에 따른 소프트웨어 플랫폼 제한 조치가 전해졌습니다."
     },
     {
       "category": "주식",
-      "summary": "고물가와 긴축 공포의 직격탄을 맞아 뉴욕증시 3대 지수가 3% 급락한 반면 국내 코스피는 상승 마감했다."
+      "summary": "AI 부채 공포와 외국인의 연속 순매도로 인해 코스피 5,000선이 위협받고 월스트리트 증시가 하락했습니다."
     },
     {
       "category": "사회",
-      "summary": "평생에 걸친 심장질환 예방 지침이 발표되고 한국 사회의 구조적 불안을 진단하는 도서가 출간됐다."
+      "summary": "미군 사이버 방어망이 해킹 공격을 받고 대학가에서 조희대 대법원장 탄핵 반대 시국선언이 이어졌습니다."
     },
     {
       "category": "AI",
-      "summary": "AI 데이터센터의 인프라 자립 필요성과 국가사이버보안을 위한 AI 모델 개발 움직임이 나타났다."
+      "summary": "방사선학의 진단 영상 시스템부터 교육 및 출판계의 AI 삽화 무단 사용 논란까지 AI의 활용과 부작용이 조명되었습니다."
     }
   ]
 }
