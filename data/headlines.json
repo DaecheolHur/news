@@ -1,337 +1,382 @@
 {
-  "generatedAt": "2026-12-17T00:16:33.334904Z",
+  "generatedAt": "2026-12-17T06:11:38.113472Z",
   "items": [
     {
-      "title": "AI의 가능성을 현장의 변화로, CV AI Summit 2026 | 저널 | 현대자동차그룹",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcG4tNW1OYlFlbk82Y0pGdDRDbGphTGxwUnh0eWdReWJIMElUc05WM0M3d21FcENVWE5Qai1XMndfdzIzRGxzOC1rWm8wdGMwM2Z3MG1NLXFTYkhxaFlJbkM4RUs2aWVyZGxHc3dMaUwtb1RlN0xhemtDc1FGV3FqZ05ZZXQ2a25Rb1NkekpkSmRoM3FZTUJSakFWanN0eE04Z2p3S3puRQ?oc=5",
-      "source": "Hyundai Motor Group",
+      "title": "코이카, NIA ‘AI윤리 준수기관’ 확인마크 획득",
+      "summary": "코이카가 NIA로부터 'AI윤리 준수기관' 확인마크를 획득했다.",
+      "url": "https://www.dongponews.net/news/articleView.html?idxno=62359",
+      "source": "재외동포신문",
       "country": "한국",
       "category": "AI",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "storyKey": "ai의가능성을현장의변화로cvaisummit2026저널현대자동차그룹",
+      "publishedAt": "2026-12-17T06:06:54Z",
+      "storyKey": "코이카niaai윤리준수기관확인마크획득",
       "isNew": true
     },
     {
-      "title": "[뉴시안 선정 2026 국내 10대 뉴스] 계엄 후폭풍부터 AI 대전환까지…격랑에 휩싸인 대한민국",
-      "summary": "",
+      "title": "KISA, 현대해상과 중소기업 사이버보안 보험 지원",
+      "summary": "KISA가 현대해상과 협력하여 중소기업의 사이버보안 보험 가입을 지원한다.",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03421046645679504&mediaCodeNo=257",
+      "source": "이데일리",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-17T06:06:25Z",
+      "storyKey": "kisa현대해상과중소기업사이버보안보험지원",
+      "isNew": true
+    },
+    {
+      "title": "이강인, 아틀레티코 이적 후 첫 멀티 도움으로 국왕컵 16강행 견인",
+      "summary": "이강인이 아틀레티코 이적 후 첫 멀티 도움을 기록하며 팀의 국왕컵 16강행을 이끌었다.",
+      "url": "https://www.kyeonggi.com/article/20261217580269",
+      "source": "경기일보",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-17T05:37:26Z",
+      "storyKey": "이강인아틀레티코이적후첫멀티도움국왕컵16강행견인",
+      "isNew": true
+    },
+    {
+      "title": "네이버클라우드, 국방 AI 인프라 모델로 ‘각 세종’ 소개",
+      "summary": "네이버클라우드가 군은 통제하고 민간은 운영하는 방식의 국방 AI 인프라 모델로 '각 세종'을 소개했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218556",
+      "source": "AI타임스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-17T04:34:39Z",
+      "storyKey": "군은통제민간은운영네이버클라우드국방ai인프라모델로각세종소개",
+      "isNew": true
+    },
+    {
+      "title": "미국발 AI·반도체 훈풍 속 코스피 5,100선 흐름",
+      "summary": "미국발 AI와 반도체 훈풍의 영향으로 코스피가 5,100선 흐름을 보이고 있다.",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261217132926Nou",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "주식",
+      "publishedAt": "2026-12-17T04:29:00Z",
+      "storyKey": "미국발ai반도체훈풍코스피5100선흐름",
+      "isNew": true
+    },
+    {
+      "title": "대법원장 탄핵소추 항의하며 사의 표명한 현직 부장판사",
+      "summary": "현직 부장판사가 대법원장 탄핵소추에 항의하며 법관으로 일할 의욕을 잃었다고 사의를 표명했다.",
+      "url": "https://www.chosun.com/national/court_law/2026/12/17/76PH7K4EU5FBPLJTCDOJOPHQF4/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-17T04:18:45Z",
+      "storyKey": "단독현직부장판사대법원장탄핵소추항의하며사의법관으로일할의욕잃어",
+      "isNew": true
+    },
+    {
+      "title": "진주시, AI 및 클라우드 확대해 디지털 행정환경 조성",
+      "summary": "진주시가 AI와 클라우드 기술을 확대하여 디지털 행정환경을 조성하고 있다.",
+      "url": "https://www.yna.co.kr/view/AKR20261217101500052",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-17T04:16:53Z",
+      "storyKey": "진주시디지털행정환경조성ai클라우드확대",
+      "isNew": true
+    },
+    {
+      "title": "우리은행도 AI 해킹 피해로 개인정보 1만 4천 건 유출",
+      "summary": "우리은행에서 AI 해킹 피해가 발생하여 개인정보 1만 4천 건이 유출됐다.",
+      "url": "https://www.yna.co.kr/view/AKR20261217100151002",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-17T04:05:55Z",
+      "storyKey": "우리은행도ai해킹피해개인정보1만4천건유출종합",
+      "isNew": true
+    },
+    {
+      "title": "여자배구 샐러리캡 삭감 및 슈퍼리그 추진",
+      "summary": "여자배구 팀 보수 총액이 30억 원에서 27억 원으로 삭감되며 유망주 성장을 위한 슈퍼리그가 신설된다.",
+      "url": "https://www.newspim.com/news/view/20261217000781",
+      "source": "뉴스핌",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-17T04:01:00Z",
+      "storyKey": "프로배구김연경효과빠진여자배구팀보수총액30억27억원",
+      "isNew": true
+    },
+    {
+      "title": "‘서바이벌 51’ 피날레 우승자 탄생",
+      "summary": "리치몬드의 의사가 마지막까지 살아남아 '서바이벌' 시즌 51 피날레에서 우승을 차지했다.",
+      "url": "https://ew.com/survivor-51-finale-recap-episode-13-dominant-performance-for-the-ages-12385704",
+      "source": "Entertainment Weekly",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-17T03:36:43Z",
+      "storyKey": "survivor51finalerecapadominantperformancefortheages",
+      "isNew": true
+    },
+    {
+      "title": "박상용 검사, 조작기소 특검법 헌법소원 제기",
+      "summary": "박상용 검사가 조작기소 특검법에 대해 살아있는 권력을 위한 수사라며 헌법소원을 제기했다.",
+      "url": "https://imnews.imbc.com/news/2026/society/article/10001259_36918.html",
+      "source": "MBC 뉴스",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-17T02:29:36Z",
+      "storyKey": "박상용조작기소특검법헌법소원살아있는권력위한수사",
+      "isNew": true
+    },
+    {
+      "title": "토마스 카스텔라누스 출전 시 텍사스 테크 몰수패 결정",
+      "summary": "미국 대학풋볼 플레이오프에서 토마스 카스텔라누스가 출전할 경우 텍사스 테크가 몰수패를 당할 것이라는 규정 방침이 나왔다.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cfp-says-texas-tech-will-forfeit-playoff-game-if-thomas-castellanos-plays",
+      "source": "NBC Sports",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-17T02:12:24Z",
+      "storyKey": "cfpsaystexastechwillforfeitplayoffgameifthomascastellanosplays",
+      "isNew": true
+    },
+    {
+      "title": "사회복지인 및 복지부 공무원 처우개선 협약 체결",
+      "summary": "한국사회복지공제회 등 4개 기관이 사회복지인과 복지부 공무원의 처우 개선을 위한 협약을 맺었다.",
+      "url": "https://www.imedialife.co.kr/news/articleView.html?idxno=71991",
+      "source": "미디어생활",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-17T01:53:19Z",
+      "storyKey": "한국사회복지공제회등4개기관사회복지인복지부공무원처우개선협약",
+      "isNew": true
+    },
+    {
+      "title": "미국 주 정부들, 초위험 AI 저지 위해 오픈AI 등 제소",
+      "summary": "미국 여러 주 정부가 파괴적 위험을 초래하는 초위험 AI 개발을 막기 위해 오픈AI, 앤트로픽, 구글 등을 상대로 소송을 제기했다.",
+      "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+      "source": "BBC",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-17T01:19:32Z",
+      "storyKey": "usstatessueopenaianthropicandgoogletostopultrahazardousai",
+      "isNew": false
+    },
+    {
+      "title": "통합 대한항공 공식 출범과 소비자 부담 우려",
+      "summary": "통합 대한항공이 오늘 출범하여 국제선 여객의 절반을 차지하게 된 가운데 소비자 부담과 서비스 유지에 대한 관심이 모이고 있다.",
+      "url": "https://www.hani.co.kr/arti/economy/marketing/1292376.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2026-12-17T01:13:00Z",
+      "storyKey": "통합대한항공오늘출범국제선여객50차지소비자부담커지나",
+      "isNew": true
+    },
+    {
+      "title": "이혜영, 이상민의 사과 받아들이며 40억 빚 대납 공방 종결",
+      "summary": "이혜영이 이상민의 사과를 받아들이며 40억 원 빚 대납 공방을 마무리했다.",
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/H2G64S3B5FCXRC36NIH6UPG6GY/",
+      "source": "Chosunbiz",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-12-17T00:29:00Z",
+      "storyKey": "40억빚대납공방끝낸이혜영이상민사과받아들인다",
+      "isNew": true
+    },
+    {
+      "title": "기술주 강세에 힘입은 미국 증시 상승",
+      "summary": "미국 주식 시장이 기술주들의 상승세에 힘입어 반등했다.",
+      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+      "source": "Reuters",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-17T00:14:49Z",
+      "storyKey": "usstocksrallypoweredbytechshares",
+      "isNew": false
+    },
+    {
+      "title": "계엄 후폭풍부터 AI 대전환까지 담은 2026년 국내 10대 뉴스",
+      "summary": "계엄 후폭풍과 AI 대전환 등 격랑에 휩싸였던 2026년 대한민국 주요 뉴스가 선정됐다.",
       "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103378",
       "source": "뉴시안",
       "country": "한국",
       "category": "사회",
       "publishedAt": "2026-12-16T23:32:49Z",
       "storyKey": "뉴시안선정2026국내10대뉴스계엄후폭풍부터ai대전환까지격랑에휩싸인대한민국",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "떨어질 땐 ‘팍팍’, 오를 땐 ‘찔끔’…코스피 반등장에도 속터지는 개미들",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55SXZ3dlRXaHduVlFhSnlqNFdvU0J6TC1uTXVQLVlqbGNyTFIyb2FBM0lHOVNyTXNDbVE2ZGQ2S3cyaWt0bG16aFJOSGtQQWJXaFE?oc=5",
-      "source": "매일경제 마켓",
-      "country": "한국",
-      "category": "주식",
-      "publishedAt": "2026-12-16T23:29:39Z",
-      "storyKey": "떨어질땐팍팍오를땐찔끔코스피반등장에도속터지는개미들",
-      "isNew": true
-    },
-    {
-      "title": "구글, 자사 최강 사이버 보안 AI '티타늄' 공개…해킹 악용 우려에 제한적 공급",
-      "summary": "",
-      "url": "https://www.newspim.com/news/view/20261217000111",
-      "source": "뉴스핌",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-16T23:25:00Z",
-      "storyKey": "구글자사최강사이버보안ai티타늄공개해킹악용우려에제한적공급",
-      "isNew": true
-    },
-    {
-      "title": "KB證 \"사이버보안, AI 수익화 새 엔진…메모리 수요 더 키운다\"",
-      "summary": "",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449996",
-      "source": "연합인포맥스",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-16T23:17:09Z",
-      "storyKey": "kb사이버보안ai수익화새엔진메모리수요더키운다",
-      "isNew": true
-    },
-    {
-      "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DQ1hiSkluNXl0dzJISEpNaXZMV2JicWd4WVpJNFBJRzFsUWx0Wm9WQWpNMDJ6Z3kyZ0huR3gxblE1VEJjZURjUVZmZXlHQ3FXM2V5MldxZXZRSEtfRm5J?oc=5",
+      "title": "고압 삼원계 물질에서 270K 근처 초전도 현상 증거 발견",
+      "summary": "가압된 삼원계 La-Sc-H 물질에서 약 270K 부근의 고온 초전도 현상 시작을 보여주는 증거가 발견됐다.",
+      "url": "https://www.nature.com/articles/s41586-026-11367-w",
       "source": "Nature",
       "country": "미국",
       "category": "과학",
       "publishedAt": "2026-12-16T23:00:37Z",
       "storyKey": "evidenceforsuperconductivityonsetcloseto270kinpressurizedternarylasch",
-      "isNew": true
-    },
-    {
-      "title": "이혜영, 40억 대신 변제?...이상민 \"70억 직접 갚았다\" 또 반박",
-      "summary": "",
-      "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121616184142522",
-      "source": "머니투데이",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-16T22:58:16Z",
-      "storyKey": "이혜영40억대신변제이상민70억직접갚았다또반박",
       "isNew": false
     },
     {
-      "title": "이 대통령, 19일 트럼프와 정상회담…핵잠·전작권 논의할 듯",
-      "summary": "",
-      "url": "https://www.hani.co.kr/arti/politics/bluehouse/1292219.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-16T22:58:00Z",
-      "storyKey": "이대통령19일트럼프와정상회담핵잠전작권논의할듯",
-      "isNew": true
-    },
-    {
-      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-      "summary": "",
+      "title": "구글, FTC 합의로 10억 달러 지급 및 학교 AI 모드 선택권 부여",
+      "summary": "구글이 FTC와의 합의에 따라 10억 달러를 지급하고 학교들이 AI 검색 기능을 끌 수 있도록 허용하기로 했다.",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "Reuters",
       "country": "미국",
       "category": "경제",
       "publishedAt": "2026-12-16T22:11:43Z",
       "storyKey": "exclusivegoogletopay1billionletschoolsoptoutofaimodeinftcsettlement",
+      "isNew": false
+    },
+    {
+      "title": "ASU 졸업생의 인공지능 기술 적용 사례",
+      "summary": "ASU 졸업생이 인공지능 기술을 실제로 구현하고 적용하는 활동을 펼치고 있다.",
+      "url": "https://news.asu.edu/20261216-sun-devil-community-asu-grad-puts-artificial-intelligence-motion",
+      "source": "ASU News",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-16T22:07:10Z",
+      "storyKey": "asugradputsartificialintelligenceinmotion",
       "isNew": true
     },
     {
-      "title": "[2026결산] 연합뉴스 선정 10대 국내뉴스",
-      "summary": "",
-      "url": "https://www.yna.co.kr/view/AKR20261216095400005",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-16T22:11:02Z",
-      "storyKey": "2026결산연합뉴스선정10대국내뉴스",
-      "isNew": true
-    },
-    {
-      "title": "Disney’s Marvel faces its own ‘doomsday’ as some critics pan latest ‘Avengers’",
-      "summary": "",
-      "url": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-critcs-pan-box-office-rcna615016",
-      "source": "NBC News",
+      "title": "ABC, 트럼프와의 갈등 속 지미 키멀 심야 쇼 2028년까지 연장",
+      "summary": "미국 ABC 방송국이 도널드 트럼프와의 마찰에도 불구하고 지미 키멀의 심야 토크쇼 진행 계약을 2028년까지 연장했다.",
+      "url": "https://www.ms.now/news/abc-renews-jimmy-kimmels-late-night-show-through-2028-following-clashes-with-trump",
+      "source": "MS NOW",
       "country": "미국",
       "category": "문화",
-      "publishedAt": "2026-12-16T21:33:10Z",
-      "storyKey": "disneysmarvelfacesitsowndoomsdayassomecriticspanlatestavengers",
+      "publishedAt": "2026-12-16T21:48:53Z",
+      "storyKey": "abcrenewsjimmykimmelslatenightshowthrough2028followingclasheswithtrump",
       "isNew": true
     },
     {
-      "title": "US stocks rally, powered by tech shares",
-      "summary": "",
-      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
-      "source": "Reuters",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-16T21:25:21Z",
-      "storyKey": "usstocksrallypoweredbytechshares",
-      "isNew": true
-    },
-    {
-      "title": "Looking back at Emory's biggest stories of 2026",
-      "summary": "",
+      "title": "에모리 대학교의 2026년 주요 이슈 회고",
+      "summary": "에모리 대학교가 2026 한 해 동안 학교를 달궜던 주요 사건과 뉴스들을 되돌아봤다.",
       "url": "https://news.emory.edu/features/2026/12/biggest-stories-2026",
       "source": "Emory News",
       "country": "미국",
       "category": "사회",
       "publishedAt": "2026-12-16T21:06:31Z",
       "storyKey": "lookingbackatemorysbiggeststoriesof2026",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
-      "summary": "",
-      "url": "https://www.cnn.com/2026/12/16/media/abc-disney-jimmy-kimmel-contract-trump",
-      "source": "CNN",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-16T21:01:50Z",
-      "storyKey": "jimmykimmelrenewscontractwithabcmonthsaftertrumpdemandedhisfiring",
-      "isNew": true
-    },
-    {
-      "title": "Buccaneers not ruling out Bucky Irving for Sunday despite posts hinting at retirement - The Athletic",
-      "summary": "",
-      "url": "https://www.nytimes.com/athletic/7867925/2026/12/16/bucky-irving-status-unclear-bucs-statement-retirement/",
-      "source": "The New York Times",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-16T20:26:08Z",
-      "storyKey": "buccaneersnotrulingoutbuckyirvingforsundaydespitepostshintingatretirementtheathletic",
-      "isNew": true
-    },
-    {
-      "title": "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders",
-      "summary": "",
-      "url": "https://www.cnn.com/2026/12/16/us/nyc-subway-attacks-federal-charges",
-      "source": "CNN",
+      "title": "샌프란시스코 교육자, 비번 요원과의 충돌 중 총격 사망",
+      "summary": "샌프란시스코의 한 교육자가 이전 로드레이지 사건 연루 비번 관세국경보호청 요원과 대치하던 중 총격으로 사망했다.",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-cbp-officer-fatal-shooting-road-rage-previous-incident/",
+      "source": "CBS News",
       "country": "미국",
       "category": "정치",
-      "publishedAt": "2026-12-16T19:26:21Z",
-      "storyKey": "federalchargesannouncedintwoviolentnycsubwayattacksasofficialsvowtocrackdownonrepeatoffenders",
+      "publishedAt": "2026-12-16T20:07:00Z",
+      "storyKey": "sanfranciscoeducatorshotdeadinconfrontationwithoffdutycbpofficerinvolvedinpreviousroadrageincident",
       "isNew": true
     },
     {
-      "title": "NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027",
-      "summary": "",
-      "url": "https://newsroom.nmsu.edu/news/nmsu-launches-bs-in-artificial-intelligence--ai-faculty-cohort-begins--ms-to-come-in-2027/s/0c910e69-2740-4cff-89cf-2e95cc885166",
-      "source": "New Mexico State University",
+      "title": "기술주 반등으로 상승세 기록한 미국 증시",
+      "summary": "미국 증시가 기술주의 반등세에 힘입어 상승세를 기록했다.",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2",
+      "source": "WSJ",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-16T19:19:00Z",
+      "storyKey": "usstocksriseastechbouncesback",
+      "isNew": true
+    },
+    {
+      "title": "초지능 관련 동향 및 연구",
+      "summary": "인공지능 발전의 궁극적 단계인 초지능에 대한 논의와 관심이 이어지고 있다.",
+      "url": "https://www.nasa.gov/super-intelligence/",
+      "source": "NASA (.gov)",
       "country": "미국",
       "category": "AI",
-      "publishedAt": "2026-12-16T19:19:36Z",
-      "storyKey": "nmsulaunchesbsinartificialintelligenceaifacultycohortbeginsmstocomein2027",
+      "publishedAt": "2026-12-16T19:08:17Z",
+      "storyKey": "superintelligence",
       "isNew": true
     },
     {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "",
-      "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
-      "source": "BBC",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-16T19:05:16Z",
-      "storyKey": "usstatessueopenaianthropicandgoogletostopultrahazardousai",
-      "isNew": true
-    },
-    {
-      "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
-      "summary": "",
-      "url": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-16T18:57:29Z",
-      "storyKey": "openaisskydivehailedasnewbreakthroughinconsumerai",
-      "isNew": true
-    },
-    {
-      "title": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
-      "summary": "",
+      "title": "마이크로소프트 보안 취약점으로 연방기관 대상 AI 사이버공격 확산",
+      "summary": "마이크로소프트의 허점을 악용한 AI 기반 사이버 공격이 연방 기관들을 대상으로 급증하고 있다.",
       "url": "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/",
       "source": "Cybersecurity Dive",
       "country": "미국",
       "category": "IT",
       "publishedAt": "2026-12-16T17:54:29Z",
       "storyKey": "thescalehereisreallyunrealmicrosoftflawopensfloodgateofaifueledcyberattacksonfederalagencies",
-      "isNew": true
-    },
-    {
-      "title": "‘조희대 탄핵’ 정국 첫 법원장 사의…법관 ‘연쇄 사직’ 이어질까",
-      "summary": "",
-      "url": "https://www.hani.co.kr/arti/society/society_general/1292364.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-16T15:53:00Z",
-      "storyKey": "조희대탄핵정국첫법원장사의법관연쇄사직이어질까",
-      "isNew": true
-    },
-    {
-      "title": "Artificial intelligence drives divergent emission futures",
-      "summary": "",
-      "url": "https://www.nature.com/articles/s41558-026-02793-9",
-      "source": "Nature",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-16T13:38:34Z",
-      "storyKey": "artificialintelligencedrivesdivergentemissionfutures",
       "isNew": false
     },
     {
-      "title": "'쵸비' 정지훈, 첫 LCK 올해의 선수…젠지 4개 포지션 석권(종합)",
-      "summary": "",
-      "url": "https://www.yna.co.kr/view/AKR20261216185200017",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-16T12:36:23Z",
-      "storyKey": "쵸비정지훈첫lck올해의선수젠지4개포지션석권종합",
-      "isNew": true
-    },
-    {
-      "title": "The Nasdaq Is in Correction Territory, While the S&P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom",
-      "summary": "",
-      "url": "https://www.nasdaq.com/articles/nasdaq-correction-territory-while-sp-500-and-dow-are-bordering-it-and-history-says-none",
-      "source": "Nasdaq",
+      "title": "어도비, 포토샵과 라이트룸에 생성형 AI 비활성화 기능 도입",
+      "summary": "어도비가 크리에이티브 클라우드 사용자들에게 생성형 AI 기능을 끌 수 있는 선택권을 제공하기로 했다.",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch",
       "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-16T09:25:00Z",
-      "storyKey": "thenasdaqisincorrectionterritorywhilethesp500anddowareborderingonitandhistorysaysnoneofthesestockindexesisclosetoabottom",
+      "category": "기술",
+      "publishedAt": "2026-12-16T14:00:00Z",
+      "storyKey": "adobewillletphotoshopandlightroomusersturnoffgenerativeai",
       "isNew": true
     },
     {
-      "title": "혹평받는 ‘모두의 AI’... “수능 수학 22점” 글도 올라와",
-      "summary": "",
+      "title": "나사 청장, 새로운 우주 탐사 시대를 여는 신형 망원경 공개",
+      "summary": "나사 관리자가 새로운 우주 망원경이 본격적인 탐사 시대의 서막일 뿐이라고 밝혔다.",
+      "url": "https://www.foxnews.com/media/nasa-administrator-says-new-telescope-just-beginning-new-age-exploration",
+      "source": "Fox News",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-16T12:00:13Z",
+      "storyKey": "nasaadministratorsaysnewtelescopeisjustthebeginningofnewageofexploration",
+      "isNew": true
+    },
+    {
+      "title": "혹평받는 공공 AI 서비스의 낮은 수능 성적 논란",
+      "summary": "성능 논란을 빚고 있는 공공 AI 서비스가 수능 수학 시험에서 낮은 점수를 기록했다는 평가가 제기됐다.",
       "url": "https://www.chosun.com/economy/tech_it/2026/12/16/7EBDUWYFWNG5FCOP5X4NJXP4TA/",
       "source": "조선일보",
       "country": "한국",
-      "category": "기술",
+      "category": "과학",
       "publishedAt": "2026-12-16T08:08:43Z",
       "storyKey": "혹평받는모두의ai수능수학22점글도올라와",
       "isNew": false
-    },
-    {
-      "title": "아시아나 마지막 운항 날…환한 미소로 배웅한 사람들 [현장영상]",
-      "summary": "",
-      "url": "https://news.kbs.co.kr/news/view.do?ncd=8740460",
-      "source": "KBS 뉴스",
-      "country": "한국",
-      "category": "경제",
-      "publishedAt": "2026-12-16T08:01:00Z",
-      "storyKey": "아시아나마지막운항날환한미소로배웅한사람들현장영상",
-      "isNew": true
-    },
-    {
-      "title": "부모 뒷바라지 11%… 아이 성적 67%는 ‘타고난다’",
-      "summary": "",
-      "url": "https://www.chosun.com/economy/science/2026/12/16/IPZ45I6OFBBBXN7WI4IB4NBWXM/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "과학",
-      "publishedAt": "2026-12-16T04:33:32Z",
-      "storyKey": "부모뒷바라지11아이성적67는타고난다",
-      "isNew": true
-    },
-    {
-      "title": "홍창기 영입한 KIA, 이제는 보상 차례…LG 선택에 달렸다",
-      "summary": "",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094154",
-      "source": "전남일보|진일보",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-16T04:27:26Z",
-      "storyKey": "홍창기영입한kia이제는보상차례lg선택에달렸다",
-      "isNew": true
-    },
-    {
-      "title": "New land mammal discovered in Colorado's San Juan Mountains by CU Boulder scientists",
-      "summary": "",
-      "url": "https://www.9news.com/article/life/animals/new-land-mammal-discovered-colorado-san-juan-mountains/73-4be978ff-7a55-4f43-96ce-212c36581ff4",
-      "source": "9News",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-15T23:38:00Z",
-      "storyKey": "newlandmammaldiscoveredincoloradossanjuanmountainsbycuboulderscientists",
-      "isNew": false
-    },
-    {
-      "title": "\"반도체 다음은 이것, AI 미래를 믿는다면 묵묵히 사 모아도 좋은 것\"",
-      "summary": "",
-      "url": "https://www.chosun.com/economy/money/2026/12/16/RDKHPVZQG5GSHHTVTSUHNYMN2Q/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-15T20:37:17Z",
-      "storyKey": "반도체다음은이것ai미래를믿는다면묵묵히사모아도좋은것",
-      "isNew": false
     }
   ],
-  "briefing": [],
-  "trends": []
+  "briefing": [
+    "인공지능 기술의 급격한 확산과 함께 윤리 준수, 해킹 피해, 그리고 초위험 AI 제소 및 기능 비활성화 선택권 도입 등 부작용과 규제 움직임이 동시에 나타나고 있다.",
+    "한국과 미국 주식 및 금융 시장은 AI와 반도체 관련 훈풍과 기술주 반등에 힘입어 상승 흐름을 보이고 있다.",
+    "정치 및 사회 각계에서는 법원장 사의와 특검법 논란, 기업 간 대형 인수합병 출범 등 중대한 제도적 변화와 갈등이 이어지고 있다."
+  ],
+  "trends": [
+    {
+      "category": "정치",
+      "summary": "대법원장 탄핵소추 항의에 따른 법원장 사의 표명과 조작기소 특검법을 둘러싼 법적 공방이 벌어지고 있다."
+    },
+    {
+      "category": "경제",
+      "summary": "통합 대한항공이 공식 출범하여 독과점 및 소비자 부담 우려가 제기되는 가운데 구글의 거액 합의 소식이 전해졌다."
+    },
+    {
+      "category": "기술",
+      "summary": "어도비가 생성형 AI 기능을 사용자가 직접 끌 수 있는 선택권을 제공하며 제어 기능을 강화했다."
+    },
+    {
+      "category": "문화",
+      "summary": "방송계에서 지미 키멀 쇼의 계약 연장과 연예계 과거 채무 공방이 원만히 마무리되는 소식이 전해졌다."
+    },
+    {
+      "category": "스포츠",
+      "summary": "이강인이 이적 후 첫 멀티 도움을 기록했고 여자배구는 샐러리캡 삭감과 슈퍼리그 신설을 발표했다."
+    },
+    {
+      "category": "과학",
+      "summary": "고압 삼원계 물질에서 고온 초전도 현상의 증거가 발견되고 나사의 새로운 우주 망원경 관측 성과가 공개됐다."
+    },
+    {
+      "category": "IT",
+      "summary": "KISA의 사이버보안 보험 지원과 네이버클라우드의 국방 AI 인프라 모델 소개 등 디지털 인프라 협력이 강화되고 있다."
+    },
+    {
+      "category": "주식",
+      "summary": "미국발 AI 및 반도체 훈풍과 기술주 반등에 힘입어 코스피와 미국 증시가 상승 흐름을 나타냈다."
+    },
+    {
+      "category": "사회",
+      "summary": "사회복지인 처우 개선 협약 체결과 함께 2026년 대한민국을 강타한 주요 사회적 뉴스들이 회고됐다."
+    },
+    {
+      "category": "AI",
+      "summary": "코이카의 AI윤리 준수기관 선정과 공공 AI 서비스의 성능 논란, 우리은행 해킹 및 미국 주 정부들의 소송이 이어지고 있다."
+    }
+  ]
 }
