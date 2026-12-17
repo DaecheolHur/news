@@ -1,37 +1,81 @@
 {
-  "generatedAt": "2026-12-17T13:21:36.206645Z",
+  "generatedAt": "2026-12-17T19:05:55.878857Z",
   "items": [
     {
-      "title": "Who Brought the Humbug? Holiday Show at St. Cloud’s Paramount Center for the Arts",
+      "title": "Epstein Files Live Updates: House Debates Before Vote on Overriding Trump’s Veto",
       "summary": "",
-      "url": "https://knsiradio.com/2026/12/17/who-brought-the-humbug-holiday-show-at-st-clouds-paramount-center-for-the-arts/",
-      "source": "KNSI",
-      "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-17T13:19:14Z",
-      "storyKey": "whobroughtthehumbugholidayshowatstcloudsparamountcenterforthearts",
-      "isNew": true
-    },
-    {
-      "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-      "summary": "",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+      "url": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto",
       "source": "The New York Times",
       "country": "미국",
       "category": "정치",
-      "publishedAt": "2026-12-17T13:06:00Z",
-      "storyKey": "trumpannouncesvetoofepsteinfilesbillminutesbeforeitwastobecomelaw",
+      "publishedAt": "2026-12-17T18:48:10Z",
+      "storyKey": "epsteinfilesliveupdateshousedebatesbeforevoteonoverridingtrumpsveto",
       "isNew": true
     },
     {
-      "title": "Stock Market Today: Dow, Nasdaq Futures Jump on Tech Optimism — Live Updates",
+      "title": "“허위증언·단세포생물” 초당적 질타…러트닉 “가짜뉴스” 반발",
       "summary": "",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026",
-      "source": "WSJ",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8742174",
+      "source": "KBS 뉴스",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2026-12-17T18:39:00Z",
+      "storyKey": "허위증언단세포생물초당적질타러트닉가짜뉴스반발",
+      "isNew": true
+    },
+    {
+      "title": "Dow surges more than 900 points, S&P 500 gains about 3% as tech rally accelerates: Live updates",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+      "source": "CNBC",
       "country": "미국",
       "category": "경제",
-      "publishedAt": "2026-12-17T12:25:00Z",
-      "storyKey": "stockmarkettodaydownasdaqfuturesjumpontechoptimismliveupdates",
+      "publishedAt": "2026-12-17T18:36:58Z",
+      "storyKey": "dowsurgesmorethan900pointssp500gainsabout3astechrallyacceleratesliveupdates",
+      "isNew": true
+    },
+    {
+      "title": "Bucky Irving says he’s “not a football player anymore” on social media",
+      "summary": "",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-says-hes-not-a-football-player-anymore-on-social-media",
+      "source": "NBC Sports",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-17T17:44:09Z",
+      "storyKey": "buckyirvingsayshesnotafootballplayeranymoreonsocialmedia",
+      "isNew": true
+    },
+    {
+      "title": "Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs",
+      "summary": "",
+      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+      "source": "Reuters",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-17T17:25:08Z",
+      "storyKey": "nasdaqvaultsover3asnvidialeadschipreboundlutnickdefendsexportcurbs",
+      "isNew": true
+    },
+    {
+      "title": "The Joys of Artificial Intelligence",
+      "summary": "",
+      "url": "https://lp.org/the-joys-of-artificial-intelligence/",
+      "source": "Libertarian Party",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-17T17:18:03Z",
+      "storyKey": "thejoysofartificialintelligence",
+      "isNew": true
+    },
+    {
+      "title": "Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap",
+      "summary": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+      "source": "Bloomberg.com",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-17T16:51:57Z",
+      "storyKey": "techbuoysusstockswhileoilrallyhitsbondsmarketswrap",
       "isNew": true
     },
     {
@@ -41,30 +85,129 @@
       "source": "데일리팜",
       "country": "한국",
       "category": "AI",
-      "publishedAt": "2026-12-17T12:15:19Z",
+      "publishedAt": "2026-12-17T16:40:08Z",
       "storyKey": "348억ai신약개발사업3년데이터13만건실효성은",
+      "isNew": false
+    },
+    {
+      "title": "iOS 27.3 adds new Apple Photos feature that’s an instant favorite",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQk5hNnB2UUN5YVlQTDJOc1VSeTJzdEJyT2RuaHdqbi1xM29hSV9UcWozLWxZWjN4UGtYTjJyU1JsSGNZbWk5c2VtTE1pd2kySUVJY0IxbkJ1YjI5Tm11dk9BVWNSSVM2eDFPM3VsWjVrWXI3SGMtOThzSHhwYmw3dndyNXBseXNaWjVIN295M2xmTXJWOWQwZHViWS0?oc=5",
+      "source": "9to5Mac",
+      "country": "미국",
+      "category": "기술",
+      "publishedAt": "2026-12-17T15:21:00Z",
+      "storyKey": "ios273addsnewapplephotosfeaturethatsaninstantfavorite",
       "isNew": true
     },
     {
-      "title": "Democratizing Point-of-Care Ultrasound with Artificial Intelligence: Barriers, Applications, and New Users",
+      "title": "민주 청년당원 간담회 “지인들 다 탄핵 우려” 쓴소리만 마주했다",
       "summary": "",
-      "url": "https://www.cureus.com/articles/554598-democratizing-point-of-care-ultrasound-with-artificial-intelligence-barriers-applications-and-new-users?score_article=true",
-      "source": "Cureus",
+      "url": "https://www.hani.co.kr/arti/politics/assembly/1292542.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-17T15:20:00Z",
+      "storyKey": "민주청년당원간담회지인들다탄핵우려쓴소리만마주했다",
+      "isNew": true
+    },
+    {
+      "title": "‘Harry Potter’ First Reactions Praise HBO’s ‘Excellent’ Series Reboot and Give Instant Raves to Dominic McLaughlin: Fans ‘Are Going to Be Very Happy’",
+      "summary": "",
+      "url": "https://variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-1236975070/",
+      "source": "Variety",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-17T15:18:00Z",
+      "storyKey": "harrypotterfirstreactionspraisehbosexcellentseriesrebootandgiveinstantravestodominicmclaughlinfansaregoingtobeveryhappy",
+      "isNew": true
+    },
+    {
+      "title": "Minor speech differences can lead to major language variations #ASA191",
+      "summary": "",
+      "url": "https://www.eurekalert.org/news-releases/1155719",
+      "source": "EurekAlert!",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2026-12-17T14:46:38Z",
+      "storyKey": "minorspeechdifferencescanleadtomajorlanguagevariationsasa191",
+      "isNew": true
+    },
+    {
+      "title": "PSJA ISD Elementary Students Dive Into Artificial Intelligence",
+      "summary": "",
+      "url": "https://texasborderbusiness.com/psja-isd-elementary-students-dive-into-artificial-intelligence/",
+      "source": "Texas Border Business",
       "country": "미국",
       "category": "AI",
-      "publishedAt": "2026-12-17T12:15:04Z",
-      "storyKey": "democratizingpointofcareultrasoundwithartificialintelligencebarriersapplicationsandnewusers",
+      "publishedAt": "2026-12-17T14:26:17Z",
+      "storyKey": "psjaisdelementarystudentsdiveintoartificialintelligence",
       "isNew": true
     },
     {
-      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "title": "[속보]‘조희대 탄핵소추 규탄’ 고려대 학생총회, 자정까지 정족수 미달 계속",
       "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-      "source": "CNBC",
+      "url": "https://www.khan.co.kr/article/202612172309001",
+      "source": "경향신문",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-17T14:09:00Z",
+      "storyKey": "속보조희대탄핵소추규탄고려대학생총회자정까지정족수미달계속",
+      "isNew": true
+    },
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "summary": "",
+      "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+      "source": "TechCrunch",
       "country": "미국",
       "category": "IT",
-      "publishedAt": "2026-12-17T12:00:01Z",
-      "storyKey": "upandcomingcybersecuritycompaniesmaygetedgeinbattleagainstaidrivencyberattackshereswhy",
+      "publishedAt": "2026-12-17T13:45:00Z",
+      "storyKey": "cybersecurityleadersarenotalright",
+      "isNew": true
+    },
+    {
+      "title": "반도체 호재에 코스피 2%대 상승…삼전닉스도 강세",
+      "summary": "",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261217220602Khf",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "주식",
+      "publishedAt": "2026-12-17T13:06:00Z",
+      "storyKey": "반도체호재에코스피2대상승삼전닉스도강세",
+      "isNew": true
+    },
+    {
+      "title": "이강인, 이적 후 첫 멀티 도움, 그리고 홈런볼(?)",
+      "summary": "",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742020",
+      "source": "KBS 뉴스",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-17T12:51:00Z",
+      "storyKey": "이강인이적후첫멀티도움그리고홈런볼",
+      "isNew": true
+    },
+    {
+      "title": "[AI그래픽] 17일 KOVO 대전 삼성화재-대한항공전, 대한항공 서브 득점 9-6 우위",
+      "summary": "",
+      "url": "https://www.newspim.com/news/view/20261217001359",
+      "source": "뉴스핌",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-17T12:38:00Z",
+      "storyKey": "ai그래픽17일kovo대전삼성화재대한항공전대한항공서브득점96우위",
+      "isNew": true
+    },
+    {
+      "title": "Science in 2027: the discoveries to watch for in the coming year",
+      "summary": "",
+      "url": "https://www.nature.com/articles/d41586-026-03975-3",
+      "source": "Nature",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-17T11:54:43Z",
+      "storyKey": "sciencein2027thediscoveriestowatchforinthecomingyear",
       "isNew": true
     },
     {
@@ -76,40 +219,7 @@
       "category": "IT",
       "publishedAt": "2026-12-17T11:13:49Z",
       "storyKey": "골프존클라우드개인정보유출가능성이름연락처동반자등",
-      "isNew": true
-    },
-    {
-      "title": "New York City Council votes on delivery bill Amazon has fought for months",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "source": "CNBC",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-17T11:00:01Z",
-      "storyKey": "newyorkcitycouncilvotesondeliverybillamazonhasfoughtformonths",
-      "isNew": true
-    },
-    {
-      "title": "US group of Republican lawyers is behind push to install Trump-aligned judges",
-      "summary": "",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/republican-push-trump-aligned-judges",
-      "source": "The Guardian",
-      "country": "미국",
-      "category": "사회",
-      "publishedAt": "2026-12-17T11:00:00Z",
-      "storyKey": "usgroupofrepublicanlawyersisbehindpushtoinstalltrumpalignedjudges",
-      "isNew": true
-    },
-    {
-      "title": "고려대, 2년 만에 ‘曺 탄핵소추 규탄’ 학생총회 소집...2000명 넘어야 개의",
-      "summary": "",
-      "url": "https://www.chosun.com/national/national_general/2026/12/17/RKWEB6SH6NB2PBTWZT6IF6PGFY/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-17T10:36:00Z",
-      "storyKey": "고려대2년만에탄핵소추규탄학생총회소집2000명넘어야개의",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "[양수세미나] “양수발전 환경·사회 영향 줄이려면 입지 사전평가 강화해야”",
@@ -120,61 +230,17 @@
       "category": "사회",
       "publishedAt": "2026-12-17T10:10:03Z",
       "storyKey": "양수세미나양수발전환경사회영향줄이려면입지사전평가강화해야",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "[프로배구] 김연경, 여자부 샐러리캡 삭감에 쓴소리...\"연봉 대체 어디까지 낮추나\"",
+      "title": "에뛰드 클라우드 필터 쿠션 미니쿠션 기획세트, 21호 아이보리, 리필 증정, 1개",
       "summary": "",
-      "url": "https://www.newspim.com/news/view/20261217001312",
-      "source": "뉴스핌",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-17T09:12:00Z",
-      "storyKey": "프로배구김연경여자부샐러리캡삭감에쓴소리연봉대체어디까지낮추나",
-      "isNew": true
-    },
-    {
-      "title": "Should We Be Afraid of Artificial Intelligence? Cybersecurity: The Key to Moving Forward with Confidence",
-      "summary": "",
-      "url": "https://www.telefonica.com/en/communication-room/blog/artificial-intelligence-cybersecurity-risks-trust/",
-      "source": "Telefónica",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-17T08:30:00Z",
-      "storyKey": "shouldwebeafraidofartificialintelligencecybersecuritythekeytomovingforwardwithconfidence",
-      "isNew": true
-    },
-    {
-      "title": "이강인, 아틀레티코 이적 후 첫 멀티 도움…국왕컵 16강행 기여",
-      "summary": "",
-      "url": "http://www.gndomin.com/news/articleView.html?idxno=501470",
-      "source": "경남도민신문",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-17T08:00:06Z",
-      "storyKey": "이강인아틀레티코이적후첫멀티도움국왕컵16강행기여",
-      "isNew": true
-    },
-    {
-      "title": "오픈AI, 내년 한국서 사이버 보안 인재 1000명 키운다",
-      "summary": "",
-      "url": "https://www.chosun.com/economy/tech_it/2026/12/17/YWONG3NEWJGLVPFKTQRMUQZORU/",
-      "source": "조선일보",
+      "url": "https://toss.im/_m/TSCJ3A5B",
+      "source": "toss.im",
       "country": "한국",
       "category": "IT",
-      "publishedAt": "2026-12-17T07:53:00Z",
-      "storyKey": "오픈ai내년한국서사이버보안인재1000명키운다",
-      "isNew": true
-    },
-    {
-      "title": "코스피 2.26% 올라 5100대 회복…코스닥은 1.5% 상승",
-      "summary": "",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741611",
-      "source": "KBS 뉴스",
-      "country": "한국",
-      "category": "주식",
-      "publishedAt": "2026-12-17T07:24:00Z",
-      "storyKey": "코스피226올라5100대회복코스닥은15상승",
+      "publishedAt": "2026-12-17T07:18:15Z",
+      "storyKey": "에뛰드클라우드필터쿠션미니쿠션기획세트21호아이보리리필증정1개",
       "isNew": true
     },
     {
@@ -186,62 +252,29 @@
       "category": "문화",
       "publishedAt": "2026-12-17T05:07:00Z",
       "storyKey": "jimmykimmelthankspresidenttrumpafterscoringdisneydeal",
-      "isNew": true
-    },
-    {
-      "title": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees",
-      "summary": "",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "source": "NASA Science (.gov)",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-17T05:05:00Z",
-      "storyKey": "apod2026december17geminidsbetweenwinterwalnuttrees",
-      "isNew": true
-    },
-    {
-      "title": "‘Survivor’ Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown",
-      "summary": "",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-winner-1236778848/",
-      "source": "The Hollywood Reporter",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-17T03:43:15Z",
-      "storyKey": "survivorseason51finalecrownsfirstopenerawinnerafterhistoricfiremakingshowdown",
-      "isNew": true
-    },
-    {
-      "title": "군 원로 142명 성명 \"사관학교 통폐합·무리한 전작권전환 중단\"",
-      "summary": "",
-      "url": "https://www.yna.co.kr/view/AKR20261217096900504",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-17T03:18:25Z",
-      "storyKey": "군원로142명성명사관학교통폐합무리한전작권전환중단",
-      "isNew": true
-    },
-    {
-      "title": "이주열·이창용·신현송…한은 지방이전에 '3代 총재' 결집",
-      "summary": "",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450086",
-      "source": "연합인포맥스",
-      "country": "한국",
-      "category": "경제",
-      "publishedAt": "2026-12-17T02:13:00Z",
-      "storyKey": "이주열이창용신현송한은지방이전에3총재결집",
-      "isNew": true
-    },
-    {
-      "title": "CFP says Texas Tech will forfeit playoff game if Thomas Castellanos plays",
-      "summary": "",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cfp-says-texas-tech-will-forfeit-playoff-game-if-thomas-castellanos-plays",
-      "source": "NBC Sports",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-17T02:12:24Z",
-      "storyKey": "cfpsaystexastechwillforfeitplayoffgameifthomascastellanosplays",
       "isNew": false
+    },
+    {
+      "title": "Amazon CEO says the Mamdani-backed delivery bill makes business 'untenable'",
+      "summary": "",
+      "url": "https://www.businessinsider.com/amazon-nyc-delivery-protection-act-andy-jassy-zohran-mamdani-2026-12",
+      "source": "Business Insider",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-17T01:59:00Z",
+      "storyKey": "amazonceosaysthemamdanibackeddeliverybillmakesbusinessuntenable",
+      "isNew": true
+    },
+    {
+      "title": "아틀라스, 떨어진 부품 주워 따로 분류…사람이 말로 일도 가르쳐",
+      "summary": "",
+      "url": "https://www.chosun.com/economy/auto/2026/12/17/7WNZTSYMNZFXVBBA3Q6NG7CPR4/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "기술",
+      "publishedAt": "2026-12-17T01:51:43Z",
+      "storyKey": "아틀라스떨어진부품주워따로분류사람이말로일도가르쳐",
+      "isNew": true
     },
     {
       "title": "트럭째 도난당한 2700억 엔비디아 칩… 美 경찰, 추격 끝에 회수",
@@ -252,7 +285,7 @@
       "category": "기술",
       "publishedAt": "2026-12-17T01:46:31Z",
       "storyKey": "트럭째도난당한2700억엔비디아칩경찰추격끝에회수",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "이혜영·이상민, 이혼 21년 만의 ’40억 빚 공방’…일단락에도 불씨 남아",
@@ -263,7 +296,7 @@
       "category": "문화",
       "publishedAt": "2026-12-17T01:09:00Z",
       "storyKey": "이혜영이상민이혼21년만의40억빚공방일단락에도불씨남아",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "44세·60세에 확 늙는다더니…‘통계적 착시’였다? [노화설계]",
@@ -274,17 +307,6 @@
       "category": "과학",
       "publishedAt": "2026-12-17T00:17:00Z",
       "storyKey": "44세60세에확늙는다더니통계적착시였다노화설계",
-      "isNew": true
-    },
-    {
-      "title": "US stocks rally, powered by tech shares",
-      "summary": "",
-      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
-      "source": "Reuters",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-17T00:14:49Z",
-      "storyKey": "usstocksrallypoweredbytechshares",
       "isNew": false
     },
     {
@@ -299,37 +321,15 @@
       "isNew": false
     },
     {
-      "title": "Stocks Settle Lower on the Prospects of Higher Interest Rates",
+      "title": "A paired superficial adenohypophysis is ancestral for jawed vertebrates",
       "summary": "",
-      "url": "https://www.nasdaq.com/articles/stocks-settle-lower-prospects-higher-interest-rates",
-      "source": "Nasdaq",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-16T19:20:00Z",
-      "storyKey": "stockssettlelowerontheprospectsofhigherinterestrates",
-      "isNew": true
-    },
-    {
-      "title": "Priapulids polarize the recurring genomic evolution of Ecdysozoa",
-      "summary": "",
-      "url": "https://www.nature.com/articles/s41586-026-11425-3",
+      "url": "https://www.nature.com/articles/s41586-026-11390-x",
       "source": "Nature",
       "country": "미국",
       "category": "과학",
-      "publishedAt": "2026-12-16T16:52:31Z",
-      "storyKey": "priapulidspolarizetherecurringgenomicevolutionofecdysozoa",
+      "publishedAt": "2026-12-16T23:00:37Z",
+      "storyKey": "apairedsuperficialadenohypophysisisancestralforjawedvertebrates",
       "isNew": true
-    },
-    {
-      "title": "혹평받는 ‘모두의 AI’... “수능 수학 22점” 글도 올라와",
-      "summary": "",
-      "url": "https://www.chosun.com/economy/tech_it/2026/12/16/7EBDUWYFWNG5FCOP5X4NJXP4TA/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-16T08:08:43Z",
-      "storyKey": "혹평받는모두의ai수능수학22점글도올라와",
-      "isNew": false
     }
   ],
   "briefing": [],
