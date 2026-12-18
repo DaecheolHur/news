@@ -1,48 +1,180 @@
 {
-  "generatedAt": "2026-12-18T16:20:56.841549Z",
+  "generatedAt": "2026-12-18T21:13:26.192208Z",
   "items": [
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings",
+      "title": "Live Updates: Luigi Mangione to Be Sentenced for Stalking in UnitedHealthcare CEO Killing",
       "summary": "",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-      "source": "Yahoo Finance",
+      "url": "https://www.nytimes.com/live/2026/12/18/nyregion/luigi-mangione-sentencing-thompson",
+      "source": "The New York Times",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-18T21:08:29Z",
+      "storyKey": "liveupdatesluigimangionetobesentencedforstalkinginunitedhealthcareceokilling",
+      "isNew": true
+    },
+    {
+      "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+      "source": "CNBC",
       "country": "미국",
       "category": "경제",
-      "publishedAt": "2026-12-18T16:10:10Z",
-      "storyKey": "stockmarkettodaydowsp500nasdaqriseaftermicronearnings",
+      "publishedAt": "2026-12-18T21:03:00Z",
+      "storyKey": "dowgains600pointsnasdaqrisesalmost2tocapthreedayreboundliveupdates",
       "isNew": true
     },
     {
-      "title": "Box Office: 'Doomsday' Hits Record $75M Previews; 'Dune 3' at $19M+",
+      "title": "[탄핵 공화국] 이승만 임시 대통령, 첫 탄핵 대상…'임시정부 업무 소홀'",
       "summary": "",
-      "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-      "source": "Deadline",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-18T16:00:00Z",
-      "storyKey": "boxofficedoomsdayhitsrecord75mpreviewsdune3at19m",
+      "url": "https://www.newspim.com/news/view/20261217000766",
+      "source": "뉴스핌",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-18T21:00:00Z",
+      "storyKey": "탄핵공화국이승만임시대통령첫탄핵대상임시정부업무소홀",
       "isNew": true
     },
     {
-      "title": "Artificial Intelligence Reaches 25% of Energy Work Tasks",
+      "title": "York Students Explore Readiness for Artificial Intelligence",
       "summary": "",
-      "url": "https://www.environmentenergyleader.com/articles/45698-iea-energy-jobs-ai-task-exposure-skilled-trades",
-      "source": "Environment+Energy Leader",
+      "url": "https://www.york.cuny.edu/news/york-students-explore-readiness-for-artificial-intelligence",
+      "source": "York College",
       "country": "미국",
       "category": "AI",
-      "publishedAt": "2026-12-18T15:00:59Z",
-      "storyKey": "artificialintelligencereaches25ofenergyworktasks",
+      "publishedAt": "2026-12-18T20:35:57Z",
+      "storyKey": "yorkstudentsexplorereadinessforartificialintelligence",
       "isNew": true
     },
     {
-      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
+      "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
       "summary": "",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-      "source": "Bloomberg.com",
+      "url": "https://yozm.wishket.com/magazine/detail/4101/",
+      "source": "요즘IT",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-18T19:20:39Z",
+      "storyKey": "피클부터버드까지요즘쏟아지는ai에이전트6개총정리",
+      "isNew": true
+    },
+    {
+      "title": "Illinois College to Offer Cybersecurity Major",
+      "summary": "",
+      "url": "https://www.govtech.com/education/higher-ed/illinois-college-to-offer-cybersecurity-major",
+      "source": "GovTech",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-18T18:33:28Z",
+      "storyKey": "illinoiscollegetooffercybersecuritymajor",
+      "isNew": true
+    },
+    {
+      "title": "[오피셜]아틀레티코 마드리드 충격 '공식발표'…이강인 '독박축구' 현실화! 알렉스 바에나→훌리안 알바레즈→모르텐 히울만 '부상 OUT'",
+      "summary": "",
+      "url": "https://www.chosun.com/sports/world-football/2026/12/19/MMYDENDBGVRWGODCMQ3DIYZSGI/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-18T17:37:00Z",
+      "storyKey": "오피셜아틀레티코마드리드충격공식발표이강인독박축구현실화알렉스바에나훌리안알바레즈모르텐히울만부상out",
+      "isNew": true
+    },
+    {
+      "title": "엔비디아, AI 클라우드 하위 고객까지 심사 요구…수출통제 강화",
+      "summary": "",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261219001500072",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-18T17:03:04Z",
+      "storyKey": "엔비디아ai클라우드하위고객까지심사요구수출통제강화",
+      "isNew": true
+    },
+    {
+      "title": "엔비디아, AI 클라우드 고객 수출 규정 점검 강화…일부 출하 지연 가능성",
+      "summary": "",
+      "url": "https://bloomingbit.io/feed/news/126907",
+      "source": "블루밍비트",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-18T16:59:03Z",
+      "storyKey": "엔비디아ai클라우드고객수출규정점검강화일부출하지연가능성",
+      "isNew": true
+    },
+    {
+      "title": "[스포츠 단신]정수빈, 두산과 4년 최대 44억 FA계약",
+      "summary": "",
+      "url": "https://www.donga.com/news/Sports/article/all/20261219/135228686/2",
+      "source": "동아일보",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-18T16:40:00Z",
+      "storyKey": "스포츠단신정수빈두산과4년최대44억fa계약",
+      "isNew": true
+    },
+    {
+      "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+      "summary": "",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f",
+      "source": "WSJ",
       "country": "미국",
       "category": "주식",
-      "publishedAt": "2026-12-18T14:59:00Z",
-      "storyKey": "usstockrallyfadesasmicrontempersaioptimismmarketswrap",
+      "publishedAt": "2026-12-18T16:39:34Z",
+      "storyKey": "usstocksmixedasmajorindexesslidefortheweek",
+      "isNew": true
+    },
+    {
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "summary": "",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica",
+      "country": "미국",
+      "category": "기술",
+      "publishedAt": "2026-12-18T16:33:45Z",
+      "storyKey": "geminiheliumisavailabletodayreplacingthemontholdgemini4hydrogen",
+      "isNew": true
+    },
+    {
+      "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
+      "summary": "",
+      "url": "https://www.georgetown.edu/news/georgetown-releases-new-principles-inspired-by-jesuit-values-to-help-navigate-artificial-intelligence/",
+      "source": "Georgetown University",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-18T16:32:19Z",
+      "storyKey": "georgetownreleasesnewprinciplesinspiredbyjesuitvaluestohelpnavigateartificialintelligence",
+      "isNew": true
+    },
+    {
+      "title": "Howard Lutnick gives Jensen Huang a $300 billion day — and Trump more headaches in Congress",
+      "summary": "",
+      "url": "https://fortune.com/2026/12/18/lutnick-jensen-huang-nvidia-rally-congress-epstein-veto-override-trump/",
+      "source": "Fortune",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-18T16:09:00Z",
+      "storyKey": "howardlutnickgivesjensenhuanga300billiondayandtrumpmoreheadachesincongress",
+      "isNew": true
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Breaks Box Office Record With $75 Million in Previews, Beating ‘Spider-Man: Brand New Day’",
+      "summary": "",
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/",
+      "source": "Variety",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-18T15:55:00Z",
+      "storyKey": "avengersdoomsdaybreaksboxofficerecordwith75millioninpreviewsbeatingspidermanbrandnewday",
+      "isNew": true
+    },
+    {
+      "title": "이서진·김광규, 예술의전당 사장 비서 됐다..진짜 업무에 “사표 쓸까” (‘비서진’)",
+      "summary": "",
+      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/GY2GINTDG43GEYJQMZQTGNRWMM/",
+      "source": "Chosunbiz",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-12-18T14:37:00Z",
+      "storyKey": "이서진김광규예술의전당사장비서됐다진짜업무에사표쓸까비서진",
       "isNew": true
     },
     {
@@ -54,61 +186,28 @@
       "category": "사회",
       "publishedAt": "2026-12-18T14:35:00Z",
       "storyKey": "americanthoracicsocietyandcaliforniathoracicsocietyapplaudnewactionstopreventsilicosisamongcountertopworkersnewswise",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "007 First Light Sequel Announced, in Development Now",
+      "title": "NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders",
       "summary": "",
-      "url": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now",
-      "source": "Push Square",
-      "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-18T14:15:00Z",
-      "storyKey": "007firstlightsequelannouncedindevelopmentnow",
-      "isNew": true
-    },
-    {
-      "title": "국제IofC한국본부, 2026년 송년 후원의 밤 개최",
-      "summary": "",
-      "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=512060",
-      "source": "글로벌뉴스통신GNA",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-18T13:57:38Z",
-      "storyKey": "국제iofc한국본부2026년송년후원의밤개최",
-      "isNew": true
-    },
-    {
-      "title": "Every record Brock Purdy, Christian McCaffrey, 49ers set in demolition of Chargers",
-      "summary": "",
-      "url": "https://www.nfl.com/news/brock-purdy-christian-mccaffrey-49ers-records-chargers",
-      "source": "NFL.com",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders/",
+      "source": "CBS Sports",
       "country": "미국",
       "category": "스포츠",
-      "publishedAt": "2026-12-18T13:17:17Z",
-      "storyKey": "everyrecordbrockpurdychristianmccaffrey49erssetindemolitionofchargers",
+      "publishedAt": "2026-12-18T14:29:59Z",
+      "storyKey": "nflweek15boldpredictionspatrickmahomesmakesunwantedhistorygiantssilenceshedeursanders",
       "isNew": true
     },
     {
-      "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
+      "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
       "summary": "",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-global-critics-scores-1236779972/",
-      "source": "The Hollywood Reporter",
+      "url": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
+      "source": "Pitchfork",
       "country": "미국",
       "category": "문화",
-      "publishedAt": "2026-12-18T13:06:12Z",
-      "storyKey": "globalgloomsdaycriticsworldwidegivenewavengersmoviefranchiselowreviewscores",
-      "isNew": true
-    },
-    {
-      "title": "“AI 해킹, AI로 막는다”…해킹 처벌도 두 배로",
-      "summary": "",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742976&ref=D",
-      "source": "KBS 뉴스",
-      "country": "한국",
-      "category": "AI",
-      "publishedAt": "2026-12-18T12:41:00Z",
-      "storyKey": "ai해킹ai로막는다해킹처벌도두배로",
+      "publishedAt": "2026-12-18T14:16:17Z",
+      "storyKey": "justintimberlakeallegeschildhoodsexualabusebydaycareworker",
       "isNew": true
     },
     {
@@ -120,62 +219,7 @@
       "category": "정치",
       "publishedAt": "2026-12-18T12:31:00Z",
       "storyKey": "서울대조희대탄핵규탄학생총회초읽기소집위한인원기준충족",
-      "isNew": true
-    },
-    {
-      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-      "summary": "",
-      "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-      "source": "NPR",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-18T12:24:39Z",
-      "storyKey": "congressoverridestrumpsepsteinbillvetoandluigimangionefacessentencing",
-      "isNew": true
-    },
-    {
-      "title": "반도체 훈풍에도 코스피 흔들…3거래일 만에 하락",
-      "summary": "",
-      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218211454nAd",
-      "source": "연합뉴스TV",
-      "country": "한국",
-      "category": "주식",
-      "publishedAt": "2026-12-18T12:14:00Z",
-      "storyKey": "반도체훈풍에도코스피흔들3거래일만에하락",
-      "isNew": true
-    },
-    {
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "source": "CNBC",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-18T12:00:01Z",
-      "storyKey": "micronoffersyearendreassuranceonaibuildoutbutskepticismremains",
-      "isNew": true
-    },
-    {
-      "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
-      "summary": "",
-      "url": "https://www.nature.com/articles/s41558-026-02812-9",
-      "source": "Nature",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-18T11:38:49Z",
-      "storyKey": "artificialintelligencescalingcompeteswiththecleanenergytransitionforcriticalminerals",
-      "isNew": true
-    },
-    {
-      "title": "정은채·김충재, 3년 연애 끝에 결별···“서로의 앞날 응원”",
-      "summary": "",
-      "url": "https://www.khan.co.kr/article/202612182034001",
-      "source": "경향신문",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-18T11:34:00Z",
-      "storyKey": "정은채김충재3년연애끝에결별서로의앞날응원",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
@@ -189,37 +233,15 @@
       "isNew": false
     },
     {
-      "title": "이강인 어깨 더 무거워졌다, 스페인 현지 \"韓 선수에게 많은 것 기대\"... 바에나에 히울만까지 부상→또 투톱 선발 예상",
-      "summary": "",
-      "url": "https://www.mt.co.kr/sports/2026/12/18/2026121818121583560",
-      "source": "머니투데이",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-18T11:11:43Z",
-      "storyKey": "이강인어깨더무거워졌다스페인현지선수에게많은것기대바에나에히울만까지부상또투톱선발예상",
-      "isNew": true
-    },
-    {
-      "title": "CyManII announces $3.5M funding opportunity to strengthen manufacturing cybersecurity",
-      "summary": "",
-      "url": "https://news.utsa.edu/2026/12/cymanii-announces-3-5m-funding-opportunity-to-strengthen-manufacturing-cybersecurity/",
-      "source": "UT San Antonio Today",
-      "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-18T10:46:58Z",
-      "storyKey": "cymaniiannounces35mfundingopportunitytostrengthenmanufacturingcybersecurity",
-      "isNew": false
-    },
-    {
       "title": "'세무사 황금시대 완성' 다짐한 한국세무사회, 회직자 워크숍서 새로운 도약 모색",
       "summary": "",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=278334",
+      "url": "http://www.taxtimes.co.kr/news/article.html?no=278334",
       "source": "한국세정신문",
       "country": "한국",
       "category": "사회",
       "publishedAt": "2026-12-18T09:13:35Z",
       "storyKey": "세무사황금시대완성다짐한한국세무사회회직자워크숍서새로운도약모색",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "'지방 이전 반대' 한은 직원들 청와대 앞 집회‥\"한은 책무를 정부가 방해\"",
@@ -233,26 +255,15 @@
       "isNew": false
     },
     {
-      "title": "AI 공격에 AI로 대응…사이버보안 '상시 예방·능동 방어'로 전환",
+      "title": "코스피 소폭 하락해 5,150선 마감…코스닥 0.5% 상승",
       "summary": "",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978322",
-      "source": "대한민국 정책브리핑",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8742736",
+      "source": "KBS 뉴스",
       "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-18T07:40:11Z",
-      "storyKey": "ai공격에ai로대응사이버보안상시예방능동방어로전환",
-      "isNew": false
-    },
-    {
-      "title": "두산, 정수빈과 4년 최대 44억 원 계약...LG, 홍창기 보상선수로 박민 지명",
-      "summary": "",
-      "url": "https://www.ytn.co.kr/_sn/0107_202612181456495932",
-      "source": "YTN",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-18T05:56:00Z",
-      "storyKey": "두산정수빈과4년최대44억원계약lg홍창기보상선수로박민지명",
-      "isNew": false
+      "category": "주식",
+      "publishedAt": "2026-12-18T07:02:00Z",
+      "storyKey": "코스피소폭하락해5150선마감코스닥05상승",
+      "isNew": true
     },
     {
       "title": "트럼프만 믿었던 투자자들, 3.9조원 날렸다…비트코인 폭락 직격탄",
@@ -266,47 +277,36 @@
       "isNew": false
     },
     {
-      "title": "이 대통령 지지율 31%로 최저치‥3주 사이 10%p 하락 [한국갤럽]",
+      "title": "This Moon rock could be long-sought piece of lunar mantle",
       "summary": "",
-      "url": "https://imnews.imbc.com/news/2026/politics/article/10001531_36911.html",
-      "source": "MBC 뉴스",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-18T01:57:56Z",
-      "storyKey": "이대통령지지율31로최저치3주사이10p하락한국갤럽",
-      "isNew": false
-    },
-    {
-      "title": "[단독] KT클라우드 내부 시스템 뚫렸다",
-      "summary": "",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003708",
-      "source": "IT조선",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-18T01:57:32Z",
-      "storyKey": "단독kt클라우드내부시스템뚫렸다",
-      "isNew": false
-    },
-    {
-      "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
-      "summary": "",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
-      "source": "Space",
+      "url": "https://www.nature.com/articles/d41586-026-04158-w",
+      "source": "Nature",
       "country": "미국",
       "category": "과학",
-      "publishedAt": "2026-12-18T00:04:09Z",
-      "storyKey": "nasatargetingjan19forbouncebacklaunchofboeingsstarlinerastronauttaxi",
+      "publishedAt": "2026-12-18T01:57:56Z",
+      "storyKey": "thismoonrockcouldbelongsoughtpieceoflunarmantle",
       "isNew": true
     },
     {
-      "title": "Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
+      "title": "갤럽 “이 대통령 국정 지지도 31%로 ’최저’…민주·국힘 지지율 역전“",
       "summary": "",
-      "url": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
-      "source": "Live Science",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-17T21:11:41Z",
-      "storyKey": "astronomersearchesfortruebiblicalstarofbethleheminstudyof15billionorbits",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218105350lT5",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-18T01:53:00Z",
+      "storyKey": "갤럽이대통령국정지지도31로최저민주국힘지지율역전",
+      "isNew": true
+    },
+    {
+      "title": "“원서 수백곳 넣어도”…고부가 서비스 20대 취업, 2년새 17%↓",
+      "summary": "",
+      "url": "https://www.hani.co.kr/arti/economy/economy_general/1292562.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "기술",
+      "publishedAt": "2026-12-18T00:26:00Z",
+      "storyKey": "원서수백곳넣어도고부가서비스20대취업2년새17",
       "isNew": true
     },
     {
@@ -318,18 +318,18 @@
       "category": "과학",
       "publishedAt": "2026-12-17T18:00:00Z",
       "storyKey": "화이자문서한줄씩대조해임상조작밝혀낸과학자",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "‘아차, 떨어뜨렸네’ 부품 옮기던 현대차 로봇, 다시 줍더니…",
+      "title": "How many gigantic sandworms exist in Dune? Seismology has an answer",
       "summary": "",
-      "url": "https://www.donga.com/news/Economy/article/all/20261217/135219951/1",
-      "source": "동아일보",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-17T07:26:00Z",
-      "storyKey": "아차떨어뜨렸네부품옮기던현대차로봇다시줍더니",
-      "isNew": false
+      "url": "https://phys.org/news/2026-12-gigantic-sandworms-dune-seismology.html",
+      "source": "Phys.org",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-16T22:40:06Z",
+      "storyKey": "howmanygiganticsandwormsexistinduneseismologyhasananswer",
+      "isNew": true
     }
   ],
   "briefing": [],
