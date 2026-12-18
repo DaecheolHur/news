@@ -1,108 +1,251 @@
 {
-  "generatedAt": "2026-12-18T02:28:01.674873Z",
+  "generatedAt": "2026-12-18T09:47:53.286857Z",
   "items": [
     {
-      "title": "K-컬처는 세계로 뻗어가는데, 국격은 어디로 가는가?",
-      "summary": "K-컬처가 세계적으로 확산하는 가운데 대한민국의 국격과 위상에 대한 자성의 목소리가 나오고 있다.",
-      "url": "http://m.snilbo.co.kr/a.html?uid=49807&section=sc1",
-      "source": "성남일보",
+      "title": "한국세무사회 회직자 200여 명 ‘세무사 황금시대’ 완성 다짐",
+      "summary": "한국세무사회 회직자 200여 명이 모여 '세무사 황금시대' 완성을 다짐했다.",
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001118",
+      "source": "Daily NTN",
       "country": "한국",
       "category": "사회",
-      "publishedAt": "2026-12-18T02:07:00Z",
-      "storyKey": "k컬처는세계로뻗어가는데국격은어디로가는가",
+      "publishedAt": "2026-12-18T08:45:16Z",
+      "storyKey": "한국세무사회회직자200여명세무사황금시대완성다짐",
       "isNew": true
     },
     {
-      "title": "배우 정은채와 김충재, 공개 열애 2년 9개월 만에 결별",
-      "summary": "배우 정은채와 김충재가 바쁜 일정 속에 관계가 소원해지며 공개 열애 2년 9개월 만에 각자의 길을 가기로 했다.",
-      "url": "https://www.yna.co.kr/view/AKR20261218072300005",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-18T02:03:37Z",
-      "storyKey": "정은채김충재공개연애약3년만에결별앞날응원",
-      "isNew": true
-    },
-    {
-      "title": "미국 북텍사스 민주당, 텍사스 인공지능국 신설 및 관련 법안 다수 발의",
-      "summary": "미국 북텍사스의 민주당 인사가 텍사스 인공지능국을 신설하는 내용을 포함해 십여 건의 인공지능 관련 법안을 발의했다.",
-      "url": "https://www.kens5.com/article/news/politics/inside-politics/texas-politics/north-texas-democrat-texas-department-of-artificial-intelligence-ai/287-3e44911b-764f-42ca-94df-9c079304ee0f",
-      "source": "kens5.com",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-18T01:48:47Z",
-      "storyKey": "northtexasdemocratwouldcreatethetexasdepartmentofartificialintelligencefilesnearlyadozenairelatedbills",
-      "isNew": true
-    },
-    {
-      "title": "이 대통령 지지율 취임 후 최저 31% 기록하며 민주당 지지율 국힘에 첫 역전",
-      "summary": "대통령 지지율이 취임 후 최저치인 31%로 떨어지고 부정평가가 61%를 기록한 가운데, 더불어민주당이 정부 출범 후 처음으로 국민의힘에 지지율을 역전당했다.",
-      "url": "https://www.chosun.com/politics/assembly/2026/12/18/UJJ2BM7IEJCFXDNNSSIHWB4TBQ/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-18T01:25:00Z",
-      "storyKey": "지지율취임후최저31국힘33민주32첫역전한국갤럽",
-      "isNew": true
-    },
-    {
-      "title": "삼성전자와 SK하이닉스 반등에 힘입어 코스피 5,200선 회복 및 기관 순매수 전환",
-      "summary": "미국 AI 종목발 반도체 훈풍과 주요 반도체주의 반등 속에서 기관의 순매수에 힘입어 코스피가 5,200선을 회복했다.",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450278",
-      "source": "연합인포맥스",
+      "title": "'지방 이전 반대' 한은 직원들 청와대 앞 집회‥\"한은 책무를 정부가 방해\"",
+      "summary": "한국은행 노동조합이 청와대 앞에서 지방 이전 반대 집회를 열고 정부가 한은의 책무와 독립성을 방해하고 있다고 반발했다.",
+      "url": "https://imnews.imbc.com/news/2026/econo/article/10001632_36932.html",
+      "source": "MBC 뉴스",
       "country": "한국",
       "category": "경제",
-      "publishedAt": "2026-12-18T01:08:00Z",
-      "storyKey": "삼전닉스반등에코스피5200선회복기관순매수전환",
+      "publishedAt": "2026-12-18T08:10:59Z",
+      "storyKey": "지방이전반대한은직원들청와대앞집회한은책무를정부가방해",
       "isNew": true
     },
     {
-      "title": "사이버보안 및 개인정보보호 종합대책 발표",
-      "summary": "정부가 급증하는 디지털 위협에 대응하기 위한 사이버보안 및 개인정보보호 종합대책을 발표했다.",
-      "url": "https://www.yna.co.kr/amp/view/PYH20261218047800013",
-      "source": "연합뉴스",
+      "title": "CyManII, 제조업 사이버보안 강화를 위한 350만 달러 규모 자금 지원 공고 발표",
+      "summary": "CyManII가 제조업의 사이버보안 강화를 위해 350만 달러 규모의 자금 지원 기회를 발표했다.",
+      "url": "https://news.utsa.edu/2026/12/cymanii-announces-3-5m-funding-opportunity-to-strengthen-manufacturing-cybersecurity/",
+      "source": "UT San Antonio Today",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-18T08:09:46Z",
+      "storyKey": "cymaniiannounces35mfundingopportunitytostrengthenmanufacturingcybersecurity",
+      "isNew": true
+    },
+    {
+      "title": "김계리, 고려대 결의안에 “내 생일선물”…정작 학생들은 내란 비판",
+      "summary": "고려대 학생총회에서 '조희대 탄핵소추 규탄안'이 가결된 가운데, 여당 청년 논객이 이를 언급하며 논란이 일었다.",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1292662.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-18T07:41:00Z",
+      "storyKey": "김계리고려대결의안에내생일선물정작학생들은내란비판",
+      "isNew": true
+    },
+    {
+      "title": "AI 공격에 AI로 대응…사이버보안 '상시 예방·능동 방어'로 전환",
+      "summary": "사이버보안 패러다임이 AI 공격에 대응하기 위해 AI를 활용한 상시 예방과 능동 방어 체제로 전환되고 있다.",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978322&pWise=sub&pWiseSub=R5",
+      "source": "대한민국 정책브리핑",
       "country": "한국",
       "category": "IT",
-      "publishedAt": "2026-12-18T00:41:33Z",
-      "storyKey": "사이버보안개인정보보호종합대책발표",
+      "publishedAt": "2026-12-18T07:40:11Z",
+      "storyKey": "ai공격에ai로대응사이버보안상시예방능동방어로전환",
       "isNew": true
     },
     {
-      "title": "코스피 보합권 등락하며 방향성 탐색 속 코스닥 1% 안팎 상승",
-      "summary": "코스피가 보합권에서 등락을 거듭하며 방향성을 탐색하는 동안 코스닥은 1% 안팎의 상승세를 기록했다.",
-      "url": "https://www.yna.co.kr/view/AKR20261218038051008",
-      "source": "연합뉴스",
+      "title": "전통적 도구와 인공지능의 결합을 통한 AI 준비된 회계사 양성",
+      "summary": "전통적인 회계 도구와 인공지능을 결합하여 미래 AI 환경에 적합한 회계사를 양성하는 방안이 다뤄졌다.",
+      "url": "https://news.utoledo.edu/index.php/12_18_2026/pairing-traditional-tools-with-artificial-intelligence-to-build-ai-ready-accountants",
+      "source": "UToledo News",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-18T07:38:45Z",
+      "storyKey": "pairingtraditionaltoolswithartificialintelligencetobuildaireadyaccountants",
+      "isNew": true
+    },
+    {
+      "title": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승",
+      "summary": "코스피가 장 내내 등락을 거듭한 끝에 약보합으로 마감했고, 코스닥은 소폭 상승했다.",
+      "url": "https://imnews.imbc.com/news/2026/econo/article/10001616_36932.html",
+      "source": "MBC 뉴스",
       "country": "한국",
       "category": "주식",
-      "publishedAt": "2026-12-18T00:37:41Z",
-      "storyKey": "코스피보합권등락하며방향성탐색코스닥1안팎상승종합",
+      "publishedAt": "2026-12-18T07:19:28Z",
+      "storyKey": "코스피종일등락반복하다약보합마감코스닥은소폭상승",
       "isNew": true
     },
     {
-      "title": "정부, “AI 해킹은 AI로 대응” 사이버보안 범정부 대책 발표",
-      "summary": "정부가 인공지능 기술을 악용한 해킹에 맞서기 위해 인공지능을 활용한 방어 체계를 담은 범정부 사이버보안 대책을 발표했다.",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742378",
-      "source": "KBS 뉴스",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-18T00:31:00Z",
-      "storyKey": "ai해킹ai로대응정부사이버보안범정부대책발표",
+      "title": "도시 회복력을 위한 보조 인프라로서의 인공지능",
+      "summary": "인공지능이 도시의 회복력을 높이기 위한 보조 인프라로서 활용되는 방안이 제시됐다.",
+      "url": "https://www.nature.com/articles/s42949-026-00516-9",
+      "source": "Nature",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-18T07:02:51Z",
+      "storyKey": "artificialintelligenceasassistiveinfrastructureforurbanresilience",
       "isNew": true
     },
     {
-      "title": "소진공, “소상공인 사회 기여 가치는 연간 971조 원”",
-      "summary": "소상공인시장진흥공단이 소상공인이 창출하는 사회적 기여 가치가 연간 971조 원에 달한다고 밝혔다.",
-      "url": "https://www.mk.co.kr/news/economy/12237492",
-      "source": "매일경제",
+      "title": "한국이민정책학회, 이민사회 전환 대응 정책 논의… 지역 연구협력 강화",
+      "summary": "한국이민정책학회가 이민사회 전환에 대응하기 위한 정책을 논의하고 지역 간 연구 협력을 강화하기로 했다.",
+      "url": "https://news.unn.net/news/articleView.html?idxno=602886",
+      "source": "한국대학신문",
       "country": "한국",
       "category": "사회",
-      "publishedAt": "2026-12-18T00:26:25Z",
-      "storyKey": "소진공소상공인사회기여가치는연간971조원",
+      "publishedAt": "2026-12-18T06:02:42Z",
+      "storyKey": "한국이민정책학회이민사회전환대응정책논의지역연구협력강화",
       "isNew": true
     },
     {
-      "title": "기술주 랠리에 힘입어 미국 증시 급등 및 나스닥 4% 이상 도약",
-      "summary": "기술주 중심의 강한 랠리가 펼쳐지면서 미국 증시가 급등하고 나스닥 지수가 4% 넘게 뛰어올랐다.",
+      "title": "두산, 정수빈과 4년 최대 44억 원 계약...LG, 홍창기 보상선수로 박민 지명",
+      "summary": "프로야구 두산 베어스가 외야수 정수빈과 4년 최대 44억 원에 FA 계약을 체결했고, LG는 홍창기의 보상선수로 박민을 지명했다.",
+      "url": "https://www.ytn.co.kr/_ln/0107_202612181456495932",
+      "source": "YTN",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-18T05:56:00Z",
+      "storyKey": "두산정수빈과4년최대44억원계약lg홍창기보상선수로박민지명",
+      "isNew": true
+    },
+    {
+      "title": "엘리자베스 홈즈, 배심원이 사건 관련 증거를 모두 보지 못했다며 석방 요구",
+      "summary": "검찰이 증거를 은폐했다고 주장하며 테라노스 사기 혐의로 복역 중인 엘리자베스 홈즈가 유죄 판결 취소와 감옥 석방을 요구했다.",
+      "url": "https://apnews.com/article/elizabeth-holmes-theranos-motion-to-vacate-conviction-ef9100d019c90078986490cef29b4031",
+      "source": "AP News",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-18T05:01:00Z",
+      "storyKey": "elizabethholmesseeksprisonreleasebyallegingthejurydidntseeeverythingrelatedtohercase",
+      "isNew": true
+    },
+    {
+      "title": "트럼프만 믿었던 투자자들, 3.9조원 날렸다…비트코인 폭락 직격탄",
+      "summary": "트럼프 관련 기대를 믿고 투자했던 이들이 비트코인 폭락으로 거대한 손실을 입었다.",
+      "url": "https://www.mk.co.kr/news/stock/12237700",
+      "source": "매일경제",
+      "country": "한국",
+      "category": "기술",
+      "publishedAt": "2026-12-18T04:48:43Z",
+      "storyKey": "트럼프만믿었던투자자들39조원날렸다비트코인폭락직격탄",
+      "isNew": true
+    },
+    {
+      "title": "'어벤져스: 둠스데이', 프리뷰 흥행 기록 경신하며 7,200만 달러 이상 달성",
+      "summary": "'어벤져스: 둠스데이'가 7,200만 달러 이상의 프리뷰 수익을 올리며 역대 흥행 기록을 경신할 조상을 보이고 있다.",
+      "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+      "source": "Deadline",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-18T04:48:00Z",
+      "storyKey": "avengersdoomsdayconquersalltimepreviewrecordwith72mdune3at19m",
+      "isNew": true
+    },
+    {
+      "title": "정은채·김충재, 공개 연애 3년 만에 결별…\"서로의 앞날 응원\"",
+      "summary": "배우 정은채와 작가 김충재가 공개 열애 3년 만에 결별하고 동료로 남기로 했다.",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218134039SqA",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-12-18T04:40:00Z",
+      "storyKey": "정은채김충재공개연애3년만에결별서로의앞날응원",
+      "isNew": true
+    },
+    {
+      "title": "모레노 축구대표팀 감독 \"아시안컵 우승이 목표‥주장은 계속 손흥민\"",
+      "summary": "축구대표팀 정식 사령탑으로 취임한 모레노 감독이 아시안컵 우승을 목표로 밝히며 손흥민의 주장직 유지를 확정했다.",
+      "url": "https://imnews.imbc.com/news/2026/sports/article/10001572_36946.html",
+      "source": "MBC 뉴스",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-18T04:22:18Z",
+      "storyKey": "모레노축구대표팀감독아시안컵우승이목표주장은계속손흥민",
+      "isNew": true
+    },
+    {
+      "title": "트럼프의 막판 거부권 행사가 가장 큰 공화당 정적에게 역전승을 안기다",
+      "summary": "의회가 트럼프의 거부권을 무력화하고 엡스타인 관련 법안을 통과시키면서 정적들과의 갈등이 표면화됐다.",
+      "url": "https://www.washingtonpost.com/politics/2026/12/17/trumps-11th-hour-veto-gives-his-biggest-republican-foe-last-laugh/",
+      "source": "The Washington Post",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-18T03:42:00Z",
+      "storyKey": "trumps11thhourvetogiveshisbiggestrepublicanfoethelastlaugh",
+      "isNew": true
+    },
+    {
+      "title": "텍사스 판사, 텍사스텍 쿼터백 토마스 카스테야노스의 출전을 허용하는 임시출전금지명령 발령",
+      "summary": "법원이 텍사스텍 쿼터백 토마스 카스테야노스의 대학 플레이오프 출전 길을 열어주는 임시출전금지명령을 내렸다.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-judge-issues-tro-allowing-texas-tech-qb-thomas-castellanos-to-play",
+      "source": "NBC Sports",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-18T03:40:36Z",
+      "storyKey": "texasjudgeissuestroallowingtexastechqbthomascastellanostoplay",
+      "isNew": true
+    },
+    {
+      "title": "구글, 외부 AI 에이전트 과금에 장기 기억도 제한...데이터 통제 강화",
+      "summary": "구글이 외부 AI 에이전트에 대한 과금을 도입하고 장기 기억 기능을 제한하는 등 데이터 통제를 강화하고 있다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218589",
+      "source": "AI타임스",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-18T03:37:45Z",
+      "storyKey": "구글외부ai에이전트과금에장기기억도제한데이터통제강화",
+      "isNew": true
+    },
+    {
+      "title": "애플워치용 ChatGPT를 통해 닷에 전화나 메시지 가능",
+      "summary": "애플워치용 ChatGPT 앱이 출시되어 이용자들이 손목에서 OpenAI의 개인용 에이전트 서비스에 쉽게 접근할 수 있게 됐다.",
+      "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+      "source": "9to5Mac",
+      "country": "미국",
+      "category": "기술",
+      "publishedAt": "2026-12-18T02:58:00Z",
+      "storyKey": "chatgptforapplewatchletsyoucallormessageyourdot",
+      "isNew": true
+    },
+    {
+      "title": "저스틴 팀버레이크, 유아 시절 성적 학대를 당했다고 고백",
+      "summary": "저스틴 팀버레이크가 어린 시절 보육시설 목사로부터 성적 학대를 당했다고 밝혔다.",
+      "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-childhood-sexual-abuse-docuseries-1236776583/",
+      "source": "The Hollywood Reporter",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-18T02:00:17Z",
+      "storyKey": "justintimberlakerevealshewassexuallyabusedasatoddler",
+      "isNew": true
+    },
+    {
+      "title": "이 대통령 지지율 31%로 최저치‥3주 사이 10%p 하락 [한국갤럽]",
+      "summary": "한국갤럽 조사 결과 이 대통령의 지지율이 3주 만에 10%p 하락하며 31%로 최저치를 기록했다.",
+      "url": "https://imnews.imbc.com/news/2026/politics/article/10001531_36911.html",
+      "source": "MBC 뉴스",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-18T01:57:56Z",
+      "storyKey": "이대통령지지율31로최저치3주사이10p하락한국갤럽",
+      "isNew": true
+    },
+    {
+      "title": "[단독] KT클라우드 내부 시스템 뚫렸다",
+      "summary": "KT클라우드의 내부 시스템이 외부 해킹 등으로 인해 보안에 취약점을 드러냈다.",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003708",
+      "source": "IT조선",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-18T01:57:32Z",
+      "storyKey": "단독kt클라우드내부시스템뚫렸다",
+      "isNew": true
+    },
+    {
+      "title": "기술주 랠리에 힘입어 주가 급등, 나스닥 4% 이상 폭등",
+      "summary": "미국 증시에서 기술주가 강세를 보이며 주가가 급등하고 나스닥 지수가 4% 이상 치솟았다.",
       "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
       "source": "Reuters",
       "country": "미국",
@@ -112,217 +255,74 @@
       "isNew": false
     },
     {
-      "title": "고려대 ‘조희대 탄핵 규탄’ 학생총회 정족수 미달로 대기 지속",
-      "summary": "고려대학교에서 열린 대법원장 탄핵 규탄 학생총회에 1,500여 명이 모였으나 정족수를 채우지 못해 대기가 이어졌다.",
-      "url": "https://www.hani.co.kr/arti/society/society_general/1292549.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-18T00:10:00Z",
-      "storyKey": "고려대조희대탄핵규탄학생총회1500여명정족수못채워대기지속",
-      "isNew": true
-    },
-    {
-      "title": "마이크론, 호실적 발표에도 주가는 하락",
-      "summary": "마이크론이 매출이 4배 이상 급증하는 등 예상을 뛰어넘는 실적을 발표했음에도 불구하고 주가는 하락세를 나타냈다.",
-      "url": "https://www.fool.com/investing/2026/12/17/micron-ceo-sanjay-mehrotra-just-delivered-fantastic-news-to-shareholders-but-the-stock-is-down-anyway/",
-      "source": "The Motley Fool",
+      "title": "뉴욕시, 아마존의 삼자 배송을 제한하는 배송보호법 통과",
+      "summary": "뉴욕시의회가 아마존의 제3자 배송을 규제하는 내용을 담은 배송보호법을 통과시켰다.",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "source": "The Verge",
       "country": "미국",
       "category": "경제",
-      "publishedAt": "2026-12-18T00:06:00Z",
-      "storyKey": "micronceosanjaymehrotrajustdeliveredfantasticnewstoshareholdersbutthestockisdownanyway",
+      "publishedAt": "2026-12-17T23:52:44Z",
+      "storyKey": "nycpassesdeliveryprotectionactthatwouldlimitamazonsthirdpartydeliveries",
       "isNew": true
     },
     {
-      "title": "프랑스 투자 운용사 아르디앙, 대형 사이버보안 사고 피해 발생",
-      "summary": "프랑스의 투자 운용사인 아르디앙이 주요 사이버보안 사고의 피해를 입었다.",
-      "url": "https://www.reuters.com/technology/french-investment-manager-ardian-hit-by-major-cybersecurity-incident-2026-12-17/",
-      "source": "Reuters",
+      "title": "베들레헴의 별은 실제 별이 아닐 수도 있다",
+      "summary": "천문학과 물리학적 시뮬레이션 연구 결과 성탄절 이야기 속 베들레헴의 별은 실제 천체가 아닐 가능성이 제기됐다.",
+      "url": "https://phys.org/news/2026-12-star-bethlehem-real.html",
+      "source": "Phys.org",
       "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-17T23:41:26Z",
-      "storyKey": "frenchinvestmentmanagerardianhitbymajorcybersecurityincident",
+      "category": "과학",
+      "publishedAt": "2026-12-17T21:00:10Z",
+      "storyKey": "thestarofbethlehemmaynothavebeenarealstar",
       "isNew": true
     },
     {
-      "title": "러트닉 상무장관, 엔비디아 칩 밀반출 책임 부인하며 사퇴 압박 직면",
-      "summary": "러트닉 미 상무장관이 청문회에서 엔비디아 AI 칩 밀반출 논란과 관련된 책임을 거부하다가 사퇴 요구에 직면했다.",
-      "url": "https://www.bbc.com/news/articles/c5dj11rl8jz9o",
-      "source": "BBC",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-17T23:22:33Z",
-      "storyKey": "lutnickfacescallstoquitasherejectsblamefornvidiachipsmugglinginfieryhearing",
-      "isNew": true
-    },
-    {
-      "title": "348억 원 규모의 AI 신약개발 사업 3년 성과와 데이터 13만 건의 실효성 점검",
-      "summary": "348억 원이 투입된 인공지능 신약개발 사업이 3년 동안 구축한 13만 건의 데이터와 그 실효성을 점검받고 있다.",
-      "url": "https://dailypharm.com/user/news/345824",
-      "source": "데일리팜",
-      "country": "한국",
-      "category": "AI",
-      "publishedAt": "2026-12-17T23:10:20Z",
-      "storyKey": "348억ai신약개발사업3년데이터13만건실효성은",
-      "isNew": true
-    },
-    {
-      "title": "청광 방광경 검사에서 인공지능 종양 탐지의 초기 타당성 결과 발표",
-      "summary": "로저 리가 청광 방광경 검사 환경에서 인공지능을 활용한 종양 탐지 기술의 초기 타당성 연구 결과를 발표했다.",
-      "url": "https://www.urotoday.com/video-lectures/suo-2026/video/6116-early-feasibility-results-of-artificial-intelligence-tumor-detection-in-blue-light-cystoscopy-roger-li.html",
-      "source": "UroToday",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-17T22:16:45Z",
-      "storyKey": "earlyfeasibilityresultsofartificialintelligencetumordetectioninbluelightcystoscopyrogerli",
-      "isNew": false
-    },
-    {
-      "title": "신인감독 김연경, 잇단 범실에 “쉬운 거 먹는 사람 아웃!” 경고",
-      "summary": "신인 감독으로 나선 김연경이 팀의 잇단 범실에 칼을 빼들며 안일한 플레이를 강하게 질타했다.",
-      "url": "https://sports.khan.co.kr/article/202612180701003",
-      "source": "스포츠경향",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-17T22:01:00Z",
-      "storyKey": "김연경쉬운거먹는사람아웃신인감독김연경2",
-      "isNew": true
-    },
-    {
-      "title": "미국 증시, 인공지능 투자 열풍에 힘입어 큰 폭으로 상승",
-      "summary": "인공지능 관련 투자 열풍과 기대감에 힘입어 미국 증시가 큰 폭으로 날아올랐다.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
-      "source": "Bloomberg",
+      "title": "투자자들이 2026년 해당 유형의 펀드로 미국 주식을 2조 달러 매수",
+      "summary": "투자자들이 특정 유형의 펀드를 통해 2026년 한 해 동안 2조 달러 규모의 미국 주식을 사들였다.",
+      "url": "https://www.nasdaq.com/articles/investors-have-bought-2-trillion-us-stocks-type-fund-2026",
+      "source": "Nasdaq",
       "country": "미국",
       "category": "주식",
-      "publishedAt": "2026-12-17T21:35:51Z",
-      "storyKey": "usstockssoaronexuberancearoundaitrademarketswrap",
-      "isNew": false
-    },
-    {
-      "title": "픽셀 기기 대상 안드로이드 18 베타 2 출시",
-      "summary": "구글 픽셀 스마트폰을 위한 새로운 기능과 도구가 포함된 안드로이드 18 베타 2 버전이 배포되기 시작했다.",
-      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
-      "source": "9to5Google",
-      "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-17T21:19:00Z",
-      "storyKey": "android18beta2forpixelrollingout",
+      "publishedAt": "2026-12-17T18:03:00Z",
+      "storyKey": "investorshavebought2trillionofusstockswiththistypeoffundin2026",
       "isNew": true
     },
     {
-      "title": "미국 인디애나주 북서부 구세군, 자선냄비 모금액 감소 속 캠페인 마감 주 진입",
-      "summary": "미국 인디애나주 북서부 구세군의 자선냄비 기부금이 감소한 가운데 캠페인 최종 주간에 접어들었다.",
-      "url": "https://www.salvationarmyusa.org/stories/donations-to-red-kettles-down-as-the-salvation-army-of-northwest-indiana-heads-into-final-week-of-red-kettle-campaign/",
-      "source": "The Salvation Army USA",
+      "title": "웬디 커틀러와 함께 조망하는 미국과 아시아의 무역 전망",
+      "summary": "웬디 커틀러가 향후 미국과 아시아 간의 무역 관계와 전망을 분석했다.",
+      "url": "https://asiasociety.org/texas/events/outlook-us-asia-trade-wendy-cutler",
+      "source": "Asia Society",
       "country": "미국",
       "category": "사회",
-      "publishedAt": "2026-12-17T20:33:41Z",
-      "storyKey": "donationstoredkettlesdownasthesalvationarmyofnorthwestindianaheadsintofinalweekofredkettlecampaign",
-      "isNew": false
-    },
-    {
-      "title": "오브리 오데이, 저스틴 팀버레이크가 브리트니 스피어스를 구하기 위해 비밀리에 노력했다고 주장",
-      "summary": "오브리 오데이가 저스틴 팀버레이크가 과거 브리트니 스피어스를 실제로 돕기 위해 물밑에서 노력했다고 밝혔다.",
-      "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-timberlake-took-private-steps-194841834.html",
-      "source": "Yahoo",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-17T19:48:41Z",
-      "storyKey": "justintimberlaketookprivatestepstoactuallysavebritneyspearsclaimsaubreyoday",
+      "publishedAt": "2026-12-17T17:28:52Z",
+      "storyKey": "theoutlookforusasiatradewithwendycutler",
       "isNew": true
     },
     {
-      "title": "지미 키멀, ABC와 계약 연장했으나 심야 토크쇼의 황혼기 직면",
-      "summary": "지미 키멀이 ABC와의 프로그램 연장 계약을 체결했음에도 불구하고 심야 토크쇼 전반의 구조적 한계는 피하지 못하고 있다.",
-      "url": "https://variety.com/2026/tv/news/jimmy-kimmel-late-night-deal-twilight-years-1236978071/",
-      "source": "Variety",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-17T19:20:00Z",
-      "storyKey": "jimmykimmelsnewdealwontkeeplatenightfromfacingtwilightyears",
-      "isNew": true
-    },
-    {
-      "title": "유럽연합, 중독성 유발 설계 이유로 틱톡에 사상 최대 20억 유로 과징금 부과",
-      "summary": "유럽연합이 엄격한 디지털 서비스 법안을 근거로 유해하고 중독적인 디자인을 적용한 틱톡에 역대 최대 규모인 20억 유로의 벌금을 부과했다.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "source": "Ars Technica",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-17T18:46:25Z",
-      "storyKey": "tiktokfined2billionlargestyetunderstricteutechlaw",
-      "isNew": true
-    },
-    {
-      "title": "NFL 15주차 전체 경기 승부 예측 및 플레이오프 진출 시나리오 공개",
-      "summary": "미 프로풋볼(NFL) 15주차를 맞아 주요 경기들의 승부 예측과 플레이오프 진출 경우의 수가 발표됐다.",
-      "url": "https://www.cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf/",
-      "source": "CBS Sports",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-17T17:29:00Z",
-      "storyKey": "picksixfullnflweek15picksplusplayoffclinchscenariosand49erschargerspredictionsfortnf",
-      "isNew": true
-    },
-    {
-      "title": "김연경, 여자배구 샐러리캡 축소 및 FA 기준 변경에 작심 발언",
-      "summary": "여자배구 보수 총액이 삭감되고 FA 자격 기준이 강화되자 김연경이 선수들의 출전 기회와 권익을 대변하며 연맹에 쓴소리를 뱉었다.",
-      "url": "https://www.mt.co.kr/sports/2026/12/18/202612172143775560O",
-      "source": "머니투데이",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-17T15:05:00Z",
-      "storyKey": "김연경8억여자배구연봉1위도뿔났다fa기준변경연맹에작심발언출전기회는누가보장해주나요",
-      "isNew": false
-    },
-    {
-      "title": "ULA, 국제우주정거장 향할 새로운 스타라이너 임무 위한 아틀라스 V 로켓 준비 착수",
-      "summary": "ULA가 국제우주정거장으로 향하는 보잉의 스타라이너 임무를 성공시키기 위해 아틀라스 V 로켓 발사 준비에 돌입했다.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
-      "source": "Space",
+      "title": "2027년의 과학: 다가오는 해에 주목해야 할 발견들",
+      "summary": "다가오는 2027년에 과학계에서 주목해야 할 주요 발견과 연구 과제들을 조망했다.",
+      "url": "https://www.nature.com/articles/d41586-026-03975-3",
+      "source": "Nature",
       "country": "미국",
       "category": "과학",
-      "publishedAt": "2026-12-17T13:00:00Z",
-      "storyKey": "ulastartspreparingatlasvrocketfornewstarlinermissiontotheiss",
+      "publishedAt": "2026-12-17T11:54:43Z",
+      "storyKey": "sciencein2027thediscoveriestowatchforinthecomingyear",
       "isNew": true
     },
     {
-      "title": "나사, 수십억 픽셀로 우주의 신비를 담은 놀라운 새 우주 이미지 공개",
-      "summary": "미국 항공우주국(NASA)이 수십억 픽셀의 압도적인 해상도로 우주의 다양한 천체를 탐색할 수 있는 새로운 천체 이미지를 공개했다.",
-      "url": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
-      "source": "The Guardian",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-17T09:58:00Z",
-      "storyKey": "billionsofpixelszoominandexplorenasasastoundingnewimagesofthecosmos",
-      "isNew": false
-    },
-    {
-      "title": "삼성전자, 파운드리를 넘어 첨단 패키징까지 아우르는 미국 반도체 공략 추진",
-      "summary": "삼성전자가 파운드리를 넘어 첨단 패키징 기술 분야까지 영역을 넓히며 미국 반도체 시장에서 승부수를 던졌다.",
-      "url": "https://www.mt.co.kr/industry/2026/12/17/2026121714182115563",
-      "source": "머니투데이",
+      "title": "‘아차, 떨어뜨렸네’ 부품 옮기던 현대차 로봇, 다시 줍더니…",
+      "summary": "현대차의 로봇이 부품을 옮기다 떨어뜨린 후 스스로 다시 주워 작업을 이어가는 모습이 포착됐다.",
+      "url": "https://www.donga.com/news/Economy/article/all/20261217/135219951/1",
+      "source": "동아일보",
       "country": "한국",
       "category": "기술",
-      "publishedAt": "2026-12-17T07:40:37Z",
-      "storyKey": "파운드리넘어첨단패키징까지삼성전자반도체승부수",
+      "publishedAt": "2026-12-17T07:26:00Z",
+      "storyKey": "아차떨어뜨렸네부품옮기던현대차로봇다시줍더니",
       "isNew": true
     },
     {
-      "title": "미국 경찰, 트럭째 도난당한 2700억 원 상당의 엔비디아 칩 추격 끝에 회수",
-      "summary": "미국 경찰이 트럭째로 도난당했던 2700억 원어치의 엔비디아 반도체 칩을 추격전 끝에 되찾았다.",
-      "url": "https://www.chosun.com/international/us/2026/12/17/MCP2QQAZXRBSTGJUX53SKPA6AI/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-17T01:46:31Z",
-      "storyKey": "트럭째도난당한2700억엔비디아칩경찰추격끝에회수",
-      "isNew": false
-    },
-    {
-      "title": "44세와 60세 급격한 노화 주장의 통계적 착시 가능성 제기",
-      "summary": "특정 연령대에 인간의 노화가 급격히 진행된다는 기존 연구 결과가 통계적 착시일 수 있다는 분석이 제기됐다.",
+      "title": "44세·60세에 확 늙는다더니…‘통계적 착시’였다? [노화설계]",
+      "summary": "특정 연령대에 급격히 노화가 온다는 주장이 통계적 착시에 불과할 수 있다는 연구 결과가 나왔다.",
       "url": "https://www.donga.com/news/It/article/all/20261217/135215876/2",
       "source": "동아일보",
       "country": "한국",
@@ -333,50 +333,50 @@
     }
   ],
   "briefing": [
-    "글로벌 증시와 국내 코스피는 인공지능 및 반도체 관련 훈풍과 기술주 중심의 강세에 힘입어 반등과 상승 흐름을 보였다.",
-    "정치권에서는 대통령 지지율 하락 및 여야 지지율 역전 현상과 함께 주요 정책 및 사법부 관련 현안을 두고 갈등이 이어지고 있다.",
-    "정부와 기업들은 인공지능 기술의 급부상에 맞춰 사이버보안 대책 마련과 인공지능 관련 법안 추진에 적극적으로 나서고 있다."
+    "한국은행의 지방 이전 논란과 정계 및 학계의 이민 정책 논의 등 사회·경제적 갈등이 이어지고 있다.",
+    "AI 기술의 발전과 함께 사이버보안의 능동적 방어 전환 및 빅테크 기업들의 데이터 통제 강화가 주목받고 있다.",
+    "미국 증시에서 기술주 중심의 강세와 함께 대규모 투자 및 관련 규제 법안 처리가 활발히 이뤄지고 있다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "대통령 지지율이 취임 후 최저치를 기록하고 여당 지지도 역전 현상이 발생한 가운데 사법부 탄핵 등을 둘러싼 정치적 공방이 이어지고 있다."
+      "summary": "고려대 학생총회의 탄핵소추 규탄안 가결과 대통령 지지율 하락 등 정치적 갈등이 고조되고 있다."
     },
     {
       "category": "경제",
-      "summary": "반도체 업황 개선 기대감 속에서 증시가 반등세를 보인 한편, 빅테크 기업에 대한 유럽연합의 대규모 과징금 부과 등 규제 강화 움직임도 나타났다."
+      "summary": "한국은행의 지방 이전 반대 집회와 뉴욕시의 아마존 배송 규제법 통과 등 경제 관련 갈등이 발생하고 있다."
     },
     {
       "category": "기술",
-      "summary": "삼성전자의 첨단 패키징 분야 진출과 물류 과정에서의 고부가가치 반도체 도난 및 회수 사건 등 첨단 기술 생태계의 변화가 주목받고 있다."
+      "summary": "비트코인 폭락으로 인한 투자자 손실과 현대차 로봇의 자율 부품 회수 등 기술 및 자산 시장의 변화가 나타났다."
     },
     {
       "category": "문화",
-      "summary": "연예계의 결별 소식과 방송가 계약 연장 및 과거 관계에 대한 폭로 등 다양한 대중문화 이슈들이 보도되었다."
+      "summary": "영화 '어벤져스: 둠스데이'가 흥행 기록을 예고한 가운데 연예계 결별 소식도 전해졌다."
     },
     {
       "category": "스포츠",
-      "summary": "프로 스포츠 리그의 경기 예측과 함께 여자배구 제도 변화 및 샐러리캡 축소를 향한 스타 선수의 작심 발언이 큰 관심을 모았다."
+      "summary": "두산의 정수빈 FA 계약과 축구대표팀 모레노 감독 취임 및 손흥민 주장 유지가 발표됐다."
     },
     {
       "category": "과학",
-      "summary": "미국 항공우주국(NASA)의 고해상도 우주 이미지 공개 및 우주선 발사 준비, 그리고 노화 관련 통계적 분석 연구가 발표되었다."
+      "summary": "베들레헴의 별의 실체에 대한 천문학적 연구와 향후 과학계의 주요 발견 전망이 다뤄졌다."
     },
     {
       "category": "IT",
-      "summary": "정부가 인공지능 기반의 해킹 대응을 포함한 사이버보안 종합대책을 발표했으며 모바일 운영체제 베타 버전이 배포되었다."
+      "summary": "KT클라우드 내부 시스템 보안 취약점 노출과 제조업 사이버보안 지원 소식이 전해졌다."
     },
     {
       "category": "주식",
-      "summary": "인공지능 및 반도체 관련 종목들의 강세와 기관 매수세에 힘입어 국내외 증시가 상승세를 기록했다."
+      "summary": "미국 증시가 기술주 랠리에 힘입어 급등한 반면 코스피는 등락 끝에 약보합 마감했다."
     },
     {
       "category": "사회",
-      "summary": "소상공인의 사회적 기여 가치 재조명과 함께 기부금 감소 및 국격에 대한 사회적 자성의 목소리가 제기되었다."
+      "summary": "한국세무사회의 황금시대 다짐과 이민정책학회의 지역 연구협력 강화 논의가 진행됐다."
     },
     {
       "category": "AI",
-      "summary": "인공지능 신약개발 사업의 실효성 점검과 함께 지자체의 인공지능 전담 부서 신설 및 의료·해킹 방어 분야의 AI 활용 시도가 이어지고 있다."
+      "summary": "구글의 데이터 통제 강화와 애플워치용 ChatGPT 출시 등 AI 활용과 관리가 주목받고 있다."
     }
   ]
 }
