@@ -1,42 +1,207 @@
 {
-  "generatedAt": "2026-12-20T18:33:00.416588Z",
+  "generatedAt": "2026-12-20T22:31:31.616632Z",
   "items": [
     {
-      "title": "엔비디아 대 슈퍼 마이크로 컴퓨터: 어느 인공지능 주식이 더 나은 매수처인가?",
-      "summary": "엔비디아와 슈퍼 마이크로 컴퓨터 중 어떤 인공지능 주식이 더 나은 매수 기회인지 비교하는 분석이 제기되었습니다.",
+      "title": "그레그 카사르, AI 연구소 직원들과의 청문회 개최 요구",
+      "summary": "그레그 카사르 의원이 AI 연구소 직원들과의 청문회를 요구하고 있다.",
+      "url": "https://punchbowl.news/article/tech/casar-ai-lab-staff-hearings/",
+      "source": "Punchbowl News",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-20T22:25:17Z",
+      "storyKey": "gregcasarwantshearingswithailabstaff",
+      "isNew": true
+    },
+    {
+      "title": "AI 기반 신원 공격: 2027년 기업들이 직면한 새로운 사이버 보안 과제",
+      "summary": "AI 기반의 신원 공격으로 인해 2027년 기업들이 새로운 사이버 보안 도전 과제에 직면해 있다.",
+      "url": "https://www.digitaljournal.com/article/ai-powered-identity-attacks-why-businesses-face-a-new-cybersecurity-challenge-in-2027/",
+      "source": "Digital Journal",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-20T22:25:13Z",
+      "storyKey": "aipoweredidentityattackswhybusinessesfaceanewcybersecuritychallengein2027",
+      "isNew": true
+    },
+    {
+      "title": "구글에서 AI의 내면을 연구한 이가 세상에 전하려는 메시지",
+      "summary": "구글에서 AI의 내부를 연구했던 전문가가 자신이 목격한 바를 세상에 알리고자 한다.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0hkaG4zRndWRTExR2dxaTEwd2lTejMzc0c2dlZTVTk4UGhvN1ZVaER4UTg0VXBXLTJDcHpQWEVWYWhOLWVtWk94dFFKQXNLd3pvSGh1SFlHN1V3MlBMcEo5dFpYNUNzSHJINktac0xLNG1PYnFnYW1VLUJPVkFxZ3dnV3FsRVp1TVc3WmdIQkZXY0RYRVgtbnAzRU9KQXU4RU8tR29kbHNSVVhrV2ppWVFzU3Q?oc=5",
+      "source": "The Washington Post",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-20T22:23:56Z",
+      "storyKey": "hestudiedaisinnermindatgooglehewantstheworldtoknowwhathesseeing",
+      "isNew": true
+    },
+    {
+      "title": "AWS 대 애저 대 구글 클라우드: 점유율 28% 대 21% 대 14%",
+      "summary": "클라우드 시장에서 AWS, 애저, 구글 클라우드가 각각 28%, 21%, 14%의 점유율을 기록하고 있다.",
+      "url": "https://shattered.io/aws-vs-azure-vs-google-cloud-28-vs-21-vs-14-percent-share-dec-20/",
+      "source": "shattered.io",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-20T22:22:34Z",
+      "storyKey": "awsvsazurevsgooglecloud28vs21vs14share",
+      "isNew": true
+    },
+    {
+      "title": "스틸러스, 레이븐스와 무승부로 뛰어난 수비 활약과 승리 기회 날려",
+      "summary": "스틸러스와 레이븐스의 NFL 경기가 13대 13 무승부로 끝났다.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0VGTU8wN1RsLWhWSTdnVFhtRjVWOE1TUXFnX2dZSFZDeDRNOHVObmF5WUtMa0VTdXNMbU0zRkpDcUR0Znc3d2UtZ2dqeGVReHVhWlVIdnVTLTJkVVcySkVTWmc0MS1lUXY3Nmx6ei1TOHhkd01MeWxuOXRMUmxUUlpQLVRydmNCWENJU3J4UUh6aW1lem9GclBOenc3NVJDT0JleERlN3ZYT0lxWmp3Rk1FRnBXSGhuUkFsb013bkg?oc=5",
+      "source": "Yahoo Sports",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-20T22:10:20Z",
+      "storyKey": "steelerswastegreatdefensiveeffortchancestowinintieagainstravens",
+      "isNew": true
+    },
+    {
+      "title": "이 대통령, 서울공항 귀국…산적한 국내현안에 국정동력 고심",
+      "summary": "이 대통령이 서울공항을 통해 귀국한 뒤 산적한 국내 현안을 해결하기 위한 국정동력 확보에 고심하고 있다.",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHckZnRkhCSkhWR1Q4WHZXdUs1a3hkNDRpdEhiaUZvNjhuY0dlN0t2ekF3ZVdZYmxzV29jdXBHX09oMkljVmR3b3hyWklZUXpzUE04Y0Y5TVRlTjVvcHRNLXNndUR6OHVUcHYwX2s2TkpYVnNh?oc=5",
+      "source": "연합뉴스 한민족센터",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-20T22:03:14Z",
+      "storyKey": "대통령서울공항귀국산적한국내현안에국정동력고심",
+      "isNew": true
+    },
+    {
+      "title": "출근길 테마 | AI 해킹 위협에 커지는 사이버보안 시장",
+      "summary": "AI 해킹 위협이 증가함에 따라 사이버보안 시장이 커지고 있다.",
+      "url": "https://contents.premium.naver.com/argos337/argos/contents/261221063425973tm",
+      "source": "네이버 프리미엄콘텐츠",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-20T21:34:00Z",
+      "storyKey": "출근길테마ai해킹위협에커지는사이버보안시장",
+      "isNew": true
+    },
+    {
+      "title": "AI가 대신 쇼핑하고 결제하는 시대…카드업계 공동 대응",
+      "summary": "AI가 쇼핑과 결제를 대신하는 시대가 도래하면서 카드업계가 공동 대응에 나서고 있다.",
+      "url": "https://www.yna.co.kr/view/AKR20261219056900002",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-20T21:13:01Z",
+      "storyKey": "ai가대신쇼핑하고결제하는시대카드업계공동대응",
+      "isNew": true
+    },
+    {
+      "title": "공간정보산업 성장 지속…데이터·소프트웨어로 중심 이동",
+      "summary": "공간정보산업이 지속해서 성장하며 중심축이 데이터와 소프트웨어로 이동하고 있다.",
+      "url": "https://stock.mk.co.kr/news/view/1220756",
+      "source": "매일경제 마켓",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-20T21:00:06Z",
+      "storyKey": "공간정보산업성장지속데이터소프트웨어로중심이동",
+      "isNew": true
+    },
+    {
+      "title": "‘어벤져스: 둠스데이’ 박스오피스: 개봉 주말에 경신된 모든 기록들",
+      "summary": "'어벤져스: 둠스데이'가 미국에서 3억 6,500만 달러의 역대 최고 개봉 기록을 세우고 전 세계적으로 9억 7,500만 달러를 벌어들이며 흥행했다.",
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
+      "source": "Variety",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-20T20:22:00Z",
+      "storyKey": "avengersdoomsdayboxofficealltherecordssmashedinopeningweekend",
+      "isNew": true
+    },
+    {
+      "title": "S&P 500, 나스닥, 다우 전망: 월스트리트 반등 주춤 속 주요 지지선 테스트 임박",
+      "summary": "월스트리트의 반등세가 주춤한 가운데 S&P 500, 나스닥, 다우 지수가 주요 지지선 테스트를 앞두고 있다.",
+      "url": "https://www.stonex.com/en-gb/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-falters-critical-support-tests-ahead/",
+      "source": "www.stonex.com",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-20T20:20:45Z",
+      "storyKey": "sp500nasdaqdowforecastwallstreetreboundfalterscriticalsupporttestsahead",
+      "isNew": false
+    },
+    {
+      "title": "마리안느 레오네: ‘레이디스’를 위한 행보",
+      "summary": "마리안느 레오네가 '레이디스'를 위한 활동을 펼치고 있다.",
+      "url": "https://epgn.com/2026/12/20/marianne-leone-doing-it-for-the-ladies/",
+      "source": "Philadelphia Gay News",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2026-12-20T19:26:56Z",
+      "storyKey": "marianneleonedoingitfortheladies",
+      "isNew": true
+    },
+    {
+      "title": "S&P 500 지수 상위 10대 기업, 지금 매수해야 할 2개 종목",
+      "summary": "S&P 500 지수 내 시가총액 상위 10개 종목 중 지금 매수해야 할 2개 종목이 소개되었다.",
+      "url": "https://www.nasdaq.com/articles/these-are-top-10-largest-stocks-sp-500-index-here-are-2-buy-right-now",
+      "source": "Nasdaq",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-20T18:50:00Z",
+      "storyKey": "thesearethetop10largeststocksinthesp500indexherearethe2tobuyrightnow",
+      "isNew": true
+    },
+    {
+      "title": "미국 국방예산안 상원서 좌절, 민주당 주도 의회로 공 넘겨져",
+      "summary": "미국 상원이 연례 국방 정책 법안을 처리하지 못하면서 법안 통과가 무산되었고 민주당 주도의 의회 과제로 남게 되었다.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+      "source": "Reuters",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-20T18:43:18Z",
+      "storyKey": "usdefensespendingbillstallsinsenateleavingitfordemocraticcontrolledcongress",
+      "isNew": true
+    },
+    {
+      "title": "미 상원, 엔비디아 스캔들 속 AI 칩 수출 통제 법안 가결해 하원으로 이송",
+      "summary": "엔비디아 논란 이후 미국 상원이 AI 칩 수출 통제를 강화하는 법안을 통과시켜 하원으로 넘겼다.",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "source": "CNBC",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-20T17:39:54Z",
+      "storyKey": "senateapprovesaichipexportcontrolbillsamidnvidiascandalsendstohouse",
+      "isNew": true
+    },
+    {
+      "title": "엔비디아 대 슈퍼마이크로 컴퓨터: 부진에 빠진 인공지능(AI) 주식 중 더 나은 매수처는?",
+      "summary": "부진을 겪고 있는 인공지능 관련 주인 엔비디아와 슈퍼마이크로 컴퓨터 중 어떤 종목이 더 나은 매수처인지 분석하고 있다.",
       "url": "https://www.fool.com/investing/2026/12/20/nvidia-vs-super-micro-computer-beaten-down-artificial-intelligence-ai-stock-better-buy/",
       "source": "The Motley Fool",
       "country": "미국",
       "category": "AI",
       "publishedAt": "2026-12-20T17:30:01Z",
       "storyKey": "nvidiavssupermicrocomputerwhichbeatendownartificialintelligenceaistockisthebetterbuy",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "반도체 수출 통제 법안 상원 통과, 하원 표결 앞둬",
-      "summary": "엔비디아 관련 스캔들 속에서 상원이 반도체 수출 통제 법안을 승인하고 하원 표결로 넘겼습니다.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
-      "source": "Bloomberg",
+      "title": "뉴욕시는 인공지능 호황과 불황에 어떻게 대비해야 하는가?",
+      "summary": "뉴욕시가 인공지능의 급성장과 침체 가능성에 어떻게 대비해야 할지 다루고 있다.",
+      "url": "https://gothamist.com/news/how-should-nyc-prep-for-an-artificial-intelligence-boom-or-bust",
+      "source": "Gothamist",
       "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-20T17:26:05Z",
-      "storyKey": "chipsexportcontrolspasssenateheadtohouseforvotes",
-      "isNew": true
+      "category": "AI",
+      "publishedAt": "2026-12-20T17:29:00Z",
+      "storyKey": "howshouldnycprepforanartificialintelligenceboomorbust",
+      "isNew": false
     },
     {
-      "title": "어벤져스: 둠스데이, 개봉 주말 3억 6,500만 달러로 역대 최고 기록 경신",
-      "summary": "영화 '어벤져스: 둠스데이'가 개봉 주말 3억 6,500만 달러를 기록하며 역대 최고 오프닝 주말 기록을 세웠습니다.",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
-      "source": "Variety",
+      "title": "티모시 샬라메, AI 안전장치 마련을 촉구하며 SNL 마무리",
+      "summary": "티모시 샬라메가 SNL 클로징 무대에서 할리우드 내 기술 갈등을 언급하며 AI 안전장치 마련을 촉구했다.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
       "country": "미국",
       "category": "문화",
-      "publishedAt": "2026-12-20T16:38:00Z",
-      "storyKey": "avengersdoomsdaybreaksopeningweekendrecordwith365million",
+      "publishedAt": "2026-12-20T17:26:34Z",
+      "storyKey": "timothechalametclosessnlwithapleaforaiguardrails",
       "isNew": true
     },
     {
       "title": "이 대통령, ‘청와대 세종 안가나’ SNS 글에 “임기 내 옮길 것”",
-      "summary": "이 대통령은 청와대를 임기 내에 세종으로 이전하겠다는 방침을 재확인했습니다.",
+      "summary": "이 대통령이 청와대 세종 이전 및 공공기관 지방 이전을 임기 내 흔들림 없이 추진하겠다는 입장을 밝혔다.",
       "url": "https://www.hani.co.kr/arti/politics/assembly/1292859.html",
       "source": "한겨레",
       "country": "한국",
@@ -46,239 +211,96 @@
       "isNew": false
     },
     {
-      "title": "[단독] 롯데리아 여성 탈의실서 7년간 불법 촬영…점주는 은폐, 본사는 손 놔",
-      "summary": "롯데리아 여성 탈의실에서 7년간 불법 촬영이 발생했으나 점주는 이를 은폐하고 본사는 방관했습니다.",
-      "url": "https://www.hani.co.kr/arti/society/society_general/1292853.html",
+      "title": "롯데, 4년째 FA 남일 보듯… 오랜만에 지갑 연 키움 틈새 공략",
+      "summary": "키움 히어로는 FA 외야수 김호령과 4년 총액 55억 원에 계약하는 등 적극적인 행보를 보이고 있다.",
+      "url": "https://www.seoul.co.kr/news/plan/phj-Cleaning-time/2026/12/21/20261221035001",
+      "source": "서울신문",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-20T16:21:18Z",
+      "storyKey": "롯데4년째fa남일보듯오랜만에지갑연키움틈새공략박현진의클리닝타임",
+      "isNew": true
+    },
+    {
+      "title": "과학자들, 자외선을 이용해 영원한 화학물질을 완전하고 효율적으로 분해",
+      "summary": "과학자들이 상온에서 자외선 촉매를 이용해 PFOA 등 '영원한 화학물질'의 99.1%를 파괴하는 기술을 개발했다.",
+      "url": "https://www.sciencealert.com/scientists-used-uv-light-to-completely-and-efficiently-break-down-forever-chemicals",
+      "source": "ScienceAlert",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-20T16:00:13Z",
+      "storyKey": "scientistsuseduvlighttocompletelyandefficientlybreakdownforeverchemicals",
+      "isNew": true
+    },
+    {
+      "title": "이 대통령, 트럼프와 1시간 비공개 회담… ‘라이브러리 바’ 초대 받아",
+      "summary": "이 대통령이 도널드 트럼프 미국 대통령과 사적 공간인 '라이브러리 바'에서 1시간 동안 즉흥 비공개 회담을 가졌다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqcWRhRk9id043UjBBSFRQaTVGaDJuUjhERjV5T0ZJMXhPMWFuQWNReTdISVV1MEFSZU1Oako2dTM1TGdfS19adG5HME0yWkVKU29MbGNES0JHMUlEaHpQamptX0RSRzFzYjBN?oc=5",
       "source": "한겨레",
       "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-20T16:28:00Z",
-      "storyKey": "단독롯데리아여성탈의실서7년간불법촬영점주는은폐본사는손놔",
-      "isNew": true
-    },
-    {
-      "title": "'55억 전격 이적' 김호령, 개막전부터 친정 광주 간다…'100억' 홍창기·'308억' 구자욱은 언제?",
-      "summary": "키움 히어로즈가 FA 외야수 김호령과 4년 총액 55억 원에 계약을 체결했습니다.",
-      "url": "https://www.chosun.com/sports/baseball/2026/12/21/MU4TGOLEMQYWKYJUMIYDKZJWGM/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-20T16:19:00Z",
-      "storyKey": "55억전격이적김호령개막전부터친정광주간다100억홍창기308억구자욱은언제",
-      "isNew": true
-    },
-    {
-      "title": "뉴욕시는 인공지능 붐 또는 붕괴에 어떻게 대비해야 하는가?",
-      "summary": "뉴욕시가 인공지능 산업의 급성장과 침체 가능성에 어떻게 대비해야 할지 논의되고 있습니다.",
-      "url": "https://gothamist.com/news/how-should-nyc-prep-for-an-artificial-intelligence-boom-or-bust",
-      "source": "Gothamist",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-20T16:10:00Z",
-      "storyKey": "howshouldnycprepforanartificialintelligenceboomorbust",
-      "isNew": true
-    },
-    {
-      "title": "의회, 획기적인 대학 스포츠 법안 승인…트럼프 앞으로 송부",
-      "summary": "상원이 '대학 스포츠 보호법'을 통과시키며 선수들과 대학 스포츠계에 큰 승리가 되었습니다.",
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-      "source": "The New York Times",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-20T15:52:07Z",
-      "storyKey": "congressapproveslandmarkcollegesportsbillsendingittotrump",
-      "isNew": true
-    },
-    {
-      "title": "예측: 향후 10년 동안 S&P 500을 능가할 뱅가드 ETF 1개",
-      "summary": "향후 10년 동안 S&P 500 지수의 성과를 뛰어넘을 것으로 예상되는 뱅가드 ETF에 대한 예측이 나왔습니다.",
-      "url": "https://www.nasdaq.com/articles/prediction-1-vanguard-etf-will-outperform-sp-500-next-decade",
-      "source": "Nasdaq",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-20T15:05:00Z",
-      "storyKey": "predictionthis1vanguardetfwilloutperformthesp500forthenextdecade",
+      "category": "정치",
+      "publishedAt": "2026-12-20T16:00:00Z",
+      "storyKey": "이대통령트럼프와1시간비공개회담라이브러리바초대받아",
       "isNew": true
     },
     {
       "title": "연결된 사회, 단절된 관계",
-      "summary": "기술로 연결된 현대 사회 속에서 오히려 인간관계가 단절되는 현상을 다룹니다.",
+      "summary": "연결된 사회 속에서 오히려 단절되는 인간관계의 양상을 다룬다.",
       "url": "https://www.gjdream.com/news/articleView.html?idxno=675258",
       "source": "광주드림",
       "country": "한국",
       "category": "사회",
       "publishedAt": "2026-12-20T15:00:00Z",
       "storyKey": "연결된사회단절된관계",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "[단독]LG, 춘천에 최첨단 ‘AI농장’ 짓는다…대규모 투자 검토",
-      "summary": "LG가 춘천에 최첨단 인공지능 농장을 짓기 위해 대규모 투자를 검토하고 있습니다.",
-      "url": "https://www.kwnews.co.kr/article/20261220501073",
-      "source": "강원일보",
-      "country": "한국",
-      "category": "AI",
-      "publishedAt": "2026-12-20T15:00:00Z",
-      "storyKey": "단독lg춘천에최첨단ai농장짓는다대규모투자검토",
-      "isNew": true
-    },
-    {
-      "title": "민주당의 막판 반발로 상원, 펜타곤 법안 부결",
-      "summary": "민주당의 반발로 인해 연례 국방 정책 법안이 상원에서 처리되지 못하고 좌절되었습니다.",
-      "url": "https://www.politico.com/news/2026/12/20/senate-dems-block-last-minute-push-to-pass-pentagon-bill-01222117",
-      "source": "Politico",
+      "title": "월스트리트는 2027년에 대해 너무 낙관적일까?",
+      "summary": "2027년 주식 시장의 폭락을 우려하며 시장의 잠재적 위험 요소들을 분석하고 있다.",
+      "url": "https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
+      "source": "Investing.com",
       "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-20T14:23:00Z",
-      "storyKey": "senatekillspentagonbillasdemsrebufflastminutepush",
+      "category": "경제",
+      "publishedAt": "2026-12-20T14:08:05Z",
+      "storyKey": "iswallstreettoobullishfor2027",
       "isNew": true
     },
     {
-      "title": "인공지능이 사이버 보안을 뒤흔들면서, '버그 바운티' 사냥꾼들이 급변하는 산업을 탐색하다",
-      "summary": "인공지능의 발전으로 사이버 보안 환경이 급변하면서 버그 바운티 전문가들의 역할이 중요해지고 있습니다.",
+      "title": "AI가 사이버보안을 뒤흔드는 가운데, '버그 바운티' 사냥꾼들이 급변하는 산업을 헤쳐 나가는 법",
+      "summary": "AI가 사이버보안 환경을 바꾸는 과정에서 버그 바운티 전문가들이 급변하는 산업에 대응하고 있다.",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
       "source": "The Guardian",
       "country": "미국",
       "category": "IT",
       "publishedAt": "2026-12-20T14:00:00Z",
       "storyKey": "asaiupendscybersecuritybugbountyhuntersnavigatearapidlychangingindustry",
-      "isNew": true
-    },
-    {
-      "title": "일부 젊은 보수주의자들에게 트럼프의 이민 단속은 아직 충분히 나아가지 않았다",
-      "summary": "일부 젊은 보수 성향 사람들은 트럼프의 이민 단속 정책이 더 강경해야 한다고 주장합니다.",
-      "url": "https://www.reuters.com/legal/government/some-young-conservatives-trumps-immigration-crackdown-hasnt-gone-far-enough-2026-12-20/",
-      "source": "Reuters",
-      "country": "미국",
-      "category": "사회",
-      "publishedAt": "2026-12-20T13:53:05Z",
-      "storyKey": "forsomeyoungconservativestrumpsimmigrationcrackdownhasntgonefarenough",
-      "isNew": true
-    },
-    {
-      "title": "과학자들, 파킨슨병의 진행을 막을 수 있는 방법을 발견했을지도 모른다",
-      "summary": "과학자들이 파킨슨병의 진행을 원천 차단할 수 있는 잠재적 방법을 발견했습니다.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
-      "source": "Science Daily",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-20T13:44:25Z",
-      "storyKey": "scientistsmayhavefoundawaytostopparkinsonsinitstracks",
-      "isNew": true
-    },
-    {
-      "title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
-      "summary": "대법원장 탄핵 반대 및 규탄 움직임이 고려대 학생총회를 시작으로 전국 30개 대학가로 확산되고 있습니다.",
-      "url": "https://www.hani.co.kr/arti/society/society_general/1292814.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-20T13:15:00Z",
-      "storyKey": "고대학생총회가불붙인조희대탄핵규탄전국대학가확산",
-      "isNew": true
-    },
-    {
-      "title": "오픈AI, 28시간 만에 AI 반도체 추론 소프트웨어 개발·최적화",
-      "summary": "오픈AI가 단 28시간 만에 인공지능 반도체 추론 소프트웨어를 개발하고 최적화하는 데 성공했습니다.",
-      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50202",
-      "source": "로봇신문",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-20T13:00:23Z",
-      "storyKey": "오픈ai28시간만에ai반도체추론소프트웨어개발최적화",
       "isNew": false
     },
     {
-      "title": "에뛰드 클라우드 필터 쿠션 기획 세트 및 블러셔",
-      "summary": "에뛰드의 클라우드 필터 쿠션 기획 세트와 쿨톤 블러셔 제품 정보입니다.",
-      "url": "https://toss.im/_m/hFjECxre",
-      "source": "toss.im",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-20T12:16:11Z",
-      "storyKey": "에뛰드클라우드필터쿠션본품미니쿠션기획세트21호아이보리1개벌룬인치크블러셔점핑쿨1개",
-      "isNew": true
-    },
-    {
-      "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\"",
-      "summary": "중국사회과학원 부원장이 내년도 경제성장률을 4.5~4.6% 수준으로 전망했습니다.",
-      "url": "https://www.yna.co.kr/amp/view/AKR20261220055100083",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-20T12:11:16Z",
-      "storyKey": "사회과학원부원장내년경제성장률4546전망",
-      "isNew": true
-    },
-    {
-      "title": "아이폰을 소유하고 계십니까? 애플의 2.5억 달러 보상금 중 당신의 몫을 청구하세요",
-      "summary": "특정 아이폰 모델 소유자들이 애플의 집단소송 합의금 2.5억 달러 중 일부를 청구할 수 있게 되었습니다.",
-      "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/",
-      "source": "USA Today",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-20T11:04:00Z",
-      "storyKey": "ownoneoftheseiphonesclaimyourshareofapples250m",
-      "isNew": true
-    },
-    {
-      "title": "김민규 22점·이주영 7어시스트…프로농구 가스공사 5연승 질주",
-      "summary": "한국가스공사가 젊은 선수들의 활약에 힘입어 선두 정관장을 꺾고 5연승을 달렸습니다.",
-      "url": "https://www.yna.co.kr/view/AKR20261220039351007",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-20T10:02:25Z",
-      "storyKey": "김민규22점이주영7어시스트프로농구가스공사5연승질주종합",
-      "isNew": false
-    },
-    {
-      "title": "200억 기부한 장나라, 주담대로 산 ‘10억 아파트’ 전액 상환..23년 걸렸다",
-      "summary": "200억 원을 기부한 배우 장나라가 주택담보대출로 구매한 10억 원대 아파트의 대출을 23년 만에 모두 갚았습니다.",
-      "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/GJQTCN3CGM2TEYZXGNQTAYRSGE/",
-      "source": "Chosunbiz",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-20T10:02:00Z",
-      "storyKey": "200억기부한장나라주담대로산10억아파트전액상환23년걸렸다oh쎈이슈",
-      "isNew": false
-    },
-    {
-      "title": "S&P 500, 나스닥, 다우 전망: 월스트리트 반등 주춤—앞으로 다가올 중요 지지선 테스트",
-      "summary": "월스트리트 증시의 반등세가 주춤한 가운데 주요 지수들이 중요한 지지선 테스트를 앞두고 있습니다.",
-      "url": "https://www.stonex.com/en-gb/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-falters-critical-support-tests-ahead/",
-      "source": "www.stonex.com",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-20T09:46:57Z",
-      "storyKey": "sp500nasdaqdowforecastwallstreetreboundfalterscriticalsupporttestsahead",
-      "isNew": false
-    },
-    {
-      "title": "티모시 샬라메, ‘SNL’ 진행하며 AI 안전 장치 마련 촉구",
-      "summary": "배우 티모시 샬라메가 SNL 방송 중 인공지능 기술에 대한 안전 장치 마련을 공개적으로 촉구했습니다.",
-      "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
-      "source": "NBC News",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-20T07:59:00Z",
-      "storyKey": "timothechalametcallsforaiguardrailswhilehostingsnl",
-      "isNew": false
-    },
-    {
-      "title": "현직 때 “행정·사법부 견제 수단” 탄핵소추권 인정한 조희대 대리인, 어떤 논리 펼까···21일 답변서 제출",
-      "summary": "조희대 대법원장 측 대리인단이 탄핵심판과 관련해 21일 답변서를 제출하며 본격적인 법리 다툼에 나섭니다.",
-      "url": "https://www.khan.co.kr/article/202612201622001",
+      "title": "“23일 신촌서 총궐기 국회로”…30개 대학 총학, 조희대 탄핵 반대 행진 나선다",
+      "summary": "30개 대학 총학생회 연합이 조희대 대법원장 탄핵에 반대하며 23일 신촌에서 총궐기 행진을 벌이기로 했다.",
+      "url": "https://www.khan.co.kr/article/202612202258001",
       "source": "경향신문",
       "country": "한국",
       "category": "정치",
-      "publishedAt": "2026-12-20T07:22:00Z",
-      "storyKey": "현직때행정사법부견제수단탄핵소추권인정한조희대대리인어떤논리펼까21일답변서제출",
-      "isNew": false
+      "publishedAt": "2026-12-20T13:58:00Z",
+      "storyKey": "23일신촌서총궐기국회로30개대학총학조희대탄핵반대행진나선다",
+      "isNew": true
+    },
+    {
+      "title": "스완지시티 엄지성, 리그 6호골",
+      "summary": "스완지시티의 엄지성이 2경기 연속골을 터뜨리며 시즌 6호골을 기록했다.",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8743611",
+      "source": "KBS 뉴스",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-20T12:24:00Z",
+      "storyKey": "스완지시티엄지성리그6호골",
+      "isNew": true
     },
     {
       "title": "실험값이라더니… 세계 과학 논문 744편서 ‘컴퓨터 난수’ 흔적",
-      "summary": "세계 여러 과학 논문의 실험값에서 컴퓨터가 생성한 난수의 흔적이 발견되었습니다.",
+      "summary": "세계 과학 논문 744편에서 컴퓨터로 생성한 난수의 흔적이 발견됐다.",
       "url": "https://www.chosun.com/economy/tech_it/2026/12/20/5ZG6DZDLS5GRDABEH2OYGST54Y/",
       "source": "조선일보",
       "country": "한국",
@@ -288,95 +310,73 @@
       "isNew": false
     },
     {
-      "title": "유가 상승에 증시 충격…코스피·코스닥 5%대 하락 마감",
-      "summary": "유가 상승의 여파로 국내 증시의 코스피와 코스닥 지수가 5%대 급락세를 보이며 마감했습니다.",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8619440&ref=A",
-      "source": "KBS 뉴스",
-      "country": "한국",
-      "category": "주식",
-      "publishedAt": "2026-12-20T00:13:16Z",
-      "storyKey": "유가상승에증시충격코스피코스닥5대하락마감",
+      "title": "스페이스X, 플로리다에서 아마존 인터넷 위성 24기 궤도 발사",
+      "summary": "스페이스X가 플로리다에서 로켓을 이용해 아마존의 저궤도 인터넷 위성 24기를 우주 궤도로 발사했다.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+      "source": "Space",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-19T15:07:51Z",
+      "storyKey": "spacexlaunches24amazoninternetsatellitestoorbitfromfloridavideophotos",
       "isNew": true
     },
     {
-      "title": "로마 우주망원경이 포착한 첫 번째 이미지가 밝은 미래를 예고한다",
-      "summary": "나사의 로마 우주망원경이 은하계 이웃의 수천만 개 별을 담은 놀라운 첫 우주 이미지를 공개했습니다.",
-      "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
-      "source": "Phys.org",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-19T20:00:02Z",
-      "storyKey": "firstimagesfromromantelescopeforetellbrightfuture",
-      "isNew": false
-    },
-    {
-      "title": "오픈AI의 스카이다이브 내부에 숨겨진 보안 악몽",
-      "summary": "오픈AI의 신기술 '스카이다이브'의 출시를 두고 보안 문제와 찬반 양론이 팽팽하게 맞서고 있습니다.",
-      "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
-      "source": "Axios",
+      "title": "최초의 오픈소스 AV2 인코더인 SVT-AV2 테스트 출시",
+      "summary": "인텔이 지원하는 최초의 오픈소스 AV2 비디오 인코더인 SVT-AV2가 테스트용으로 공개되었다.",
+      "url": "https://www.phoronix.com/news/SVT-AV2-Available",
+      "source": "Phoronix",
       "country": "미국",
       "category": "기술",
-      "publishedAt": "2026-12-19T15:09:09Z",
-      "storyKey": "thesecuritynightmarehidinginsideopenaisskydive",
-      "isNew": false
-    },
-    {
-      "title": "침해는 했는데 배상은 2달러…애플 특허소송 반전",
-      "summary": "애플의 특허 침해 소송에서 법원이 특허 침해를 인정하면서도 배상액은 단 2달러로 판결했습니다.",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01990966645680160&mediaCodeNo=257",
-      "source": "이데일리",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-19T02:47:25Z",
-      "storyKey": "침해는했는데배상은2달러애플특허소송반전",
-      "isNew": false
+      "publishedAt": "2026-12-19T14:39:00Z",
+      "storyKey": "svtav2availablefortestingasfirstopensourceav2encoder",
+      "isNew": true
     }
   ],
   "briefing": [
-    "미국 상원에서 반도체 수출 통제 법안과 대학 스포츠 보호법 등 주요 입법 처리가 활발히 진행되고 있습니다.",
-    "국내 대학가와 정치권을 중심으로 사법부 관련 탄핵 및 이전 공방 등 정치적 갈등이 확산하고 있습니다.",
-    "유가 상승과 지정학적·정책적 변동성으로 인해 국내외 증시가 불안정한 흐름을 보이고 있습니다."
+    "생성형 AI의 급격한 확산과 해킹 위협에 대응하여 미국과 한국 등 각국에서 규제 입법, 보안 강화 및 산업계 공동 대응이 활발하게 이뤄지고 있다.",
+    "한국은 대통령의 외교 순방 후 국내 현안 및 공공기관 이전 문제가 부각되고 있으며, 대학가의 정치적 반대 집회와 프로야구의 FA 계약 등 다양한 사회·스포츠 이슈가 이어지고 있다.",
+    "미국에서는 국방예산안 처리 난항과 AI 칩 수출 통제 법안 추진을 비롯해 주식 시장의 전망, 그리고 대형 문화 콘텐츠의 흥행과 과학 기술 성과가 주목받고 있다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "미국 국방 예산 법안 처리가 무산되고 한국 대학가에서는 대법원장 탄핵 규탄 집회가 전국으로 확산하고 있습니다."
+      "summary": "미국 상원의 국방예산안 처리가 무산되고 한국에서는 대통령의 순방 외교 및 대법원장 탄핵 반대 대학가 총궐기가 추진되고 있다."
     },
     {
       "category": "경제",
-      "summary": "미국 상원에서 반도체 수출 통제 법안이 통과되었으며 중국은 내년 경제성장률을 4.5~4.6%로 전망했습니다."
+      "summary": "미국 상원이 AI 칩 수출 통제 법안을 통과시켰으며, 한국에서는 공공기관 지방 이전 및 서민금융 지원 방안을 두고 논의가 이어지고 있다."
     },
     {
       "category": "기술",
-      "summary": "오픈AI가 AI 반도체 추론 소프트웨어를 빠르게 개발하고 최적화하는 등 기술 혁신이 이어지고 있습니다."
+      "summary": "인텔이 지원하는 최초의 오픈소스 AV2 비디오 인코더인 SVT-AV2가 테스트용으로 공개되며 영상 압축 기술 발전이 기대된다."
     },
     {
       "category": "문화",
-      "summary": "영화 '어벤져스: 둠스데이'가 개봉 주말 최고 흥행 기록을 세우며 박스오피스 신기원을 열었습니다."
+      "summary": "영화 '어벤져스: 둠스데이'가 개봉 주말에 기록적인 흥행을 거둔 한편, 방송가에서는 AI 안전장치 마련을 촉구하는 목소리가 나왔다."
     },
     {
       "category": "스포츠",
-      "summary": "프로야구 선수 김호령이 55억 원에 이적하고 한국가스공사 농구단이 연승을 기록했습니다."
+      "summary": "프로축구 스완지시티의 엄지성이 2경기 연속 골로 활약했고, 프로야구 키움은 대형 FA 계약을 체결했으며 미 프로풋볼(NFL) 경기는 무승부로 끝났다."
     },
     {
       "category": "과학",
-      "summary": "나사의 로마 우주망원경이 첫 우주 이미지를 공개하고 파킨슨병 치료 연구에 진전이 있었습니다."
+      "summary": "자외선 촉매를 이용해 영원한 화학물질을 파괴하는 기술이 개발된 반면, 다수의 과학 논문에서는 컴퓨터 난수 흔적이 발견되기도 했다."
     },
     {
       "category": "IT",
-      "summary": "AI 도입으로 사이버 보안 환경이 변화하는 가운데 관련 소프트웨어와 보안 이슈가 주목받고 있습니다."
+      "summary": "AI 기반 신원 공격과 해킹 위협이 커지면서 사이버보안 및 공간정보산업의 데이터·소프트웨어 중심 전환이 주목받고 있다."
     },
     {
       "category": "주식",
-      "summary": "유가 상승과 증시 충격으로 코스피와 코스닥이 급락하고 월스트리트 증시가 조정 양상을 보였습니다."
+      "summary": "월스트리트의 반등세가 주춤하며 S&P 500과 주요 지수가 지지선 테스트를 앞두고 2027년 시장 전망에 대한 분석이 엇갈리고 있다."
     },
     {
       "category": "사회",
-      "summary": "상가 불법 촬영 사건 은폐와 현대 사회의 인간관계 단절 문제가 사회적 공분을 사고 있습니다."
+      "summary": "이 대통령이 귀국 후 국정동력 고심에 나섰고, 연결된 사회 속 단절된 관계를 조명하는 보도와 대학가의 사법부 관련 집회가 예고됐다."
     },
     {
       "category": "AI",
-      "summary": "엔비디아 등 AI 주식 투자 관심과 함께 LG의 AI 농장 투자 검토 등 산업 적용이 가속화되고 있습니다."
+      "summary": "AI 연구소 청문회 요구와 카드업계의 AI 결제 공동 대응, 그리고 뉴욕시의 AI 호불황 대비 등 AI 기술의 영향력이 다방면으로 확대되고 있다."
     }
   ]
 }
