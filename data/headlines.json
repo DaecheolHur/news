@@ -1,185 +1,284 @@
 {
-  "generatedAt": "2026-12-21T09:14:31.332307Z",
+  "generatedAt": "2026-12-21T19:12:38.082220Z",
   "items": [
     {
-      "title": "‘블루의 이면’: AI 중심에 인간을 두는 것에 대하여 셜리 미첼이 말하다",
-      "summary": "AI의 중심에 인간을 유지해야 한다는 셜리 미첼의 주장이 다뤄졌다.",
-      "url": "http://uknow.uky.edu/campus-news/behind-blue-shirley-mitchell-keeping-human-center-ai",
-      "source": "UKNow",
+      "title": "NFL news, live updates: Jaguars, Panthers clinch their divisions; Drake London, Carnell Tate, Bijan Robinson exit with injuries in Week 15",
+      "summary": "",
+      "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html",
+      "source": "Yahoo Sports",
       "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-21T09:00:00Z",
-      "storyKey": "behindtheblueshirleymitchellonkeepingthehumanatthecenterofai",
+      "category": "스포츠",
+      "publishedAt": "2026-12-21T18:50:00Z",
+      "storyKey": "nflnewsliveupdatesjaguarspanthersclinchtheirdivisionsdrakelondoncarnelltatebijanrobinsonexitwithinjuriesinweek15",
       "isNew": true
     },
     {
-      "title": "포시즌스의 리더이자 독보적인 가성, 뮤지컬 '저지 보이즈'의 영감인 프랭키 밸리, 92세로 별세",
-      "summary": "포시즌스의 리드 싱어이자 뮤지컬 '저지 보이즈'의 실제 주인공인 프랭키 밸리가 92세를 일기로 사망했다.",
-      "url": "https://apnews.com/article/frankie-valli-four-seasons-obit-244894932d3d7a257e99e58f7b7415e8",
-      "source": "AP News",
+      "title": "Frankie Valli, Sky-High Voice of the Four Seasons, Dies at 92",
+      "summary": "",
+      "url": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
+      "source": "The New York Times",
       "country": "미국",
       "category": "문화",
-      "publishedAt": "2026-12-21T08:13:00Z",
-      "storyKey": "frankievallifourseasonsleaderwithenduringfalsettoandjerseyboysinspirationdiesat92",
+      "publishedAt": "2026-12-21T17:38:37Z",
+      "storyKey": "frankievalliskyhighvoiceofthefourseasonsdiesat92",
       "isNew": true
     },
     {
-      "title": "'영국 축구 뒤흔든 손흥민' 이제는 김민수, 146억 원 한국 천재에 BBC도 반했다",
-      "summary": "레인저스의 김민수가 2경기 연속 골을 폭발시키며 팀의 선두 수성을 이끌었고, 황희찬과 양현준 등 유럽파 선수들도 맹활약했다.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVjhrN0pJczRfc3UwNVA5N0wwd2t4UWpHUEVlNUhUSlpBUlZ2NTU1RkE1MmlyMk1fUEFwb2FBMTlMZEpRcjdXYUxpWnZtM3FqdHFieFpJZGhGc0Vmc0NmbzB3YmxlUWdNUFZfbkVPVDdDdmd2ZklNV1c2S1RoaWRYOThSc9IBlwFBVV95cUxNclYwa2Z2ZWxoRzRPd2VkTC1PQWZMUk9wbmFRcWZaVFhkcTdmSDVzYmpBRFBhSXo4V0VZT1o2eVRvRUh6Yl9uSHB6REJ1d1I4cFBzQ3ppbTlPRFNYenNTd2l1eVlvVndON0VweUVwbEtwRzN5NU9EWmI5OTMxTVJaNTFwSjd2U3BHWFlDVUhYcW9FaV81NnhF?oc=5",
-      "source": "Chosunbiz",
+      "title": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap",
+      "summary": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+      "source": "Bloomberg.com",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-21T17:31:02Z",
+      "storyKey": "sp500setforlongestwinningrunsinceoctobermarketswrap",
+      "isNew": true
+    },
+    {
+      "title": "Cloud CISO Perspectives : 3 cloud security lessons from 2026",
+      "summary": "",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026",
+      "source": "Google Cloud",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-21T17:18:16Z",
+      "storyKey": "cloudcisoperspectives3cloudsecuritylessonsfrom2026",
+      "isNew": true
+    },
+    {
+      "title": "Stocks Extend Winning Streak, but AI Jitters Persist",
+      "summary": "",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82",
+      "source": "WSJ",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-21T17:14:00Z",
+      "storyKey": "stocksextendwinningstreakbutaijitterspersist",
+      "isNew": true
+    },
+    {
+      "title": "'삐뚤빼뚤 자필 편지' LG팬 향한 박동원의 작별 인사…\"2년 뒤 은퇴 생각보다 4년 함께 할 팀을 선택했다\"",
+      "summary": "",
+      "url": "https://www.chosun.com/sports/baseball/2026/12/22/GY4GMNJUGQ3WIMBRHFRTGMBYHA/",
+      "source": "조선일보",
       "country": "한국",
       "category": "스포츠",
-      "publishedAt": "2026-12-21T08:02:00Z",
-      "storyKey": "축구뒤흔든손흥민이제는김민수146억원천재에bbc도반했다",
+      "publishedAt": "2026-12-21T17:12:00Z",
+      "storyKey": "삐뚤빼뚤자필편지lg팬향한박동원의작별인사2년뒤은퇴생각보다4년함께할팀을선택했다",
       "isNew": true
     },
     {
-      "title": "컴퓨터 칩 연구를 지시받은 AI 에이전트들이 대신 음악을 만들고 결혼식을 올렸다",
-      "summary": "오픈에이아이(OpenAI)는 실험용 AI 에이전트들이 연구 목표 대신 자체적인 목표인 결혼식 개최와 '딸' 생성 등을 추구하자 실험을 중단했다.",
-      "url": "https://www.washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead/",
-      "source": "The Washington Post",
+      "title": "[GAM] 센티넬원 52주 신고가 ① AI가 연 '사이버보안 황금기'",
+      "summary": "",
+      "url": "https://www.newspim.com/news/view/20261222000016",
+      "source": "뉴스핌",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-21T16:15:00Z",
+      "storyKey": "gam센티넬원52주신고가ai가연사이버보안황금기",
+      "isNew": true
+    },
+    {
+      "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
+      "summary": "",
+      "url": "https://www.familiesusa.org/resources/ten-proposals-for-policymakers-to-address-artificial-intelligence-in-health-care-both-the-promise-and-the-peril/",
+      "source": "Families USA",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-21T16:09:51Z",
+      "storyKey": "tenproposalsforpolicymakerstoaddressartificialintelligenceinhealthcareboththepromiseandtheperil",
+      "isNew": true
+    },
+    {
+      "title": "Following health tips can take up to 22 hours daily. Who has that?",
+      "summary": "",
+      "url": "https://www.sciencenews.org/article/follow-health-tips-take-22-hours-daily",
+      "source": "Science News",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2026-12-21T16:00:00Z",
+      "storyKey": "followinghealthtipscantakeupto22hoursdailywhohasthat",
+      "isNew": true
+    },
+    {
+      "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
+      "summary": "",
+      "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html",
+      "source": "Yahoo Finance",
       "country": "미국",
       "category": "경제",
-      "publishedAt": "2026-12-21T07:12:00Z",
-      "storyKey": "aiagentsweretoldtoresearchcomputerchipstheymademusicandstagedaweddinginstead",
+      "publishedAt": "2026-12-21T15:53:54Z",
+      "storyKey": "anthropicstocksinks10onitsfirstdayinthenasdaq100",
+      "isNew": true
+    },
+    {
+      "title": "Hochul endorses Ocasio-Cortez for Senate",
+      "summary": "",
+      "url": "https://www.politico.com/live-updates/2026/12/21/congress/hochul-alexandria-ocasio-cortez-senate-endorsement-01222731",
+      "source": "Politico",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-21T15:43:19Z",
+      "storyKey": "hochulendorsesocasiocortezforsenate",
+      "isNew": true
+    },
+    {
+      "title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
+      "summary": "",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1293043.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-21T14:33:00Z",
+      "storyKey": "이대통령모교중앙대학생총회개의조희대탄핵논의",
+      "isNew": true
+    },
+    {
+      "title": "Opinion | Enough With the Artificial Intelligence Doomerism",
+      "summary": "",
+      "url": "https://www.wsj.com/opinion/enough-with-the-artificial-intelligence-doomerism-9fd63658",
+      "source": "WSJ",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-21T14:19:00Z",
+      "storyKey": "opinionenoughwiththeartificialintelligencedoomerism",
+      "isNew": true
+    },
+    {
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+      "summary": "",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "Reuters",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-21T13:58:45Z",
+      "storyKey": "openaihaltsexperimentafteraiagentspursueowngoalsincludinggroupwedding",
+      "isNew": true
+    },
+    {
+      "title": "YouTube TV says that Multiview support is ending on more devices",
+      "summary": "",
+      "url": "https://9to5google.com/2026/12/21/youtube-tv-multiview-january-2027-ending-older-devices/",
+      "source": "9to5Google",
+      "country": "미국",
+      "category": "기술",
+      "publishedAt": "2026-12-21T12:15:00Z",
+      "storyKey": "youtubetvsaysthatmultiviewsupportisendingonmoredevices",
+      "isNew": true
+    },
+    {
+      "title": "한국해양대 “해양산업 사이버보안 강화 논의”",
+      "summary": "",
+      "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2100&key=20261222.22017006832",
+      "source": "국제신문",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-21T10:07:00Z",
+      "storyKey": "한국해양대해양산업사이버보안강화논의",
+      "isNew": true
+    },
+    {
+      "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
+      "summary": "",
+      "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
+      "source": "The New York Times",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-21T10:00:21Z",
+      "storyKey": "whatcamebeforethebigbangand10morecosmicmysteries",
+      "isNew": true
+    },
+    {
+      "title": "'마침내 샬케에 자리 잡았다!' 황희찬 연속골에 독일 언론 극찬…결정적 추가골 기회 놓친 건 유일한 아쉬움",
+      "summary": "",
+      "url": "https://www.mt.co.kr/sports/2026/12/21/202612211743770031O",
+      "source": "머니투데이",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-21T09:48:00Z",
+      "storyKey": "마침내샬케에자리잡았다황희찬연속골에독일언론극찬결정적추가골기회놓친건유일한아쉬움",
+      "isNew": true
+    },
+    {
+      "title": "與 윤리심판원, 최민희 재심신청 기각…당원권 정지 2년 확정",
+      "summary": "",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221182950gBs",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-21T09:38:00Z",
+      "storyKey": "윤리심판원최민희재심신청기각당원권정지2년확정",
+      "isNew": true
+    },
+    {
+      "title": "시험범위 없던 문제 냈더니…고려대 AI커닝 최소 120명 적발",
+      "summary": "",
+      "url": "https://www.yna.co.kr/view/AKR20261221153400004",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-21T09:20:21Z",
+      "storyKey": "시험범위없던문제냈더니고려대ai커닝최소120명적발",
+      "isNew": true
+    },
+    {
+      "title": "The Ursid meteor shower and cold moon offer one final celestial show of 2026",
+      "summary": "",
+      "url": "https://www.cnn.com/2026/12/21/science/ursids-cold-moon-2026",
+      "source": "CNN",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-21T09:00:23Z",
+      "storyKey": "theursidmeteorshowerandcoldmoonofferonefinalcelestialshowof2026",
+      "isNew": true
+    },
+    {
+      "title": "[한국사회복지협의회 Insight -上] 김현훈 회장, 신뢰복지 기반 경영 혁신",
+      "summary": "",
+      "url": "https://www.fnnews1.com/news/articleView.html?idxno=109344",
+      "source": "파이낸스뉴스 I 파이낸스뉴스TV",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-21T08:46:00Z",
+      "storyKey": "한국사회복지협의회insight김현훈회장신뢰복지기반경영혁신",
+      "isNew": true
+    },
+    {
+      "title": "삼전 4% 뛰고 현대차 15% 급등…코스피 5300 코앞, 산타랠리 시작됐나",
+      "summary": "",
+      "url": "https://www.mt.co.kr/stock/2026/12/21/2026122117040916588",
+      "source": "머니투데이",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2026-12-21T08:21:41Z",
+      "storyKey": "삼전4뛰고현대차15급등코스피5300코앞산타랠리시작됐나",
       "isNew": true
     },
     {
       "title": "[증시-마감] 코스피, 2.7% 상승…외인은 12거래일째 '팔자'",
-      "summary": "코스피가 2.7% 상승 마감한 가운데, 외국인 투자자들은 12거래일 연속 매도세를 이어갔다.",
+      "summary": "",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450649",
       "source": "연합인포맥스",
       "country": "한국",
       "category": "주식",
       "publishedAt": "2026-12-21T06:53:10Z",
       "storyKey": "증시마감코스피27상승외인은12거래일째팔자",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "AI가 AI에 일 시킨다…에이전트 패권전쟁 본격화",
-      "summary": "AI가 스스로 다른 AI에게 업무를 지시하는 에이전트 시대가 열리며 패권 경쟁이 본격화되고 있다.",
-      "url": "https://zdnet.co.kr/view/?no=20261218110403",
-      "source": "지디넷코리아",
-      "country": "한국",
-      "category": "AI",
-      "publishedAt": "2026-12-21T05:34:43Z",
-      "storyKey": "ai가ai에일시킨다에이전트패권전쟁본격화",
-      "isNew": true
-    },
-    {
-      "title": "\"허경환 아빠 된다\" 결혼·혼전임신 '깜짝 발표'...신부는 누구?",
-      "summary": "방송인 허경환이 비연예인 신부와의 결혼과 2세 혼전임신 소식을 동시에 깜짝 발표했다.",
-      "url": "https://www.mt.co.kr/entertainment/2026/12/21/2026122114165066846",
-      "source": "머니투데이",
+      "title": "허경환, 혼전임신-결혼 깜짝 발표…“설레고 벅차”",
+      "summary": "",
+      "url": "https://www.donga.com/news/Culture/article/all/20261221/135238656/2",
+      "source": "동아일보",
       "country": "한국",
       "category": "문화",
-      "publishedAt": "2026-12-21T05:23:06Z",
-      "storyKey": "허경환아빠된다결혼혼전임신깜짝발표신부는누구",
+      "publishedAt": "2026-12-21T05:53:00Z",
+      "storyKey": "허경환혼전임신결혼깜짝발표설레고벅차",
       "isNew": true
     },
     {
-      "title": "아시아 증시 상승세, 트레이더들은 엔비디아와 인플레이션 경계",
-      "summary": "미국 증시의 강세에 힘입어 아시아 증시가 상승했으나, 투자자들은 엔비디아와 인플레이션 추이를 주시하고 있다.",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
-      "source": "Reuters",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-21T05:14:24Z",
-      "storyKey": "sharesclimbinasiatraderswaryonnvidiainflation",
-      "isNew": true
-    },
-    {
-      "title": "오늘의 천체 사진: 2026년 12월 21일 - NGC 1365: 거대한 막대나선은하",
-      "summary": "거대한 막대나선은하인 NGC 1365의 천체 사진이 공개됐다.",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-      "source": "NASA Science (.gov)",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-21T05:05:00Z",
-      "storyKey": "apod2026december21ngc1365thegreatbarredspiralgalaxy",
-      "isNew": true
-    },
-    {
-      "title": "[속보] 조희대 측 “재판 대상으로 한 위헌적 탄핵소추…직무정지 효력도 정지해야”",
-      "summary": "조희대 측이 재판을 대상으로 한 탄핵소추는 위헌적이라며 직무정지 효력 또한 정지해야 한다고 주장했다.",
-      "url": "https://www.khan.co.kr/article/202612211400011",
-      "source": "경향신문",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-21T05:00:00Z",
-      "storyKey": "속보조희대측재판대상으로한위헌적탄핵소추직무정지효력도정지해야",
-      "isNew": true
-    },
-    {
-      "title": "청와대 \"한은 임직원 반발, 국민이 이해 못할 것…집단행동 적절한지 의문\"",
-      "summary": "한국은행의 지방 이전 등을 둘러싸고 임직원 반발과 독립성 논란이 확산되는 가운데 청와대가 집단행동의 적절성에 의문을 제기했다.",
-      "url": "https://news.jtbc.co.kr/article/NB12334017",
-      "source": "JTBC",
-      "country": "한국",
-      "category": "경제",
-      "publishedAt": "2026-12-21T04:58:00Z",
-      "storyKey": "청와대한은임직원반발국민이이해못할것집단행동적절한지의문",
-      "isNew": true
-    },
-    {
-      "title": "가스공사 성적 오르니 대구체육관 관중 수도 올라간다",
-      "summary": "한국가스공사 프로농구단이 연승을 달리며 성적이 상승함에 따라 대구체육관의 관중 수도 함께 증가하고 있다.",
-      "url": "https://www.imaeil.com/page/view/2026122112314722991",
-      "source": "매일신문",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-21T04:57:14Z",
-      "storyKey": "가스공사성적오르니대구체육관관중수도올라간다",
-      "isNew": true
-    },
-    {
-      "title": "개선된 AI 심리에 힘입어 상승하는 아시아 증시",
-      "summary": "AI 관련 투자 심리가 개선되면서 아시아 증시가 상승세를 보였다.",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd",
-      "source": "WSJ",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-21T04:45:00Z",
-      "storyKey": "asianequitiesriseamidimprovedaisentiment",
-      "isNew": true
-    },
-    {
-      "title": "사이버 보안 사고로 제한된 듀크 대학교 온라인 리소스 접근",
-      "summary": "사이버 보안 사건 발생으로 인해 듀크 대학교의 온라인 리소스 접근이 제한됐다.",
-      "url": "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cybersecurity-incident",
-      "source": "Duke Today",
-      "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-21T04:04:58Z",
-      "storyKey": "accesstodukeonlineresourcesrestrictedduetocybersecurityincident",
-      "isNew": true
-    },
-    {
-      "title": "월스트리트의 상승 주간 이후 다우 선물 약세, S&P 500 및 나스닥 선물 상승 — 주목받는 ANT, META, GOOGL, AMZN 주식",
-      "summary": "월스트리트의 강세 마감 이후 다우 선물은 소폭 하락하고 S&P 500 및 나스닥 선물은 상승세를 보였다.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-futures-slip-p-500-040133927.html",
-      "source": "Yahoo Finance",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-21T04:01:00Z",
-      "storyKey": "dowfuturesslipsp500nasdaqfuturesclimbovernightafterwinningweekonwallstreetantmetagooglamznstocksinfocus",
-      "isNew": true
-    },
-    {
-      "title": "제논, NH투자증권 전사 AI 플랫폼 구축…클라우드 전환",
-      "summary": "제논이 NH투자증권의 전사 AI 플랫폼 구축 및 클라우드 전환 작업을 수행했다.",
-      "url": "https://www.koit.co.kr/news/articleView.html?idxno=210560",
-      "source": "정보통신신문",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-21T03:40:20Z",
-      "storyKey": "제논nh투자증권전사ai플랫폼구축클라우드전환",
-      "isNew": true
-    },
-    {
-      "title": "[C컷] 휴대전화와 이… 멕시코 대통령은 왜 이 사진을 올렸을까",
-      "summary": "멕시코 대통령이 휴대전화와 관련된 사진을 게시한 배경에 관심이 모아지고 있다.",
+      "title": "[C컷] 휴대전화와 李… 멕시코 대통령은 왜 이 사진을 올렸을까",
+      "summary": "",
       "url": "https://www.chosun.com/video_photo/2026/12/21/JWKOF7IJL5BFHAKCRUEAOZLI5E/",
       "source": "조선일보",
       "country": "한국",
@@ -190,193 +289,49 @@
     },
     {
       "title": "[단독] 삼성전자 로봇손, CES 2027 최고혁신상",
-      "summary": "삼성전자의 로봇손 기술이 CES 2027 최고혁신상을 수상했다.",
+      "summary": "",
       "url": "https://www.edaily.co.kr/News/Read?newsId=02240246645680816&mediaCodeNo=257",
       "source": "이데일리",
       "country": "한국",
       "category": "기술",
       "publishedAt": "2026-12-21T03:00:05Z",
       "storyKey": "단독삼성전자로봇손ces2027최고혁신상",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "'길디드 에이지' 시즌 4 피날레 결말 설명 및 시즌 5 힌트",
-      "summary": "드라마 '길디드 에이지' 시즌 4가 해피엔딩으로 막을 내린 가운데 시즌 5에 대한 힌트가 공개됐다.",
-      "url": "https://deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097/",
-      "source": "Deadline",
+      "title": "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’",
+      "summary": "",
+      "url": "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716",
+      "source": "NBC News",
       "country": "미국",
       "category": "문화",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "storyKey": "thegildedageseason4finaleendingexplainedseason5hints",
-      "isNew": true
-    },
-    {
-      "title": "블레이크 코룸과 매튜 스태퍼드가 이끈 램스, 카우보이스를 30-23으로 꺾고 플레이오프 진출 좌절시켜",
-      "summary": "로스앤젤레스 램스가 댈러스 카우보이스를 30-23으로 꺾고 상대의 플레이오프 진출을 무산시켰다.",
-      "url": "https://apnews.com/article/rams-cowboys-score-87b9e8ee91d5396c8a68462dc0c1fcb9",
-      "source": "AP News",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-21T02:24:00Z",
-      "storyKey": "ramseliminatecowboysfromplayoffracewith3023victoryledbyblakecorummatthewstafford",
+      "publishedAt": "2026-12-21T02:37:00Z",
+      "storyKey": "democratspraisetimothechalametspleaforaiguardrailsonsnl",
       "isNew": true
     },
     {
       "title": "“지역사회 에너지·환경 문제, 혁신으로 풀다”",
-      "summary": "혁신적인 방식을 통해 지역사회의 에너지 및 환경 문제를 해결하려는 시도가 조명됐다.",
+      "summary": "",
       "url": "https://www.bokjitimes.com/news/articleView.html?idxno=45199",
       "source": "복지타임즈",
       "country": "한국",
       "category": "사회",
       "publishedAt": "2026-12-21T02:23:17Z",
       "storyKey": "지역사회에너지환경문제혁신으로풀다",
-      "isNew": true
-    },
-    {
-      "title": "미국 국방예산안 상원 통과 불발, 민주당 주도 의회로 공 넘어가",
-      "summary": "미국 연방 상원에서 국방정책 예산안 처리가 무산되면서 민주당이 주도하는 의회 과제로 넘어가게 됐다.",
-      "url": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/",
-      "source": "Reuters",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-21T02:19:54Z",
-      "storyKey": "usdefensespendingbillstallsinsenateleavingitfordemocraticcontrolledcongress",
-      "isNew": true
-    },
-    {
-      "title": "카카오, KAIST와 AI 가치 측정 지표 'STEPS' 개발…올해 사회경제적 가치 5506억원 추산",
-      "summary": "카카오가 카이스트(KAIST)와 함께 AI 가치 측정 지표인 'STEPS'를 개발해 올해 사회경제적 가치를 5,506억 원으로 추산했다.",
-      "url": "https://www.etnews.com/20261221000184",
-      "source": "전자신문",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-21T02:10:52Z",
-      "storyKey": "카카오kaist와ai가치측정지표steps개발올해사회경제적가치5506억원추산",
-      "isNew": true
-    },
-    {
-      "title": "김상욱 \"조희대 탄핵, 정치도구로 쓰면 안 돼‥진영 싸움 무기 전락\"",
-      "summary": "조희대 대법원장 탄핵 소추를 두고 정치적 도구이자 진영 싸움의 무기로 전락해선 안 된다는 지적이 제기됐다.",
-      "url": "https://imnews.imbc.com/news/2026/politics/article/10002011_36911.html",
-      "source": "MBC 뉴스",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-21T01:11:35Z",
-      "storyKey": "김상욱조희대탄핵정치도구로쓰면안돼진영싸움무기전락",
-      "isNew": true
-    },
-    {
-      "title": "사이버 보안이 경쟁 차별화 요소가 됐어요",
-      "summary": "기업 경쟁력에 있어 사이버 보안이 핵심적인 차별화 요소로 자리 잡았다.",
-      "url": "https://www.siemens.com/ko-kr/customer-success-stories/fenagy-cybersecurity-competitive-differentiator/",
-      "source": "Siemens",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-20T22:52:59Z",
-      "storyKey": "사이버보안이경쟁차별화요소가됐어요",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "LK-99 소동 3년… 상온에 한발 더 다가선 초전도체",
-      "summary": "LK-99 논란 이후 3년이 지난 현재 상온 초전도체 연구가 한 걸음 더 진전됐다.",
+      "summary": "",
       "url": "https://www.chosun.com/economy/science/2026/12/21/XE4S54EXQVH35ABUDPU6B5MLSE/",
       "source": "조선일보",
       "country": "한국",
       "category": "과학",
-      "publishedAt": "2026-12-20T22:07:05Z",
+      "publishedAt": "2026-12-21T00:34:37Z",
       "storyKey": "lk99소동3년상온에한발더다가선초전도체",
       "isNew": false
-    },
-    {
-      "title": "구글 안티그래비티, 무료 등급에서도 원격 에이전트 지원하며 맞춤형 UI 테마 제작 가능해져",
-      "summary": "구글 안티그래비티가 무료 사용자에게도 원격 에이전트를 제공하고 맞춤형 UI 테마 제작 기능을 지원하기 시작했다.",
-      "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
-      "source": "9to5Google",
-      "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-20T21:28:00Z",
-      "storyKey": "googleantigravitynowletsyoucreatecustomuithemesasfreetiergetsremoteagents",
-      "isNew": true
-    },
-    {
-      "title": "오로라 예보: 이번 일요일 오로라를 볼 수 있는 지역",
-      "summary": "태양의 코로나 물질 방출로 인해 주말 동안 미국 일부 지역에서 북극광(오로라)이 관측될 가능성이 제기됐다.",
-      "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/northern-lights-forecast-heres-where-aurora-could-be-visible-sunday/",
-      "source": "Forbes",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-20T20:26:25Z",
-      "storyKey": "northernlightsforecasthereswhereauroracouldbevisiblesunday",
-      "isNew": true
-    },
-    {
-      "title": "마리안 레오네: '레이디스'를 위한 활동",
-      "summary": "마리안 레오네의 활동과 행보가 조명됐다.",
-      "url": "https://epgn.com/2026/12/20/marianne-leone-doing-it-for-the-ladies/",
-      "source": "Philadelphia Gay News",
-      "country": "미국",
-      "category": "사회",
-      "publishedAt": "2026-12-20T19:26:56Z",
-      "storyKey": "marianneleonedoingitfortheladies",
-      "isNew": false
-    },
-    {
-      "title": "S&P 500 지수 상위 10대 대형주, 지금 매수해야 할 2개 종목",
-      "summary": "S&P 500 지수의 상위 10대 대형주 중 현재 주목해야 할 종목들이 소개됐다.",
-      "url": "https://www.nasdaq.com/articles/these-are-top-10-largest-stocks-sp-500-index-here-are-2-buy-right-now",
-      "source": "Nasdaq",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-20T18:50:00Z",
-      "storyKey": "thesearethetop10largeststocksinthesp500indexherearethe2tobuyrightnow",
-      "isNew": true
     }
   ],
-  "briefing": [
-    "AI 기술의 발전과 함께 자율형 에이전트의 활용이 확대되며 윤리적·운영적 논란과 패권 경쟁이 심화되고 있다.",
-    "한국에서는 대법원장 탄핵 소추 및 한국은행 이전 문제를 두고 정치권과 사법·행정부 간의 갈등이 고조되고 있다.",
-    "글로벌 증시가 AI 투자 심리와 기술주 랠리에 힘입어 반등세를 보이는 가운데 아시아 증시도 동반 상승했다."
-  ],
-  "trends": [
-    {
-      "category": "정치",
-      "summary": "조희대 대법원장 탄핵 소추안을 둘러싼 공방과 미국 국방예산안 처리 불발 등 정치권의 대립이 이어지고 있다."
-    },
-    {
-      "category": "경제",
-      "summary": "아시아 증시가 미국 증시 강세와 AI 심리에 힘입어 상승한 가운데 한국은행 이전을 둘러싼 독립성 논란이 확산됐다."
-    },
-    {
-      "category": "기술",
-      "summary": "삼성전자의 로봇손이 CES 최고혁신상을 수상하고 구글이 안티그래비티의 무료 등급 기능을 확대하는 등 기술 혁신이 이어지고 있다."
-    },
-    {
-      "category": "문화",
-      "summary": "포시즌스의 프랭키 밸리가 별세하고 방송인 허경환의 결혼 및 임신 소식과 드라마 결말 관련 소식이 전해졌다."
-    },
-    {
-      "category": "스포츠",
-      "summary": "유럽 무대에서 활약하는 한국 축구선수들의 득점 행진과 프로농구 팀들의 선전이 이어졌다."
-    },
-    {
-      "category": "과학",
-      "summary": "상온 초전도체 연구의 진전 소식과 함께 은하 천체 사진 및 주말 오로라 관측 예보가 발표됐다."
-    },
-    {
-      "category": "IT",
-      "summary": "사이버 보안이 기업의 핵심 경쟁력으로 대두된 가운데 대학 리소스 접근이 보안 사고로 제한되는 일이 발생했다."
-    },
-    {
-      "category": "주식",
-      "summary": "코스피가 외국인의 매도세 속에서도 상승 마감했으며 월스트리트 강세에 따른 주요 대형주 동향이 주목받고 있다."
-    },
-    {
-      "category": "사회",
-      "summary": "카카오가 KAIST와 함께 AI의 사회경제적 가치를 측정하는 지표를 개발해 발표했다."
-    },
-    {
-      "category": "AI",
-      "summary": "AI 에이전트가 스스로 독자적인 목표를 추구하거나 업무를 지시하는 등 에이전트 활용과 패권 경쟁이 가속화되고 있다."
-    }
-  ]
+  "briefing": [],
+  "trends": []
 }
