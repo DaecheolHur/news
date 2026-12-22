@@ -1,241 +1,274 @@
 {
-  "generatedAt": "2026-12-22T16:55:39.755767Z",
+  "generatedAt": "2026-12-22T22:07:23.090425Z",
   "items": [
     {
-      "title": "젤다의 전설 영화 첫 트레일러 공개",
-      "summary": "닌텐도가 실사 영화 '젤다의 전설'의 첫 번째 트레일러를 공개하며 하이랄 왕국의 세계관과 링크, 젤다 등의 주요 캐릭터를 선보였다.",
-      "url": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
-      "source": "The Guardian",
+      "title": "California’s AI Power Grab",
+      "summary": "",
+      "url": "https://www.city-journal.org/article/artificial-intelligence-regulation-california",
+      "source": "City Journal",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-22T22:02:06Z",
+      "storyKey": "californiasaipowergrab",
+      "isNew": true
+    },
+    {
+      "title": "\"AI로 전 세계 식물 탄소 흡수량 1시간마다 추정한다\"",
+      "summary": "",
+      "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/249?searchCategory=221&nscvrgSn=262854",
+      "source": "사이언스타임즈",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-22T22:02:01Z",
+      "storyKey": "ai로전세계식물탄소흡수량1시간마다추정한다",
+      "isNew": true
+    },
+    {
+      "title": "U.S. Stocks Fall as AI, War Worries Return",
+      "summary": "",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384",
+      "source": "WSJ",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-22T21:25:00Z",
+      "storyKey": "usstocksfallasaiwarworriesreturn",
+      "isNew": true
+    },
+    {
+      "title": "\"재고 있나요?\" AI 비서 약국 문의쇄도…약사회 대책보니",
+      "summary": "",
+      "url": "https://dailypharm.com/user/news/345959",
+      "source": "데일리팜",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-22T21:06:59Z",
+      "storyKey": "재고있나요ai비서약국문의쇄도약사회대책보니",
+      "isNew": true
+    },
+    {
+      "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시",
+      "summary": "",
+      "url": "https://www.yna.co.kr/view/AKR20261222137600008",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "주식",
+      "publishedAt": "2026-12-22T21:00:05Z",
+      "storyKey": "내년증시전망은증권사들코스피상단75009000제시",
+      "isNew": true
+    },
+    {
+      "title": "‘폐쇄형 美 vs 개방형 中’… AI 패권은 ‘기기-클라우드 협업’과 ‘자율성’",
+      "summary": "",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026122218060180420c8c1c064d_1",
+      "source": "글로벌이코노믹",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-22T20:45:00Z",
+      "storyKey": "폐쇄형vs개방형ai패권은기기클라우드협업과자율성",
+      "isNew": true
+    },
+    {
+      "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
+      "summary": "",
+      "url": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951",
+      "source": "NBC News",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-22T20:44:07Z",
+      "storyKey": "trumpsayshisadministrationwillselltheredcrossheadquartersindctohispresidentiallibraryfoundation",
+      "isNew": true
+    },
+    {
+      "title": "Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials",
+      "summary": "",
+      "url": "https://www.cybersecuritydive.com/news/ivanti-suspends-itsm-cloud-services-ai-attacker-steals-creden/886566/",
+      "source": "Cybersecurity Dive",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-22T20:30:11Z",
+      "storyKey": "ivantisuspendsitsmcloudservicesafteraienabledattackerstealscredentials",
+      "isNew": true
+    },
+    {
+      "title": "The 26 Coolest Scientific Achievements of 2026",
+      "summary": "",
+      "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
+      "source": "The New York Times",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-22T20:09:39Z",
+      "storyKey": "the26coolestscientificachievementsof2026",
+      "isNew": false
+    },
+    {
+      "title": "Nick Cannon reveals staggering amount he once spent on his 12 kids in a single month",
+      "summary": "",
+      "url": "https://pagesix.com/2026/12/22/celebrity-news/nick-cannon-reveals-staggering-amount-he-once-spent-on-his-12-kids-in-single-month/",
+      "source": "Page Six",
       "country": "미국",
       "category": "문화",
-      "publishedAt": "2026-12-22T16:30:00Z",
-      "storyKey": "firsttrailerforthelegendofzeldamoviereleased",
+      "publishedAt": "2026-12-22T19:56:00Z",
+      "storyKey": "nickcannonrevealsstaggeringamountheoncespentonhis12kidsinasinglemonth",
       "isNew": true
     },
     {
-      "title": "박동원이 두산과 계약한 이유와 FA 시장 동향",
-      "summary": "프로야구 FA 시장이 역대 최대 규모를 기록한 가운데, 박동원이 2년 뒤 은퇴 대신 4년 동행을 선택하며 두산 베어스로 이적했다.",
-      "url": "https://www.mt.co.kr/sports/2026/12/23/202612220948778309O",
-      "source": "머니투데이",
-      "country": "한국",
+      "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success",
+      "summary": "",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "Space",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-22T19:50:02Z",
+      "storyKey": "spacexstarshipflight16liveupdatestowercatchspacexcelebratesstarshipdoublelandingsuccess",
+      "isNew": true
+    },
+    {
+      "title": "Nike Weighed Cutting Ties With LeBron James Over Rival Youth Basketball League",
+      "summary": "",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/nike-weighed-dropping-lebron-james-over-ties-to-futures-elite-youth-league",
+      "source": "Bloomberg.com",
+      "country": "미국",
       "category": "스포츠",
-      "publishedAt": "2026-12-22T16:10:00Z",
-      "storyKey": "2년아닌3년연평균금액은lg가더많았다왜박동원은잠실라이벌두산과계약했을까",
+      "publishedAt": "2026-12-22T19:39:02Z",
+      "storyKey": "nikeweighedcuttingtieswithlebronjamesoverrivalyouthbasketballleague",
       "isNew": true
     },
     {
-      "title": "인공지능과 뉴스의 구조조정: 지나 추와의 대화",
-      "summary": "인공지능이 뉴스 산업의 구조조정에 미치는 영향에 대해 다룬 대담 내용이다.",
+      "title": "The Critic’s Notebook by the Editors",
+      "summary": "",
+      "url": "https://newcriterion.com/dispatch/semiquincentennial-thoughts-on-phi-beta-kappa/",
+      "source": "The New Criterion",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2026-12-22T19:32:20Z",
+      "storyKey": "thecriticsnotebookbytheeditors",
+      "isNew": true
+    },
+    {
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "summary": "",
+      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "source": "Ars Technica",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-22T19:30:18Z",
+      "storyKey": "liveactionlegendofzeldagetsfirsttrailer",
+      "isNew": true
+    },
+    {
+      "title": "Microsoft Resolves Xbox Outage, Citing Server Issue",
+      "summary": "",
+      "url": "https://www.wsj.com/tech/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-a1a201e8",
+      "source": "WSJ",
+      "country": "미국",
+      "category": "기술",
+      "publishedAt": "2026-12-22T19:22:00Z",
+      "storyKey": "microsoftresolvesxboxoutagecitingserverissue",
+      "isNew": true
+    },
+    {
+      "title": "EU runs short of options to fend off US chip export curbs",
+      "summary": "",
+      "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/",
+      "source": "POLITICO.eu",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-22T19:09:00Z",
+      "storyKey": "eurunsshortofoptionstofendoffuschipexportcurbs",
+      "isNew": true
+    },
+    {
+      "title": "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move",
+      "summary": "",
+      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+      "source": "Reuters",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-22T18:22:52Z",
+      "storyKey": "wallstretreatsonchipexportcurbsnvidiaextendslossesonspmove",
+      "isNew": true
+    },
+    {
+      "title": "'Artificial' screenwriter says he wants to combat public denial about AI",
+      "summary": "",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088768/artificial-simon-rich",
+      "source": "NPR",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-22T16:27:34Z",
+      "storyKey": "artificialscreenwritersayshewantstocombatpublicdenialaboutai",
+      "isNew": true
+    },
+    {
+      "title": "서울대도 ‘대법원장 탄핵 규탄’ 결의안 통과…이대 등도 밤새 논의중",
+      "summary": "",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1293251.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-22T16:17:00Z",
+      "storyKey": "서울대도대법원장탄핵규탄결의안통과이대등도밤새논의중",
+      "isNew": true
+    },
+    {
+      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+      "summary": "",
       "url": "https://journalistsresource.org/media/artificial-intelligence-and-the-restructuring-of-news-gina-chua/",
       "source": "The Journalist's Resource",
       "country": "미국",
       "category": "AI",
       "publishedAt": "2026-12-22T16:05:31Z",
       "storyKey": "artificialintelligenceandtherestructuringofnewsjrinconversationwithginachua",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "반도체 수출 규제로 AI 관련 주식과 월스트리트 하락",
-      "summary": "엄격해진 반도체 수출 규제가 AI 관련 거래에 충격을 주면서 월스트리트 증시가 하락했다.",
-      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
-      "source": "Reuters",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-22T15:44:14Z",
-      "storyKey": "wallstfallsaschipexportcurbsjoltaitrade",
-      "isNew": true
-    },
-    {
-      "title": "AI가 굴려준다… 뜨거워지는 증권사 ‘로보 연금’ 경쟁",
-      "summary": "증권사들이 인공지능을 활용해 연금을 운용하는 '로보 연금' 서비스 경쟁에 본격적으로 나서고 있다.",
-      "url": "https://www.chosun.com/economy/money/2026/12/23/FSU4MPCMLNB7PA46VEQTGETAXM/",
-      "source": "조선일보",
+      "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발",
+      "summary": "",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450899",
+      "source": "연합인포맥스",
       "country": "한국",
-      "category": "AI",
-      "publishedAt": "2026-12-22T15:35:00Z",
-      "storyKey": "ai가굴려준다뜨거워지는증권사로보연금경쟁",
-      "isNew": true
-    },
-    {
-      "title": "행성협회의 2026년 북클럽 리뷰",
-      "summary": "행성협회가 선정한 2026년 북클럽 도서들에 대한 리뷰 내용이다.",
-      "url": "https://www.planetary.org/articles/2026-book-club-review",
-      "source": "The Planetary Society",
-      "country": "미국",
-      "category": "사회",
-      "publishedAt": "2026-12-22T15:30:00Z",
-      "storyKey": "theplanetarysocietys2026bookclubreview",
-      "isNew": true
-    },
-    {
-      "title": "강화된 반도체 규제 속 4일간의 상승세 꺾이는 미국 증시",
-      "summary": "미국 증시가 더 엄격해진 반도체 규제의 여파로 4일 연속 이어졌던 상승세를 마감할 국면에 놓였다.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-      "source": "Bloomberg.com",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-22T15:12:11Z",
-      "storyKey": "usstockssettosnapfourdayadvanceonstricterchiprules",
-      "isNew": true
-    },
-    {
-      "title": "서울대 등 대학가에서 대법원장 탄핵소추 규탄 결의 잇따라 가결",
-      "summary": "서울대 학생총회에서 대법원장 탄핵소추 규탄안이 찬성 2,310표로 가결되는 등 대학가에서 관련 규탄 결의가 잇따르고 있다.",
-      "url": "https://imnews.imbc.com/news/2026/society/article/10002478_36918.html",
-      "source": "MBC 뉴스",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-22T15:08:55Z",
-      "storyKey": "속보서울대학생총회서대법원장탄핵소추규탄안가결찬성2310표",
-      "isNew": true
-    },
-    {
-      "title": "파이밀버스 릴리즈 파이프라인을 악용한 해커들의 개발자 크리덴셜 타깃 공격",
-      "summary": "해커들이 파이밀버스 릴리즈 파이프라인의 취약점을 악용해 클라우드 및 AI 개발자의 인증 정보를 탈취하려 시도했다.",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "source": "The Hacker News",
-      "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-22T14:53:00Z",
-      "storyKey": "hackersabusepymilvusreleasepipelinetotargetcloudandaidevelopercredentials",
-      "isNew": true
-    },
-    {
-      "title": "미국 의회의 AI 칩 수출 통제 법안 통과로 엔비디아 주가 하락",
-      "summary": "미국 의회를 통과한 AI 칩 수출 통제 법안이 트럼프 대통령의 서명을 앞둔 가운데, 엔비디아를 비롯한 반도체 관련 주가가 하락하고 중국이 보복 경고에 나섰다.",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html",
-      "source": "Yahoo Finance",
-      "country": "미국",
       "category": "경제",
-      "publishedAt": "2026-12-22T14:38:17Z",
-      "storyKey": "nvidiastocksinksleadingthechipsectorlowerasexportbillheadstotrumpsdesk",
+      "publishedAt": "2026-12-22T15:01:36Z",
+      "storyKey": "뉴욕증시반도체수출통제법통과에혼조출발",
       "isNew": true
     },
     {
-      "title": "PFT 선정 2026 NFL 16주차 파워랭킹",
-      "summary": "바이킹스를 상대로 연승을 거두며 상승세를 탄 디트로이트 라이언스를 포함해 NFL 32개 팀의 16주차 전력이 평가되었다.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-16-2026-nfl-power-rankings",
-      "source": "NBC Sports",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-22T14:17:54Z",
-      "storyKey": "pftsweek162026nflpowerrankings",
-      "isNew": true
-    },
-    {
-      "title": "엑스박스 라이브 대규모 접속 장애로 이용자 불편 발생",
-      "summary": "엑스박스 라이브에 주요 서비스 장애가 발생해 게이머들이 로그인과 'GTA 6' 등 게임 플레이에 차질을 빚었다.",
-      "url": "https://variety.com/2026/digital/news/xbox-live-major-outage-1236982521/",
-      "source": "Variety",
-      "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-22T13:30:00Z",
-      "storyKey": "xboxlivereportsmajoroutagepreventingusersfromsigningin",
-      "isNew": true
-    },
-    {
-      "title": "다키클라우드, ‘에기스 1.0’ 보안기능 확인서 획득",
-      "summary": "다키클라우드가 자사 솔루션의 보안기능 확인서를 획득했다.",
+      "title": "다키클라우드, ‘Aegis 1.0’ 보안기능 확인서 획득",
+      "summary": "",
       "url": "https://elec4.co.kr/contents/article_detail?article_idx=39072",
       "source": "elec4",
       "country": "한국",
       "category": "IT",
       "publishedAt": "2026-12-22T13:06:46Z",
       "storyKey": "다키클라우드aegis10보안기능확인서획득",
-      "isNew": true
-    },
-    {
-      "title": "미국 적십자사 본부 매각 추진에 민주당의 반발",
-      "summary": "트럼프 행정부가 미국 적십자사 워싱턴 D.C. 본부를 트럼프 대통령 도서관 재단에 매각하는 계약을 추진하자 민주당과 감시단체들이 강하게 반발하고 있다.",
-      "url": "https://www.bbc.com/news/articles/ck5yy3p0py7qo",
-      "source": "BBC",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-22T12:42:34Z",
-      "storyKey": "democratsvowtoblockreportedsaleofamericanredcrosshqtotrumplibraryfoundation",
-      "isNew": true
-    },
-    {
-      "title": "G리그 윈터 쇼케이스 마친 이현중의 향후 도전",
-      "summary": "이현중이 G리그 윈터 쇼케이스 마지막 경기에서 12점 5리바운드를 기록하며 미국 현지 NBA 구단들의 이목을 끌었다.",
-      "url": "https://news.jtbc.co.kr/article/NB12334325",
-      "source": "JTBC",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-22T11:58:00Z",
-      "storyKey": "이현중nba구단들앞눈도장쾅이젠기다림의시간",
-      "isNew": true
-    },
-    {
-      "title": "결혼 2년 만에 이혼 소식 전한 에일리와 최시훈",
-      "summary": "가수 에일리와 최시훈이 결혼 2년 만에 원만한 협의를 거쳐 이혼 절차를 마무리했다고 밝혔다.",
-      "url": "https://www.mt.co.kr/entertainment/2026/12/22/2026122219341791866",
-      "source": "머니투데이",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-22T11:05:37Z",
-      "storyKey": "이혼에일리최시훈과공동명의신혼집나왔다협의마쳐",
-      "isNew": true
-    },
-    {
-      "title": "2026년을 빛낸 최고의 과학적 성과들",
-      "summary": "아르테미스 II 임무부터 물리학계의 대형 Breakthrough까지 2026년을 장식한 주요 과학적 성과들이 조명됐다.",
-      "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
-      "source": "The New York Times",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-22T10:01:10Z",
-      "storyKey": "the26coolestscientificachievementsof2026",
-      "isNew": true
-    },
-    {
-      "title": "조희대 대법원장 측 \"탄핵소추는 사법권 독립 유린이자 위헌\"",
-      "summary": "조희대 대법원장 측이 직무정지와 국회의 탄핵소추권 남용이 위헌이며 사법권 독립을 유린하는 행위라는 입장을 헌법재판소에 전달했다.",
-      "url": "https://imnews.imbc.com/news/2026/society/article/10002437_36918.html",
-      "source": "MBC 뉴스",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-22T10:00:42Z",
-      "storyKey": "조희대측사법권독립유린법원은재판으로판단",
-      "isNew": true
-    },
-    {
-      "title": "코스피, 5,170선 마감 및 코스닥 동반 하락",
-      "summary": "코스피가 5,170선에서 마감된 가운데 코스닥 지수도 동반 하락했다.",
-      "url": "https://www.yonhapnewstv.co.kr/news/MYH202612221832164Ih",
-      "source": "연합뉴스TV",
-      "country": "한국",
-      "category": "주식",
-      "publishedAt": "2026-12-22T09:32:00Z",
-      "storyKey": "코스피5170선마감코스닥동반하락",
-      "isNew": true
-    },
-    {
-      "title": "인사말 하는 김유원 네이버클라우드 대표",
-      "summary": "김유원 네이버클라우드 대표가 행사에 참석해 인사말을 하고 있다.",
-      "url": "https://www.yna.co.kr/view/PYH20261222223300013",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-22T09:00:14Z",
-      "storyKey": "인사말하는김유원네이버클라우드대표",
-      "isNew": true
-    },
-    {
-      "title": "인공지능의 위험성에 대한 경고를 담은 영화 듄",
-      "summary": "영화 '듄'이 인공지능이 지닌 위험성에 대한 중요한 경고를 담고 있어 주목해야 한다는 내용이다.",
-      "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
-      "source": "The Guardian",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-22T08:30:00Z",
-      "storyKey": "duneisawarningaboutthedangersofartificialintelligencewemustpayattention",
       "isNew": false
     },
     {
-      "title": "국립울진해양과학관, 지역사회공헌 인정제 4년 연속 선정",
-      "summary": "국립울진해양과학관이 지역사회공헌 인정제에서 4년 연속 인정기관으로 선정됐다.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BQmZiYlRjaVBCSXphbGx6anNuMkE1bjRaa2FXcTFmbmVXbFBlUmoyS2FTRVBFVklrMlA5Ql9LQmp0REYzTHI0SEZGTkxSTVZMNnJ4ZHFob1l3V2JTR28wNkx6MDdDdDBMcmZuU3pDdy1wNXdianZWbGRB?oc=5",
+      "title": "광양읍지역사회보장협의체, 올해 복지사업 성과 공유 > 뉴스",
+      "summary": "",
+      "url": "https://www.thekorea.kr/news/579471",
+      "source": "더코리아",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-22T12:36:57Z",
+      "storyKey": "광양읍지역사회보장협의체올해복지사업성과공유뉴스",
+      "isNew": true
+    },
+    {
+      "title": "정청래와 사찰 찾은 최민희 “밤이 가장 긴 날 동지는 액땜하는 날”",
+      "summary": "",
+      "url": "https://www.khan.co.kr/article/202612221745001",
+      "source": "경향신문",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-22T08:45:00Z",
+      "storyKey": "정청래와사찰찾은최민희밤이가장긴날동지는액땜하는날",
+      "isNew": true
+    },
+    {
+      "title": "국립울진해양과학관, 지역사회공헌 인정제 4년 연속 인정기관 선정",
+      "summary": "",
+      "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58457",
       "source": "해양한국",
       "country": "한국",
       "category": "사회",
@@ -244,139 +277,61 @@
       "isNew": false
     },
     {
-      "title": "트럼프 자녀 계좌로 지급된 스페이스X 주식",
-      "summary": "어린이들을 위한 트럼프 계좌에 스페이스X 주식이 배정되었다.",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
-      "source": "NPR",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-22T07:19:02Z",
-      "storyKey": "2spacexsharesarriveinmillionsoftrumpaccountsforchildren",
-      "isNew": true
-    },
-    {
-      "title": "스페이스X, 1단 로켓 회수 성공하며 더블 캐치에 한 걸음 다가서다",
-      "summary": "스페이스X가 1단 로켓 회수에 성공하며 인류 최초의 '더블 캐치' 달성을 눈앞에 뒀다.",
+      "title": "스페이스X, 1단 로켓 회수 성공…인류 첫 ‘더블 캐치’ 눈앞",
+      "summary": "",
       "url": "https://www.chosun.com/economy/science/2026/12/22/QWJN26CH6VBUPLBRMYOLTXXBFI/",
       "source": "조선일보",
       "country": "한국",
       "category": "과학",
       "publishedAt": "2026-12-22T05:31:30Z",
       "storyKey": "스페이스x1단로켓회수성공인류첫더블캐치눈앞",
-      "isNew": true
-    },
-    {
-      "title": "NFL 경기 관람 중 노출된 테일러 스위프트에 대한 일부 팬들의 반응",
-      "summary": "캔자스시티 치프스 경기장에 방문한 테일러 스위프트의 모습이 중계 화면에 자주 잡히자 일부 NFL 팬들이 피로감을 드러냈다.",
-      "url": "https://sports.yahoo.com/nfl/articles/enough-already-taylor-swift-clip-051904764.html",
-      "source": "Yahoo Sports",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-22T05:19:00Z",
-      "storyKey": "enoughalreadytaylorswiftclipfromkansascitychiefsgamedrawsbacklashfromnflfans",
-      "isNew": true
-    },
-    {
-      "title": "국회도서관, 2026년 올해의 책 10권 선정",
-      "summary": "국회도서관이 2026년을 대표하는 올해의 책 10권을 선정해 발표했다.",
-      "url": "https://www.hkbs.co.kr/news/articleView.html?idxno=841963",
-      "source": "환경일보",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-22T04:40:43Z",
-      "storyKey": "국회도서관2026년올해의책10권선정",
       "isNew": false
     },
     {
-      "title": "정부, 저신용자 및 청년 대상 연 4.5% 생계비 대출 추진",
-      "summary": "정부가 민생 침체 대응과 불법사채 차단을 위해 저신용자와 청년 등 207만 명을 대상으로 대규모 자금 지원 및 생계비 대출을 추진한다.",
-      "url": "https://www.mt.co.kr/finance/2026/12/22/2026122208441756935",
-      "source": "머니투데이",
+      "title": "인류 종말 대비하나… 오픈AI 샘 올트먼, 400억대 ‘요새형 별장’ 짓는다",
+      "summary": "",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/22/3L7PE5RIYJDZZARYRY6N446ULM/",
+      "source": "조선일보",
       "country": "한국",
-      "category": "경제",
-      "publishedAt": "2026-12-22T01:38:21Z",
-      "storyKey": "불법사채막으면정부가책임져야정부연45생계비대출추진",
+      "category": "기술",
+      "publishedAt": "2026-12-22T02:11:05Z",
+      "storyKey": "인류종말대비하나오픈ai샘올트먼400억대요새형별장짓는다",
       "isNew": true
     },
     {
-      "title": "민간 기업의 달 착륙과 미 항공우주국의 달 기지 운영 계획",
-      "summary": "민간 기업들이 우주비행사를 달에 착륙시킬 예정인 가운데, NASA가 휴스턴에서 200억 달러 규모의 달 기지 운영 및 통제를 준비하고 있다.",
-      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-      "source": "Ars Technica",
+      "title": "The Biggest Supermoon in Nearly 9 Years Will Light Up the Night Before Christmas",
+      "summary": "",
+      "url": "https://gizmodo.com/the-biggest-supermoon-in-nearly-9-years-will-light-up-the-night-before-christmas-2000854801",
+      "source": "Gizmodo",
       "country": "미국",
       "category": "과학",
-      "publishedAt": "2026-12-21T19:11:18Z",
-      "storyKey": "privatecompanieswilllandastronautsonthemoonbutwhoscallingtheshots",
+      "publishedAt": "2026-12-21T21:15:07Z",
+      "storyKey": "thebiggestsupermooninnearly9yearswilllightupthenightbeforechristmas",
       "isNew": true
     },
     {
-      "title": "세계 2위 스마트폰 생산국으로 도약한 인도",
-      "summary": "인도가 스마트폰 생산 분야에서 급성장하며 세계 2위 생산국으로 자리 잡았다.",
+      "title": "\"호랑이를 키웠다\" 中의 탄식… 세계 2위 스마트폰 생산국 된 인도",
+      "summary": "",
       "url": "https://www.chosun.com/international/china/2026/12/22/AZH7VORKQJD45PT5GQJXTIR4JM/",
       "source": "조선일보",
       "country": "한국",
       "category": "기술",
       "publishedAt": "2026-12-21T18:00:00Z",
       "storyKey": "호랑이를키웠다의탄식세계2위스마트폰생산국된인도",
-      "isNew": true
-    },
-    {
-      "title": "사토시로 지목됐던 애덤 백의 비트코인 이동 발언",
-      "summary": "과거 사토시 나카모토로 지목되었던 애덤 백이 110만 개의 비트코인이 이동할 것이라고 언급했다.",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=04621526645680816&mediaCodeNo=257",
-      "source": "이데일리",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-21T13:01:02Z",
-      "storyKey": "사토시로지목됐던애덤백사토시110만개비트코인옮길것",
       "isNew": false
-    }
-  ],
-  "briefing": [
-    "미국 의회의 AI 칩 수출 통제 법안 통과와 규제 강화가 글로벌 반도체 및 주식 시장에 하락 압력을 가하고 있다.",
-    "한국 대학가와 정치권에서는 대법원장 탄핵소추 및 사법권 독립을 둘러싼 공방과 학생총회 가결이 이어지고 있다.",
-    "스페이스X의 로켓 회수 성공과 민간 주도의 우주 탐사, 프로야구 FA 시장의 최대 규모 경신 등 각 분야의 변화가 활발하다."
-  ],
-  "trends": [
-    {
-      "category": "정치",
-      "summary": "서울대 등 대학가에서 대법원장 탄핵소추 규탄 결의가 가결되고, 조희대 대법원장 측이 위헌성을 주장하며 대립하고 있다."
     },
     {
-      "category": "경제",
-      "summary": "정부가 민생 침체 대응과 불법사채 근절을 위해 저신용자 및 청년층을 대상으로 대규모 생계비 대출 지원을 추진한다."
-    },
-    {
-      "category": "기술",
-      "summary": "인도가 세계 2위 스마트폰 생산국으로 부상하며 글로벌 제조 공급망에 변화를 일으키고 있다."
-    },
-    {
+      "title": "'골드디거' 김희애·노상현, 아슬아슬한 로맨스의 시작",
+      "summary": "",
+      "url": "https://news.tf.co.kr/read/entertain/2403388.htm",
+      "source": "더팩트",
+      "country": "한국",
       "category": "문화",
-      "summary": "실사 영화 '젤다의 전설'의 첫 트레일러가 공개되는 등 대중문화계 소식이 관심을 모으고 있다."
-    },
-    {
-      "category": "스포츠",
-      "summary": "프로야구 FA 시장이 역대 최대 규모를 기록한 가운데 박동원이 두산으로 이적했고, 이현중은 G리그 쇼케이스에서 NBA 진출을 노리고 있다."
-    },
-    {
-      "category": "과학",
-      "summary": "스페이스X가 1단 로켓 회수에 성공하며 인류 첫 '더블 캐치'에 다가서는 등 주요 과학적 성과들이 주목받고 있다."
-    },
-    {
-      "category": "IT",
-      "summary": "엑스박스 라이브에 대규모 접속 장애가 발생하고 보안 솔루션의 기능 확인서 획득 소식이 전해졌다."
-    },
-    {
-      "category": "주식",
-      "summary": "미국의 강화된 반도체 수출 규제 여파로 뉴욕증시와 국내 코스피·코스닥 시장이 조정을 받았다."
-    },
-    {
-      "category": "사회",
-      "summary": "국립울진해양과학관의 지역사회공헌 인정 선정과 국회도서관의 올해의 책 발표 등이 이뤄졌다."
-    },
-    {
-      "category": "AI",
-      "summary": "증권사들의 '로보 연금' 경쟁이 치열해지는 가운데 AI 기술 발전과 따른 산업 구조조정 및 보안 위협이 대두되고 있다."
+      "publishedAt": "2026-12-21T00:27:38Z",
+      "storyKey": "골드디거김희애노상현아슬아슬한로맨스의시작",
+      "isNew": true
     }
-  ]
+  ],
+  "briefing": [],
+  "trends": []
 }
