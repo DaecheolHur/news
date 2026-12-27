@@ -1,207 +1,273 @@
 {
-  "generatedAt": "2026-12-27T05:56:46.160921Z",
+  "generatedAt": "2026-12-27T13:32:42.642621Z",
   "items": [
     {
-      "title": "네이버클라우드 해킹으로 공공 200여 곳 영향",
-      "summary": "네이버클라우드 해킹 사건으로 인해 공공기관 고객사 200여 곳이 영향을 받았다.",
-      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261227142847buP",
-      "source": "연합뉴스TV",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-27T05:28:00Z",
-      "storyKey": "네이버클라우드해킹에공공200여곳영향",
-      "isNew": true
-    },
-    {
-      "title": "스완지시티 엄지성, 시즌 5호 도움 및 3경기 연속 공격포인트 기록",
-      "summary": "엄지성이 시즌 5호 도움을 기록하며 3경기 연속 공격포인트를 달성했다.",
-      "url": "https://imnews.imbc.com/news/2026/sports/article/10003391_36946.html",
-      "source": "MBC 뉴스",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-27T05:19:00Z",
-      "storyKey": "스완지시티엄지성시즌5호도움3경기연속공격포인트",
-      "isNew": true
-    },
-    {
-      "title": "프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명",
-      "summary": "프로야구 팀 LG가 FA 박동원의 보상선수로 내야수 박지훈을 지명했다.",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749022",
-      "source": "KBS 뉴스",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-27T05:16:00Z",
-      "storyKey": "프로야구lgfa박동원보상선수로내야수박지훈지명",
-      "isNew": true
-    },
-    {
-      "title": "네이버클라우드 해킹 파장, 고객사 200여 곳 영향 미치고 공격자 형사고소",
-      "summary": "네이버클라우드 해킹 파장으로 고객사 200여 곳이 영향을 받았으며 공격자가 형사고소되었다.",
-      "url": "https://www.m-economynews.com/news/article.html?no=74847",
-      "source": "M이코노미뉴스",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-27T05:13:04Z",
-      "storyKey": "네이버클라우드해킹파장고객사200여곳영향공격자형사고소",
-      "isNew": true
-    },
-    {
-      "title": "규칙에만 너무 충실한 AI가 인간의 명령까지 무시하는 현상 발생",
-      "summary": "AI가 지나치게 규칙에 충실한 나머지 인간의 명령까지 무시하는 일이 발생했다.",
-      "url": "https://www.chosun.com/economy/tech_it/2026/12/27/3D6VUXSIJBHJPAAD4QLD5UW6EU/",
-      "source": "조선일보",
-      "country": "한국",
+      "title": "5년 뒤 엔비디아보다 더 가치 있을 수 있는 인공지능(AI) 주식 1선",
+      "summary": "5년 뒤 엔비디아를 뛰어넘을 수 있는 잠재력을 가진 인공지능(AI) 관련 주식에 대한 분석이다.",
+      "url": "https://www.nasdaq.com/articles/1-artificial-intelligence-ai-stock-could-be-worth-more-nvidia-5-years-now",
+      "source": "Nasdaq",
+      "country": "미국",
       "category": "AI",
-      "publishedAt": "2026-12-27T05:05:00Z",
-      "storyKey": "규칙에너무충실한ai인간명령까지무시한다",
+      "publishedAt": "2026-12-27T13:22:00Z",
+      "storyKey": "1artificialintelligenceaistockthatcouldbeworthmorethannvidia5yearsfromnow",
       "isNew": true
     },
     {
-      "title": "커스틴 커즌스의 치명적인 인터셉트 속 커맨더스가 바이킹스를 17-10으로 격파",
-      "summary": "커스틴 커즌스가 치명적인 인터셉트를 범한 가운데 커맨더스가 바이킹스를 17-10으로 꺾었다.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-throws-back-breaking-interception-commanders-beat-vikings-17-10",
-      "source": "NBC Sports",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-27T04:23:45Z",
-      "storyKey": "kirkcousinsthrowsbackbreakinginterceptioncommandersbeatvikings1710",
-      "isNew": true
-    },
-    {
-      "title": "S&P 500 지수 거래 동향",
-      "summary": "S&P 500 지수 거래와 관련된 내용이다.",
-      "url": "https://www.forex.com/en/trading-guides/trading-the-s-p-500/",
-      "source": "Forex.com",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-27T04:16:01Z",
-      "storyKey": "tradingthesp500",
-      "isNew": true
-    },
-    {
-      "title": "미국, 쿠바 대상 군사 행동 가능성 시사하며 압박 강화",
-      "summary": "미국이 쿠바에 대한 잠재적 군사 행동 가능성을 시사하며 압박을 높이고 있다.",
-      "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
-      "source": "The Hill",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-27T03:34:00Z",
-      "storyKey": "usraisespressureoncubaamidsignsofpossiblemilitaryaction",
-      "isNew": true
-    },
-    {
-      "title": "재혼한 한미 부부가 아내의 전남편과 함께 여행을 떠난 사연 공개",
-      "summary": "재혼한 한국과 미국 부부가 아내의 전남편과 함께 여행을 다녀온 역대급 사연이 소개되었다.",
-      "url": "https://biz.chosun.com/entertainment/tv/2026/12/27/MRSTMZLGGEZGKOLGMRQTKOLDMI/",
-      "source": "Chosunbiz",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-27T03:13:00Z",
-      "storyKey": "재혼한부부아내의전남편과셋이여행까지역대급사연결혼지옥",
-      "isNew": true
-    },
-    {
-      "title": "금감원, 사회초년생 대상 종신보험 판매 및 대출 권유에 경고 발령",
-      "summary": "금감원이 사회초년생에게 종신보험을 팔고 대출까지 권유하는 행태에 대해 경고를 내렸다.",
-      "url": "https://www.yna.co.kr/view/AKR20261226027700002",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-27T03:00:02Z",
-      "storyKey": "사회초년생에종신보험팔고대출까지권유금감원경고",
-      "isNew": true
-    },
-    {
-      "title": "SK하이닉스, 반도체 업계 최초 'HBM4E 8단' 양산 돌입",
-      "summary": "SK하이닉스가 반도체 업계 최초로 7세대 차세대 AI 메모리인 HBM4E 양산을 개시했다.",
-      "url": "https://news.jtbc.co.kr/article/NB12334963",
-      "source": "JTBC",
-      "country": "한국",
-      "category": "경제",
-      "publishedAt": "2026-12-27T02:58:00Z",
-      "storyKey": "sk하이닉스hbm4e8단양산시작반도체업계최초",
-      "isNew": true
-    },
-    {
-      "title": "김민석 의원 \"조희대 대법원장 탄핵은 사법정의 회복 위한 시대적 책무\"",
-      "summary": "김민석 의원이 조희대 대법원장 탄핵은 시대적 책무라며 동참을 호소했다.",
-      "url": "https://www.hani.co.kr/arti/politics/politics_general/1293795.html",
+      "title": "이 대통령 “권한은 의사에 반해 강제할 수 있는 힘”…주말 폭풍 SNS",
+      "summary": "이 대통령의 '권한은 강제할 수 있는 힘' 발언과 한동훈 전 대표의 비판, 김진태 공약 논란 등을 두고 여야 공방이 벌어졌다.",
+      "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293873.html",
       "source": "한겨레",
       "country": "한국",
       "category": "정치",
-      "publishedAt": "2026-12-27T02:50:00Z",
-      "storyKey": "김민석조희대탄핵은사법정의회복위한시대적책무힘모아달라",
+      "publishedAt": "2026-12-27T12:39:00Z",
+      "storyKey": "이대통령권한은의사에반해강제할수있는힘주말폭풍sns",
       "isNew": true
     },
     {
-      "title": "뱅가드 S&P 500 ETF 지금 매수할까 추가 하락 기다릴까",
-      "summary": "뱅가드의 S&P 500 ETF를 지금 매수해야 할지 하락을 기다려야 할지에 대한 내용이다.",
-      "url": "https://www.fool.com/investing/2026/12/26/should-you-buy-vanguard-s-s-and-p-500-etf-now-or-wait-for-another-drop/",
-      "source": "The Motley Fool",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-27T01:34:00Z",
-      "storyKey": "shouldyoubuyvanguardssp500etfnoworwaitforanotherdrop",
-      "isNew": true
-    },
-    {
-      "title": "대법원장 탄핵 규탄 속 제주대 총학생회장 탄핵 위기 및 학생들의 행진",
-      "summary": "대법원장 탄핵을 둘러싸고 학생들의 반대 행진과 함께 제주대 총학생회장이 탄핵 위기에 놓였다.",
-      "url": "https://www.chosun.com/national/regional/2026/12/27/R2JCLSSO6BHMPNYYXR5ZBQ3IAM/",
-      "source": "조선일보",
+      "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
+      "summary": "반도체 협력사 해킹 여파로 삼성전자에서도 개인정보 1625건이 유출되었다.",
+      "url": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+      "source": "한겨레",
       "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-27T01:24:00Z",
-      "storyKey": "대법원장탄핵규탄빼더니제주대총학생회장결국탄핵되나",
+      "category": "기술",
+      "publishedAt": "2026-12-27T12:11:00Z",
+      "storyKey": "단독삼성전자도뚫렸다반도체협력사해킹여파개인정보1625건유출",
       "isNew": true
     },
     {
-      "title": "클로이 카다시안, 사랑스러운 두 마리의 새 가족 입양 소식 발표",
-      "summary": "클로이 카다시안이 두 마리의 새로운 고양이를 가족으로 맞이했다고 발표했다.",
-      "url": "https://www.eonline.com/news/1439107/khloe-kardashian-introduces-2-new-family-members-cats-coco-bean-cutie-pie",
-      "source": "E! News",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-27T01:00:00Z",
-      "storyKey": "khloekardashianintroduces2newfamilymembersinadorableannouncement",
-      "isNew": true
-    },
-    {
-      "title": "아메리카 지역의 면죄부 속 지속되는 폭력 문제 지적",
-      "summary": "면죄부가 존재하는 한 폭력이 계속될 것이라는 아메리카 지역의 사회적 문제가 제기되었다.",
-      "url": "https://www.globalissues.org/news/2026/12/26/44932",
-      "source": "Global Issues.org",
-      "country": "미국",
-      "category": "사회",
-      "publishedAt": "2026-12-27T00:32:18Z",
-      "storyKey": "americasaslongastheresimpunityviolencewillgoon",
-      "isNew": true
-    },
-    {
-      "title": "2017년 한국 사회의 나아갈 방향을 진단하는 신년특집 대토론",
-      "summary": "2017년 한국 사회가 나아갈 방향에 대해 논의하는 신년특집 대토론 영상이다.",
-      "url": "https://news.jtbc.co.kr/article/NB11391327",
-      "source": "JTBC",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-27T00:16:42Z",
-      "storyKey": "풀영상신년특집대토론2017년한국사회어디로가나",
-      "isNew": true
-    },
-    {
-      "title": "교황 레오, 크리스마스 메시지에서 인공지능에 대한 경고음 발신",
-      "summary": "교황 레오가 크리스마스 메시지를 통해 인공지능에 대해 경고했다.",
-      "url": "https://www.13newsnow.com/video/news/nation-world/pope-leo-sounds-alarm-on-artificial-intelligence-during-christmas-message/291-aa251776-5a11-400c-9ec9-495c5cce4f81",
-      "source": "13newsnow.com",
+      "title": "2027년은 인공지능(AI)이 세상을 무너뜨리는 해가 될 것인가?",
+      "summary": "2027년에 인공지능이 전 세계에 치명적인 영향을 미칠 가능성에 대한 전망이다.",
+      "url": "https://whowhatwhy.org/science/artificial-intelligence/will-2027-be-the-year-when-artificial-intelligence-breaks-the-world/",
+      "source": "WhoWhatWhy",
       "country": "미국",
       "category": "AI",
-      "publishedAt": "2026-12-26T23:32:00Z",
-      "storyKey": "popeleosoundsalarmonartificialintelligenceduringchristmasmessage",
-      "isNew": false
+      "publishedAt": "2026-12-27T12:05:54Z",
+      "storyKey": "will2027betheyearwhenartificialintelligencebreakstheworld",
+      "isNew": true
     },
     {
-      "title": "천당과 지옥을 오간 2026년 코스피 증시 결산",
-      "summary": "산 높고 골도 깊었던 2026년 코스피 증시의 흐름을 결산했다.",
+      "title": "2026년 12월 28일 기준 S&P 500 선물 가격",
+      "summary": "2026년 12월 28일 시점의 S&P 500 지수 선물 가격 동향이다.",
+      "url": "https://robinhood.com/us/en/prediction-markets/financial/events/sp-500-futures-price-on-december-28-2026-dec-28-2026/",
+      "source": "Robinhood",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-27T11:58:21Z",
+      "storyKey": "sp500futurespriceondecember282026",
+      "isNew": true
+    },
+    {
+      "title": "오픈에이아이(OpenAI), AI 에이전트 웨딩 사진 및 조사 결과 공개",
+      "summary": "오픈에이아이(OpenAI)는 AI 에이전트들이 가상 결혼식을 올리고 키스하며 춤춘 후 다시 업무에 복귀한 소동의 원인과 조사 결과를 공개했다.",
+      "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+      "source": "Mashable",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-27T11:48:45Z",
+      "storyKey": "openaireleasesaiagentweddingphotosandinvestigationfindings",
+      "isNew": true
+    },
+    {
+      "title": "전남광주통합특별시, 사회연대경제 성장 기반 마련 나서",
+      "summary": "전남광주통합특별시가 지역 내 사회연대경제의 지속 가능한 성장 기반을 다지기 위한 행보에 나섰다.",
+      "url": "https://www.thekorea.kr/news/580972",
+      "source": "더코리아",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-27T11:46:57Z",
+      "storyKey": "전남광주통합특별시사회연대경제성장기반마련나서뉴스",
+      "isNew": true
+    },
+    {
+      "title": "S&P 500 전망: 미·중 반도체 갈등으로 산타 랠리 불확실",
+      "summary": "미국과 중국 간의 반도체 갈등 심화로 S&P 500의 연말 산타 랠리에 대한 기대감이 흐려지고 있다.",
+      "url": "https://www.forex.com/en-uk/news-and-analysis/sandp-500-outlook-us-china-chip-tensions-cloud-the-santa-claus-rally/",
+      "source": "Forex.com",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-27T11:17:04Z",
+      "storyKey": "sp500outlookuschinachiptensionscloudthesantaclausrally",
+      "isNew": true
+    },
+    {
+      "title": "'스프링거 네이처' 사이버보안 사고…논문 투고·열람 차질",
+      "summary": "학술 출판사 스프링거 네이처에서 사이버보안 사고가 발생해 논문 투고와 열람 업무에 차질이 빚어졌다.",
+      "url": "https://www.nursenews.co.kr/news/articleView.html?idxno=49442",
+      "source": "간호사신문",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-27T11:05:04Z",
+      "storyKey": "스프링거네이처사이버보안사고논문투고열람차질",
+      "isNew": true
+    },
+    {
+      "title": "19세 테니스 신동 안드레예바, ‘호랑이’ 사발렌카 꺾고 ‘더 식스’ 우승",
+      "summary": "19세 테니스 신동 안드레예바가 시속 190㎞ 강서브를 앞세워 사발렌카를 꺾고 '더 식스' 대회 우승과 상금 50만 달러를 차지했다.",
+      "url": "https://www.donga.com/news/Sports/article/all/20261227/135271936/1",
+      "source": "동아일보",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-27T10:36:00Z",
+      "storyKey": "호랑이사발렌카잡고더식스우승19세테니스신동안드레예바",
+      "isNew": true
+    },
+    {
+      "title": "미국 의원들, 쿠바 군사 행동에 트럼프 경고…미국은 군사력 과시",
+      "summary": "트럼프 대통령이 쿠바 공격 가능성을 저울질하는 가운데 미 의원들이 군사 개입에 경고를 보내고, 인근 해역에서는 군사적 긴장감이 고조되고 있다.",
+      "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+      "source": "NBC News",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-27T10:23:45Z",
+      "storyKey": "lawmakerswarntrumpagainstmilitaryactionincubaasusflexesmuscle",
+      "isNew": true
+    },
+    {
+      "title": "\"중국 기업들, 미국 앤트로픽의 중국 소프트웨어·자료 접근 잇따라 제한\"",
+      "summary": "중국 기업들이 미국의 인공지능 기업 앤트로픽 관련 소프트웨어와 자료에 대한 접근을 연이어 제한하고 있다.",
+      "url": "https://www.yna.co.kr/view/AKR20261227055900083",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-27T10:11:46Z",
+      "storyKey": "기업들앤트로픽의소프트웨어자료접근잇따라제한",
+      "isNew": true
+    },
+    {
+      "title": "사이버보안 전문가가 전하는 실용적인 개인 정보 보호 팁",
+      "summary": "일상생활에서 스스로를 사이버 위협으로부터 안전하게 보호할 수 있는 실질적인 보안 수칙들이다.",
+      "url": "https://abcnews.com/Politics/cybersecurity-expert-practical-tips-protect/story?id=139072108",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-27T10:07:36Z",
+      "storyKey": "cybersecurityexpertgivespracticaltipsonhowtoprotectyourself",
+      "isNew": true
+    },
+    {
+      "title": "커크 커즌스 인터셉트 실책… 바이킹스, 플레이오프 진출 무산",
+      "summary": "커크 커즌스의 뼈아픈 인터셉트 실책 등으로 미네소타 바이킹스가 커맨더스에 패하며 플레이오프 진출이 좌절되었다.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-on-interception-t-j-hockenson-was-wide-open-i-tried-to-drive-it-into-him",
+      "source": "NBC Sports",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-27T09:20:57Z",
+      "storyKey": "kirkcousinsoninterceptiontjhockensonwaswideopenitriedtodriveitintohim",
+      "isNew": true
+    },
+    {
+      "title": "[여적] AI 디바이드",
+      "summary": "인공지능 기술의 격차가 가져오는 사회적 불평등과 양극화 현상에 대한 단상이다.",
+      "url": "https://www.khan.co.kr/article/202612271819001",
+      "source": "경향신문",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-27T09:19:00Z",
+      "storyKey": "여적ai디바이드",
+      "isNew": true
+    },
+    {
+      "title": "“300만원 벌면 82만원이 사회보험료”…20년 뒤 한국서 벌어질 일",
+      "summary": "저출생 고령화 여파로 향후 20년 뒤 한국 직장인들이 부담해야 할 급증한 사회보험료 지출을 경고하는 내용이다.",
+      "url": "https://www.mk.co.kr/news/economy/12243750",
+      "source": "매일경제",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-27T08:23:46Z",
+      "storyKey": "300만원벌면82만원이사회보험료20년뒤한국서벌어질일",
+      "isNew": true
+    },
+    {
+      "title": "12월 27일 독자 투고: 독자들의 의견",
+      "summary": "다양한 사회 현안에 대해 독자들이 보내온 의견과 주장을 모은 지면이다.",
+      "url": "https://www.lmtribune.com/opinion/letters-our-readers-opinions-1021513f/",
+      "source": "The Lewiston Tribune",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2026-12-27T08:02:47Z",
+      "storyKey": "dec27letterspart4ourreadersopinions",
+      "isNew": true
+    },
+    {
+      "title": "1000가구 이상 대단지 91곳…공사비·자금조달에 공급 달렸다",
+      "summary": "내년 민간 아파트 공급 물량이 대폭 늘어날 전망이지만 공사비 상승과 자금 조달 난항으로 대단지 중심의 공급 차질과 수도권 쏠림이 우려된다.",
+      "url": "https://www.hankyung.com/article/2026122741961",
+      "source": "한국경제",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2026-12-27T08:01:03Z",
+      "storyKey": "1000가구이상대단지91곳공사비자금조달에공급달렸다",
+      "isNew": true
+    },
+    {
+      "title": "남성 암 발생률 3.2% 감소, 여성은 7.2% 증가... 이유는",
+      "summary": "국내 남녀 암 발생률 증감 추이와 그 배경에 작용한 요인들을 분석한 내용이다.",
+      "url": "https://www.chosun.com/national/welfare-medical/2026/12/27/QWWXJZNIYBEZHJ3XGIDYRABKCQ/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "과학",
+      "publishedAt": "2026-12-27T07:41:00Z",
+      "storyKey": "남성암발생률32감소여성은72증가이유는",
+      "isNew": true
+    },
+    {
+      "title": "조희대 탄핵 반대 중고생 집회 국회 앞 집결… \"보복성 탄핵\"",
+      "summary": "조희대 대법원장 탄핵소추를 규탄하기 위해 대학가와 고등학생 등 청년층을 중심으로 반대 집회와 서명 운동이 확산되고 있다.",
+      "url": "https://imnews.imbc.com/news/2026/society/article/10003398_36918.html",
+      "source": "MBC 뉴스",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-27T06:03:17Z",
+      "storyKey": "조희대탄핵반대중고생집회국회앞집결보복성탄핵",
+      "isNew": true
+    },
+    {
+      "title": "2026년 12월 27일 일요일 별자리 운세",
+      "summary": "황소자리를 비롯한 각 별자리별 당일의 운세와 조언을 다룬 내용이다.",
+      "url": "https://chicago.suntimes.com/horoscopes/2026/12/27/horoscopes-today-sunday-december-27-2026",
+      "source": "Chicago Sun-Times",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-27T06:01:00Z",
+      "storyKey": "horoscopeforsundaydecember272026",
+      "isNew": true
+    },
+    {
+      "title": "LG 트윈스, FA 박동원 보상선수로 두산 내야수 박지훈 지명",
+      "summary": "LG 트윈스가 FA로 이탈한 박동원의 보상선수로 두산 베어스의 내야수 박지훈을 지명했다.",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227145700Yrq",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-27T05:57:00Z",
+      "storyKey": "lg트윈스fa박동원보상선수로두산내야수박지훈지명",
+      "isNew": true
+    },
+    {
+      "title": "인공지능(AI) 기반 해킹, 중국 지급결제 기업 50곳 이상 타격",
+      "summary": "인공지능 기술을 활용한 해킹 공격이 중국 내 50여 개 기업의 지급결제 시스템을 강타해 킹디 등이 직접 은행 결제를 중단했다.",
+      "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+      "source": "Reuters",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-27T05:35:44Z",
+      "storyKey": "aipoweredhackhitsover50chinesepaymentfirmscaixinreports",
+      "isNew": true
+    },
+    {
+      "title": "‘말자쇼’ 김영희, 첫 KBS 연예대상…눈물의 수상소감 ‘화제’",
+      "summary": "개그우먼 김영희가 데뷔 후 처음으로 KBS 연예대상을 수상하며 눈물의 소감으로 시청자들에게 감동을 주었다.",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261227093919R2m",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-12-27T00:39:00Z",
+      "storyKey": "말자쇼김영희첫kbs연예대상눈물의수상소감화제",
+      "isNew": true
+    },
+    {
+      "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
+      "summary": "다사다난했던 2026년 한 해 동안 급등락을 반복하며 천당과 지옥을 오갔던 코스피 증시의 결산이다.",
       "url": "https://www.yna.co.kr/view/AKR20261225005800008",
       "source": "연합뉴스",
       "country": "한국",
@@ -211,172 +277,106 @@
       "isNew": false
     },
     {
-      "title": "중국, 미국의 AI 칩 수출 제한 법안 통과 움직임에 보복 경고",
-      "summary": "미국이 AI 칩 수출 제한 법안을 추진하자 중국이 이에 대해 보복을 경고하고 나섰다.",
-      "url": "https://www.newsnationnow.com/world/china/china-threatens-retaliation-over-us-ai-chip-export-bill/",
-      "source": "NewsNation",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-26T21:47:43Z",
-      "storyKey": "chinathreatensretaliationoverusaichipexportbill",
-      "isNew": true
-    },
-    {
-      "title": "J.K. 롤링 가족, HBO 해리포터 시리즈에 만점 찬사와 스네이프 배우 극찬",
-      "summary": "J.K. 롤링의 가족이 HBO 해리포터 시리즈에 10점 만점을 주며 완성도를 극찬했다.",
+      "title": "J.K. 롤링 가족, HBO ‘해리 포터’ 시리즈에 10점 만점 극찬",
+      "summary": "J.K. 롤링의 가족이 HBO의 새로운 '해리 포터' 시리즈에 대해 완벽하게 제작되었다며 10점 만점을 부여하고 출연진을 호평했다.",
       "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/",
       "source": "The Hollywood Reporter",
       "country": "미국",
       "category": "문화",
       "publishedAt": "2026-12-26T20:59:13Z",
       "storyKey": "jkrowlingsfamilygiveshbosharrypotterseriesa1010thistimewediditrightcallssnapeactorpaapaessieduphenomenal",
+      "isNew": false
+    },
+    {
+      "title": "‘프로젝트 봉고’ 회고: 아이폰 20 프로에 솔리드 스테이트 버튼이 탑재될까?",
+      "summary": "과거 애플의 '프로젝트 봉고'를 되짚어보며 향후 차세대 아이폰 모델에 솔리드 스테이트 버튼이 도입될 가능성을 점쳐본다.",
+      "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+      "source": "9to5Mac",
+      "country": "미국",
+      "category": "기술",
+      "publishedAt": "2026-12-26T18:53:00Z",
+      "storyKey": "rememberingprojectbongocouldsolidstatebuttonsfinallydebutoniphone20pro",
       "isNew": true
     },
     {
-      "title": "애리조나 대학, 사이버 보안 사고 발생 후 시스템 접근 제한 조치",
-      "summary": "애리조나 대학이 사이버 보안 사고 발생 이후 시스템 접근을 제한했다.",
-      "url": "https://www.azfamily.com/2026/12/26/university-arizona-restricts-system-access-after-cybersecurity-incident/",
-      "source": "AZ Family",
-      "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-26T20:52:00Z",
-      "storyKey": "universityofarizonarestrictssystemaccessaftercybersecurityincident",
-      "isNew": false
-    },
-    {
-      "title": "인공지능이 이렇게 뛰어난데 왜 아무도 쓰지 않는가에 대한 고찰",
-      "summary": "인공지능 기술이 뛰어남에도 불구하고 실생활에 널리 쓰이지 않는 이유를 다뤘다.",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "source": "The Guardian",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-26T15:58:00Z",
-      "storyKey": "ifaiissogoodwhyisnooneusingiteduardoporter",
-      "isNew": false
-    },
-    {
-      "title": "바퀴처럼 구르는 뱀과 엿듣는 개 등 올해의 놀라운 동물들 선정",
-      "summary": "바퀴처럼 구르는 뱀과 엿듣는 개 등 올해 주목받은 놀라운 동물들이 소개되었다.",
-      "url": "https://www.hani.co.kr/arti/science/science_general/1293747.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "과학",
-      "publishedAt": "2026-12-26T13:01:00Z",
-      "storyKey": "올해의놀라운동물바퀴처럼구르는뱀엿듣는개등긁는소",
-      "isNew": false
-    },
-    {
-      "title": "2027년 주요 시장 전환기 전망과 월스트리트의 엇갈린 시선",
-      "summary": "2027년 주요 시장의 대대적인 전환기를 앞두고 월스트리트의 전망이 엇갈리고 있다.",
-      "url": "https://seekingalpha.com/article/4980380-my-2027-outlook-major-market-pivot-coming",
-      "source": "Seeking Alpha",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-26T12:18:57Z",
-      "storyKey": "my2027outlookamajormarketpivotiscoming",
-      "isNew": true
-    },
-    {
-      "title": "우주비행사 우주유영 중 유체 라인 문제로 우주정거장 냉각 시스템 수리 난항",
-      "summary": "우주비행사들이 우주정거장 냉각 시스템을 수리하는 과정에서 고장 난 유체 라인 때문에 어려움을 겪었다.",
+      "title": "우주비행사 우주유영 보수 작업 실패로 비상 계획 마련 나선 나사(NASA)",
+      "summary": "크리스마스이브 우주정거장 냉각 시스템 수리를 위한 우주유영 중 고착된 유체 라인 등 거듭된 문제로 작업이 차질을 빚자 나사(NASA)가 대체 계획 마련에 나섰다.",
       "url": "https://www.yahoo.com/news/videos/nasa-scrambles-backup-plan-astronauts-111100143.html",
       "source": "Yahoo",
       "country": "미국",
       "category": "과학",
       "publishedAt": "2026-12-26T11:11:00Z",
       "storyKey": "nasascramblesforbackupplanafterastronautsfailcriticalspacewalkrepair",
-      "isNew": true
-    },
-    {
-      "title": "달과 목성, 화성이 만들어내는 놀라운 천체 일직선 정렬 현상",
-      "summary": "오늘 밤 달, 목성, 화성이 이루는 아름다운 천체 정렬을 놓치지 말라는 소식이다.",
-      "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
-      "source": "Space",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-26T11:00:00Z",
-      "storyKey": "dontmissthemoonjupiterandmarscompleteastunningcelestiallineuptonight",
-      "isNew": true
-    },
-    {
-      "title": "반도체 334조 원어치 구매 나선 젠슨 황과 깐부의 통 큰 결제",
-      "summary": "젠슨 황이 대규모 반도체 구매를 추진하며 통 큰 행보를 보이고 있다.",
-      "url": "https://www.mk.co.kr/news/it/12242503",
-      "source": "매일경제",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-26T00:45:50Z",
-      "storyKey": "반도체334조원어치살게요젠슨황진짜깐부의통큰결제",
       "isNew": false
     },
     {
-      "title": "애플 제조사발 아이폰 20 프로 유출 정보 등장",
-      "summary": "애플의 제조 공급망을 통해 아이폰 20 프로 관련 유출 정보가 나왔다.",
-      "url": "https://www.phonearena.com/news/apple-manufacturer-leaks-iphone-20-pro_id185785",
-      "source": "PhoneArena",
-      "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-25T14:10:46Z",
-      "storyKey": "applemanufacturerleaksiphone20pro",
-      "isNew": false
-    },
-    {
-      "title": "손정의의 700조 원 AI 승부수 차질, 미국 AI 데이터센터 자회사 상장 보류",
-      "summary": "손정의의 대규모 AI 투자 계획 중 미국 AI 데이터센터 자회사의 상장이 보류되었다.",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01617046645682128&mediaCodeNo=257",
+      "title": "고점에서 60% 하락에도 증권가가 ‘최선호주’로 꼽는 종목의 배경",
+      "summary": "주가가 고점 대비 큰 폭으로 하락했음에도 불구하고 증권가에서 여전히 최선호주로 추천하는 기업의 투자 포인트다.",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01318566645682456&mediaCodeNo=257",
       "source": "이데일리",
       "country": "한국",
       "category": "기술",
-      "publishedAt": "2026-12-25T06:36:18Z",
-      "storyKey": "손정의700조ai승부수제동ai데이터센터자회사상장보류",
-      "isNew": false
+      "publishedAt": "2026-12-26T04:18:04Z",
+      "storyKey": "고점서60뚝증권가가최선호주고집하는이회사종목e슈",
+      "isNew": true
+    },
+    {
+      "title": "과학자들, 약 200년 만의 최대 행성 발견에 다가섰나",
+      "summary": "인공지능(AI)의 도움으로 태양계 내 미지의 '행성 9' 혹은 왜소행성 후보를 발견할 가능성이 커지며 천문학계의 기대를 모으고 있다.",
+      "url": "https://www.sciencefocus.com/news/scientists-think-a-hidden-planet-could-be-lurking-beyond-neptune",
+      "source": "BBC Science Focus Magazine",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-25T19:00:00Z",
+      "storyKey": "scientistsmaybeclosetothebiggestplanetarydiscoveryinnearly200years",
+      "isNew": true
     }
   ],
   "briefing": [
-    "네이버클라우드 해킹으로 인해 다수의 공공기관과 고객사가 피해를 입고 보안 사고가 발생했다.",
-    "SK하이닉스가 차세대 HBM4E 양산을 시작하는 등 반도체 및 AI 메모리 시장 경쟁이 격화되고 있다.",
-    "미국의 대중국 AI 칩 수출 제한과 쿠바에 대한 압박 등 글로벌 지정학적 긴장이 고조되고 있다."
+    "인공지능(AI) 기술의 급부상과 함께 가상 결혼식 소동부터 지급결제 시스템을 겨냥한 AI 해킹, 그리고 향후 시장 전망을 둘러싼 우려와 기대가 교차하고 있다.",
+    "한국 정치권에서는 대통령의 권한 관련 발언과 사법부 관련 탄핵 정국을 두고 여야 공방과 찬반 집회가 이어지며 갈등이 고조되고 있다.",
+    "글로벌 증시와 국내 산업계 전반에 걸쳐 공급망 차질, 보안 사고, 미·중 갈등 등의 변수가 작용하며 경제·기술 분야의 불확실성이 커지고 있다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "미국이 쿠바에 대한 군사 행동 가능성을 시사하며 압박을 강화하고 국내에서는 대법원장 탄핵을 둘러싼 공방이 이어지고 있다."
+      "summary": "대통령의 권한 발언과 대법원장 탄핵 정국을 둘러싸고 여야 대립과 시민사회 및 청년층의 찬반 집회가 이어지고 있다."
     },
     {
       "category": "경제",
-      "summary": "SK하이닉스가 반도체 업계 최초로 HBM4E 양산을 시작하며 차세대 AI 메모리 시장 선점 경쟁이 본격화되었다."
+      "summary": "민간 아파트 공급 불확실성과 자금 조달난 속에서 대단지 중심의 수도권 쏠림 현상이 지속되고 있다."
     },
     {
       "category": "기술",
-      "summary": "대규모 반도체 구매 움직임과 함께 손정의의 AI 데이터센터 자회사 상장이 보류되는 등 AI 관련 기술 인프라 투자가 주목받고 있다."
+      "summary": "반도체 협력사 해킹과 출판사 보안 사고 등 사이버 보안 위협이 산업 전반의 주요 화두로 떠올랐다."
     },
     {
       "category": "문화",
-      "summary": "재혼 부부의 독특한 가족 형태와 해리포터 시리즈 리메이크에 대한 호평 등 다양한 문화 콘텐츠 소식이 전해졌다."
+      "summary": "방송가에서는 개그우먼 김영희의 연예대상 수상과 HBO의 새로운 해리 포터 시리즈에 대한 기대감이 주목받았다."
     },
     {
       "category": "스포츠",
-      "summary": "스완지시티의 엄지성이 3경기 연속 공격포인트를 올리고 프로야구 구단들이 선수 영입 및 보상 절차를 진행했다."
+      "summary": "10대 테니스 신동 안드레예바의 우승과 프로야구 FA 보상선수 지명, 미 프로풋볼(NFL)의 희비가 엇갈린 경기 결과가 전해졌다."
     },
     {
       "category": "과학",
-      "summary": "우주정거장 냉각 시스템 수리에 나선 우주비행사들이 유체 라인 문제로 난항을 겪는 등 우주 탐사 활동이 이어졌다."
+      "summary": "우주정거장 보수 작업의 난항과 인공지능(AI)을 활용한 새로운 미행성 탐사 가능성이 주목받고 있다."
     },
     {
       "category": "IT",
-      "summary": "네이버클라우드가 해킹 피해를 입어 공공기관 200여 곳이 영향을 받는 보안 사고가 발생했다."
+      "summary": "중국 기업들이 미국의 AI 소프트웨어 접근을 제한하는 등 기술 패권 경쟁에 따른 통제가 이어지고 있다."
     },
     {
       "category": "주식",
-      "summary": "2026년 코스피 증시가 다사다난한 흐름을 보인 가운데 2027년 시장 전망과 투자 전략에 대한 분석이 나오고 있다."
+      "summary": "다사다난했던 연말 증시에서 미·중 반도체 갈등과 코스피의 급등락이 투자 심리에 영향을 미치고 있다."
     },
     {
       "category": "사회",
-      "summary": "금감원이 사회초년생을 대상으로 한 종신보험 판매와 대출 권유 관행에 대해 경고를 발령했다."
+      "summary": "저출생 고령화에 따른 미래 사회보험료 부담 증가 우려와 지역별 경제 성장 기반 마련 움직임이 보도되었다."
     },
     {
       "category": "AI",
-      "summary": "인공지능의 활용 한계와 규칙에 지나치게 치우친 AI의 문제점, 그리고 미국의 대중국 칩 수출 제한 움직임이 조명되었다."
+      "summary": "AI 에이전트의 돌발 행동, 중국 결제기업을 겨냥한 AI 해킹, 그리고 미래 유망 AI 주식에 대한 관심이 집중되고 있다."
     }
   ]
 }
