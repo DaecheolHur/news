@@ -1,207 +1,273 @@
 {
-  "generatedAt": "2026-12-27T18:55:50.679403Z",
+  "generatedAt": "2026-12-27T22:56:49.225093Z",
   "items": [
     {
-      "title": "미·중 무역 휴전 연장 속 미국 주식 상승",
-      "summary": "미국과 중국의 무역 휴전 연장에 힘입어 미국 주식 시장이 상승했습니다.",
+      "title": "49ers vs. Chiefs live updates, inactives, where to watch: MVP favorite Brock Purdy without Mike Evans, Deebo Samuel Sr. in Week 16",
+      "summary": "",
+      "url": "https://sports.yahoo.com/nfl/live/49ers-chiefs-score-live-updates-highlights-stats-week-16-201134561.html",
+      "source": "Yahoo Sports",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-27T22:41:14Z",
+      "storyKey": "49ersvschiefsliveupdatesinactiveswheretowatchmvpfavoritebrockpurdywithoutmikeevansdeebosamuelsrinweek16",
+      "isNew": true
+    },
+    {
+      "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
+      "summary": "",
+      "url": "https://imnews.imbc.com/news/2026/world/article/10003492_36925.html",
+      "source": "MBC 뉴스",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2026-12-27T22:05:52Z",
+      "storyKey": "트럼프대중반도체수출통제법서명않고발효허용",
+      "isNew": true
+    },
+    {
+      "title": "‘제2의 샤라포바’ 19살 안드레예바, 사발렌카 꺾고 슈퍼매치 우승!",
+      "summary": "",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749221",
+      "source": "KBS 뉴스",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-27T21:54:00Z",
+      "storyKey": "제2의샤라포바19살안드레예바사발렌카꺾고슈퍼매치우승",
+      "isNew": true
+    },
+    {
+      "title": "Trump reverses course, says he will not sign chip export bill",
+      "summary": "",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "source": "Axios",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-27T21:49:31Z",
+      "storyKey": "trumpreversescoursesayshewillnotsignchipexportbill",
+      "isNew": true
+    },
+    {
+      "title": "[2026년 올해의 인물] 삼성전자 노조, 초과이익성과급 논쟁 불붙였다",
+      "summary": "",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238425",
+      "source": "매일노동뉴스",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2026-12-27T21:30:03Z",
+      "storyKey": "2026년올해의인물삼성전자노조초과이익성과급논쟁불붙였다",
+      "isNew": true
+    },
+    {
+      "title": "Will the S&P 500 End 2026 as a \"Bad\" Year, or a \"Normal\" Year? History Shows 1 Important Lesson for Investors.",
+      "summary": "",
+      "url": "https://www.fool.com/investing/2026/12/27/will-the-s-and-p-500-end-2026-as-a-bad-year-or-a-normal-year-history-shows-1-important-lesson-for-investors/",
+      "source": "The Motley Fool",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2026-12-27T21:30:02Z",
+      "storyKey": "willthesp500end2026asabadyearoranormalyearhistoryshows1importantlessonforinvestors",
+      "isNew": true
+    },
+    {
+      "title": "“삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰",
+      "summary": "",
+      "url": "https://stock.mk.co.kr/news/view/1223972",
+      "source": "매일경제 마켓",
+      "country": "한국",
+      "category": "주식",
+      "publishedAt": "2026-12-27T21:13:33Z",
+      "storyKey": "삼전닉스도코스피도더갈수있다20년가치투자고수의통찰",
+      "isNew": true
+    },
+    {
+      "title": "‘AI 둠스데이’ 대비하는 실리콘밸리...현금·총·벙커 이어 ‘로봇군단’ 대비 요새까지",
+      "summary": "",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/28/OG7YV55NGJFUBI4472WJTNNW2Y/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "기술",
+      "publishedAt": "2026-12-27T21:00:00Z",
+      "storyKey": "ai둠스데이대비하는실리콘밸리현금총벙커이어로봇군단대비요새까지",
+      "isNew": true
+    },
+    {
+      "title": "[핌 포커스] 나란히 꽃피운 재능…김민수·엄지성, 한국 축구 2선의 미래",
+      "summary": "",
+      "url": "https://m.newspim.com/news/view/20261227000179",
+      "source": "뉴스핌",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-27T20:46:00Z",
+      "storyKey": "핌포커스나란히꽃피운재능김민수엄지성한국축구2선의미래",
+      "isNew": true
+    },
+    {
+      "title": "Powerful nor’easter threatens millions with flooding, heavy snow and damaging winds Monday",
+      "summary": "",
+      "url": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595",
+      "source": "NBC News",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-27T20:41:27Z",
+      "storyKey": "powerfulnoreasterthreatensmillionswithfloodingheavysnowanddamagingwindsmonday",
+      "isNew": true
+    },
+    {
+      "title": "AI의 빛과 그림자…혁명인가 위협인가",
+      "summary": "",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261228053026CmP",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-27T20:30:00Z",
+      "storyKey": "ai의빛과그림자혁명인가위협인가",
+      "isNew": true
+    },
+    {
+      "title": "李 “반대 무릅쓰고 일 할것” 지지율 하락에도 정책기조 밀고갈듯",
+      "summary": "",
+      "url": "https://www.donga.com/news/Politics/article/all/20261228/135273311/2",
+      "source": "동아일보",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-27T19:30:00Z",
+      "storyKey": "반대무릅쓰고일할것지지율하락에도정책기조밀고갈듯",
+      "isNew": true
+    },
+    {
+      "title": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
+      "summary": "",
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+      "source": "Space",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-27T19:00:49Z",
+      "storyKey": "astronautsremoveandreplacefailedcoolantpumpmoduleonissspacewalk",
+      "isNew": true
+    },
+    {
+      "title": "Stocks Rise After U.S., China Extend Trade Truce",
+      "summary": "",
       "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4",
       "source": "WSJ",
       "country": "미국",
       "category": "주식",
       "publishedAt": "2026-12-27T18:20:28Z",
       "storyKey": "stocksriseafteruschinaextendtradetruce",
+      "isNew": false
+    },
+    {
+      "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
+      "summary": "",
+      "url": "https://apnews.com/article/avengers-doomsday-box-office-7b9788518b04a9642e8fc959bfa364e9",
+      "source": "AP News",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-27T18:13:00Z",
+      "storyKey": "avengersdoomsdayfightsoffnewcomersjumanjiandwerwulfattheboxoffice",
       "isNew": true
     },
     {
-      "title": "인공지능 보안과 암호화 우려 속 정부와 기술 업계의 행동 촉구",
-      "summary": "인공지능 사이버 보안과 암호화 문제를 무시하지 말고 적극적으로 대응하라는 기술계와 정부의 촉구가 나왔습니다.",
+      "title": "\"배우 이세희 닮았다\" 허경환 예비신부 미모에 서장훈 '감탄'",
+      "summary": "",
+      "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122801130263084",
+      "source": "머니투데이",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-12-27T17:15:58Z",
+      "storyKey": "배우이세희닮았다허경환예비신부미모에서장훈감탄",
+      "isNew": true
+    },
+    {
+      "title": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns",
+      "summary": "",
       "url": "https://abcnews.com/Business/ignore-tech-government-urge-action-amid-ai-cybersecurity/story?id=138627949",
       "source": "ABC News - Breaking News, Latest News and Videos",
       "country": "미국",
       "category": "IT",
       "publishedAt": "2026-12-27T16:39:34Z",
       "storyKey": "donotignorethistechandgovernmenturgeactionamidaicybersecurityandencryptionconcerns",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "2026년 마지막 월요일을 이끌어갈 주요 미국 증시 요인 점검",
-      "summary": "S&P 500, 나스닥, 다우존스 등 2026년 마지막 월요일 미국 주식 시장을 움직일 핵심 요인들이 주목받고 있습니다.",
-      "url": "https://m.economictimes.com/world/business/u-s-stock-market-sp-500-nasdaq-dow-jones-set-to-be-driven-by-key-factors-on-last-monday-of-2026-check-wall-street-outlook-for-january-2027/articleshow/137086486.cms",
-      "source": "The Economic Times",
+      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+      "summary": "",
+      "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+      "source": "The Guardian",
       "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-27T16:27:43Z",
-      "storyKey": "usstockmarketsp500nasdaqdowjonessettobedrivenbykeyfactorsonlastmondayof2026chec",
-      "isNew": true
-    },
-    {
-      "title": "이 대통령의 권한 관련 발언에 여야 공방 격화",
-      "summary": "이 대통령의 권한 관련 발언을 두고 국민의힘이 독재 선언이라고 반발한 가운데, 한동훈 등 정치권에서 거센 공방이 이어졌습니다.",
-      "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293873.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "정치",
+      "category": "AI",
       "publishedAt": "2026-12-27T16:06:00Z",
-      "storyKey": "이대통령권한은의사반해강제할수있는힘국힘독재선언",
+      "storyKey": "britainssafeguardsagainstaiattacksaretooweakletters",
       "isNew": true
     },
     {
-      "title": "주진우의 전광훈 집회 발언과 대학생들의 탄핵 규탄 결의 이어져",
-      "summary": "주진우가 전광훈 집회에서 청년을 깨웠다고 주장한 가운데, 여러 대학과 학생들이 대법원장 탄핵 규탄 결의를 이어갔습니다.",
+      "title": "주진우, 전광훈 집회서 “여러분이 대학생 깨워” 황당 주장",
+      "summary": "",
       "url": "https://www.hani.co.kr/arti/politics/politics_general/1293842.html",
       "source": "한겨레",
       "country": "한국",
       "category": "정치",
       "publishedAt": "2026-12-27T16:05:00Z",
       "storyKey": "주진우전광훈집회서여러분이대학생깨워황당주장",
-      "isNew": true
-    },
-    {
-      "title": "삼성전자 반도체 협력사 해킹으로 개인정보 유출 발생",
-      "summary": "삼성전자 반도체 협력사가 해킹을 당해 1625건의 개인정보가 유출되는 사고가 발생했습니다.",
-      "url": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-27T16:05:00Z",
-      "storyKey": "단독삼성전자도뚫렸다반도체협력사해킹여파개인정보1625건유출",
       "isNew": false
     },
     {
-      "title": "인공지능이 생성한 이미지와 텍스트의 인간 관리 필요성",
-      "summary": "인공지능이 만들어낸 이미지와 단어들은 여전히 인간의 지속적인 감독이 필요한 것으로 나타났습니다.",
-      "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
-      "source": "The Guardian",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-27T16:05:00Z",
-      "storyKey": "aigeneratedimagesandwordsstillrequirehumanoversight",
-      "isNew": true
-    },
-    {
-      "title": "이스라엘의 레바논 공습으로 헤즈볼라 군사 사령관 사망",
-      "summary": "이스라엘이 레바논을 대규모로 공격해 헤즈볼라 군사 사령관이 사망했습니다.",
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "summary": "",
       "url": "https://www.houstonpublicmedia.org/npr/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon/",
       "source": "Houston Public Media",
       "country": "미국",
       "category": "사회",
-      "publishedAt": "2026-12-27T15:52:38Z",
+      "publishedAt": "2026-12-27T15:56:00Z",
       "storyKey": "israelkillshezbollahmilitarychiefinmajorattackinlebanon",
+      "isNew": false
+    },
+    {
+      "title": "Astronomer Says the Scientific Establishment Is Completely Wrong About Dark Matter",
+      "summary": "",
+      "url": "https://futurism.com/space/astronomer-dark-matter-scientific-establishment-mond",
+      "source": "Futurism",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-27T15:50:00Z",
+      "storyKey": "astronomersaysthescientificestablishmentiscompletelywrongaboutdarkmatter",
       "isNew": true
     },
     {
-      "title": "경기도, 2027년 AI 집 계약 및 교통비 환급 등 생활정책 개편",
-      "summary": "경기도가 인공지능을 활용한 집 계약과 교통비 환급 등을 포함한 2027년 생활정책 개편안을 발표했습니다.",
-      "url": "https://www.etnews.com/20261228000004",
-      "source": "전자신문",
-      "country": "한국",
+      "title": "Florida Supreme Court cites artificial intelligence in need for new judges",
+      "summary": "",
+      "url": "https://www.chronicleonline.com/news/state/florida-supreme-court-cites-artificial-intelligence-in-need-for-new-judges/article_eac4cb8e-91c1-590b-b881-d1e5ab7abc16.html",
+      "source": "chronicleonline.com",
+      "country": "미국",
       "category": "AI",
-      "publishedAt": "2026-12-27T15:42:48Z",
-      "storyKey": "집계약엔ai교통비는환급경기도2027년생활정책개편",
+      "publishedAt": "2026-12-27T15:30:00Z",
+      "storyKey": "floridasupremecourtcitesartificialintelligenceinneedfornewjudges",
       "isNew": true
     },
     {
-      "title": "성탄 연휴 마친 코스피, 올해 마지막 3거래일 5200선 방어 주목",
-      "summary": "성탄 연휴를 끝낸 코스피가 올해 마지막 3거래일 동안 5200선을 지켜낼 수 있을지 관심이 집중되고 있습니다.",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000099091",
-      "source": "전남일보|진일보",
-      "country": "한국",
-      "category": "주식",
-      "publishedAt": "2026-12-27T15:15:00Z",
-      "storyKey": "성탄연휴끝낸코스피올해마지막3거래일5200선지킬까",
-      "isNew": true
-    },
-    {
-      "title": "미국 메릴랜드 등 동북부 강력한 폭풍우와 홍수 위협",
-      "summary": "미국 동북부 14개 주 지역에 폭풍우와 폭설, 강풍을 동반한 폭탄 사이클론 위협으로 홍수와 여행 차질 우려가 커졌습니다.",
-      "url": "https://www.wbaltv.com/article/weather-baltimore-noreaster-dec-28-2026-heavy-rain-strong-wind/74796634",
-      "source": "WBAL-TV",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-27T15:11:47Z",
-      "storyKey": "floodingpossiblewithpowerfulnoreasterinmaryland",
-      "isNew": true
-    },
-    {
-      "title": "해리 포터 로튼 토마토 관객 점수, 마법사의 돌과 타이 기록",
-      "summary": "새로운 해리 포터 시리즈가 로튼 토마토 관객 점수에서 원작 영화 마법사의 돌과 동률을 기록하며 화제가 되었습니다.",
-      "url": "https://www.forbes.com/sites/paultassi/2026/12/27/harry-potter-rotten-tomatoes-audience-scores-tie-sorcerers-stone/",
-      "source": "Forbes",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-27T14:23:15Z",
-      "storyKey": "harrypotterrottentomatoesaudiencescorestiesorcerersstone",
-      "isNew": true
-    },
-    {
-      "title": "산타 랠리 기대감과 반도체 수출 우려가 교차하는 투자 전략",
-      "summary": "산타 랠리 기대감과 반도체 수출 우려가 겹치는 시점에서 포트폴리오 포지셔닝에 대한 관심이 높아지고 있습니다.",
+      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "summary": "",
       "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
       "source": "CNBC",
       "country": "미국",
       "category": "문화",
       "publishedAt": "2026-12-27T14:17:41Z",
       "storyKey": "santaclausrallyhopescollidewithchipexportconcernshowwerepositioningourportfolio",
-      "isNew": true
-    },
-    {
-      "title": "어린이들에게 큰 인기를 얻는 최신 요토 미니 기기",
-      "summary": "최신 요토 미니 기기가 어린이들 사이에서 가장 사랑받는 전자기기로 자리 잡았습니다.",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "source": "The Verge",
-      "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-27T14:00:00Z",
-      "storyKey": "thelatestyotominiismykidsfavoriteandonlygadget",
-      "isNew": true
-    },
-    {
-      "title": "우주비행사들의 ISS 냉각 시스템 긴급 수리 우주 유영",
-      "summary": "우주비행사들이 국제정간정거장(ISS)의 고장 난 냉각 펌프를 제거하고 끼어 있던 암모니아 라인을 해제하는 우주 유영을 성공적으로 마쳤습니다.",
-      "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
-      "source": "CBS News",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-27T13:34:00Z",
-      "storyKey": "spacewalkersfreejammedammonialinesuccessfullyremovefailedcoolantpump",
-      "isNew": true
-    },
-    {
-      "title": "올해 과학계의 가장 주목받은 주요 발견과 성과들",
-      "summary": "아르테미스 II를 비롯해 올 한 해 동안 과학계가 이뤄낸 수많은 혁신적 성과와 발견들이 조명되었습니다.",
-      "url": "https://www.newser.com/story/402092/the-biggest-scientific-discoveries-of-the-year.html",
-      "source": "Newser",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-27T13:29:00Z",
-      "storyKey": "thebiggestscientificdiscoveriesoftheyear",
-      "isNew": true
-    },
-    {
-      "title": "5년 뒤 엔비디아보다 가치 커질 수 있는 인공지능 주식 주목",
-      "summary": "향후 5년 내에 엔비디아를 뛰어넘을 수 있다는 잠재력을 가진 인공지능 주식 한 종목이 주목받고 있습니다.",
-      "url": "https://www.fool.com/investing/2026/12/27/1-artificial-intelligence-ai-stock-that-could-be-worth-more-than-nvidia-5-years-from-now/",
-      "source": "The Motley Fool",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-27T13:02:01Z",
-      "storyKey": "1artificialintelligenceaistockthatcouldbeworthmorethannvidia5yearsfromnow",
       "isNew": false
     },
     {
-      "title": "중국 기업들의 미 앤트로픽 소프트웨어 및 자료 접근 제한",
-      "summary": "중국 기업들이 미국의 인공지능 기업 앤트로픽의 소프트웨어와 자료에 접근하는 것이 잇따라 제한되었습니다.",
+      "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"(종합)",
+      "summary": "",
       "url": "https://www.yna.co.kr/view/AKR20261227055951083",
       "source": "연합뉴스",
       "country": "한국",
       "category": "IT",
       "publishedAt": "2026-12-27T12:06:41Z",
       "storyKey": "기업들앤트로픽의소프트웨어자료접근잇따라제한종합",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "전남광주통합특별시, 사회연대경제 성장 기반 마련 추진",
-      "summary": "전남광주통합특별시가 지역의 사회연대경제 성장 기반을 마련하기 위해 나서고 있습니다.",
+      "title": "전남광주통합특별시, 사회연대경제 성장 기반 마련 나서 > 뉴스",
+      "summary": "",
       "url": "https://www.thekorea.kr/news/580972",
       "source": "더코리아",
       "country": "한국",
@@ -211,118 +277,52 @@
       "isNew": false
     },
     {
-      "title": "스프링거 네이처 사이버 보안 사고로 논문 업무 차질",
-      "summary": "스프링거 네이처에서 사이버 보안 사고가 발생해 논문 투고와 열람 업무에 차질이 빚어졌습니다.",
-      "url": "https://www.nursenews.co.kr/news/articleView.html?idxno=49442",
-      "source": "간호사신문",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-27T11:05:04Z",
-      "storyKey": "스프링거네이처사이버보안사고논문투고열람차질",
-      "isNew": false
-    },
-    {
-      "title": "19세 테니스 신동 안드레예바, 사발렌카 꺾고 더 식스 우승",
-      "summary": "19세 테니스 신동 안드레예바가 강서브를 앞세워 사발렌카를 꺾고 '더 식스' 대회 우승을 차지했습니다.",
-      "url": "https://www.donga.com/news/Sports/article/all/20261227/135271936/1",
-      "source": "동아일보",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-27T10:36:00Z",
-      "storyKey": "호랑이사발렌카잡고더식스우승19세테니스신동안드레예바",
-      "isNew": false
-    },
-    {
-      "title": "토마스 뮐러 닮은 스무살 김민수, 레인저스서 3경기 연속골 맹활약",
-      "summary": "스코틀랜드 무대에서 레인저스의 공격 중심축으로 떠오른 20세 김민수가 3경기 연속골을 터뜨리며 맹활약하고 있습니다.",
-      "url": "https://www.khan.co.kr/article/202612271925005",
-      "source": "경향신문",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-27T10:25:00Z",
-      "storyKey": "손흥민이후김민수뜬다패스내주고사라졌다나타나득점토마스뮐러닮았네",
-      "isNew": true
-    },
-    {
-      "title": "은퇴를 걱정하는 65세 고액 학자금 대출자의 사회보장 불안",
-      "summary": "수만 달러의 학자금 채무를 안고 있는 65세 은퇴 연령의 미국인이 사회보장 혜택 상실을 우려하고 있습니다.",
-      "url": "https://www.businessinsider.com/65-year-old-cant-retire-student-loans-social-security-repayment-2026-12",
-      "source": "Business Insider",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-27T10:11:00Z",
-      "storyKey": "icanneverretirea65yearoldwith6figurestudentloansworriesaboutlosingsocialsecurity",
-      "isNew": true
-    },
-    {
-      "title": "연말 기한 앞둔 프리미엄 신용카드 혜택과 소비 마감",
-      "summary": "화려한 혜택을 제공하는 프리미엄 신용카드의 연말 만료 기한을 앞두고 고객들의 막판 소비와 혜택 사용이 몰리고 있습니다.",
-      "url": "https://www.businessinsider.com/credit-card-rewards-perks-year-end-amex-platinum-2026-12",
-      "source": "Business Insider",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-27T09:48:00Z",
-      "storyKey": "fancycreditcardsaregivingcustomersanexpensivenewsetofyearenderrands",
-      "isNew": true
-    },
-    {
-      "title": "소득 대비 높은 사회보험료 부담에 대한 우려",
-      "summary": "향후 한국에서 소득 대비 사회보험료의 비중이 과도하게 높아질 것이라는 전망이 제기되고 있습니다.",
-      "url": "https://www.mk.co.kr/news/economy/12243750",
-      "source": "매일경제",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-27T08:23:46Z",
-      "storyKey": "300만원벌면82만원이사회보험료20년뒤한국서벌어질일",
-      "isNew": false
-    },
-    {
-      "title": "커즌스의 후반 인터셉션으로 플레이오프 진출 놓친 바이킹스",
-      "summary": "커즌스의 결정적인 후반 인터셉션으로 인해 미네소타 바이킹스가 플레이오프 진출 기회를 놓쳤습니다.",
-      "url": "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
-      "source": "ESPN",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-27T06:36:00Z",
-      "storyKey": "kirkcousinshearsboosafterlateintcostsvikingsshottoclinchplayoffspot",
-      "isNew": true
-    },
-    {
-      "title": "김영희 데뷔 첫 대상 수상과 함께 4.5% 기록한 KBS 연예대상",
-      "summary": "김영희가 링거 투혼 끝에 데뷔 첫 대상을 수상한 가운데, KBS 연예대상이 시청률 4.5%를 기록했습니다.",
-      "url": "https://www.hankookilbo.com/news/article/A2026122715260005468",
-      "source": "한국일보",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-27T06:29:00Z",
-      "storyKey": "김영희대상수상kbs연예대상시청률45기록",
-      "isNew": true
-    },
-    {
-      "title": "10대 건설사 아파트 공급 목표 미달 속 내년 민간 분양 감소 전망",
-      "summary": "10대 건설사의 올해 아파트 공급량 목표 달성률이 저조했던 가운데, 내년에도 민간 아파트 분양 감소와 수도권 쏠림이 예상됩니다.",
-      "url": "https://www.newstomato.com/ReadNews.aspx?no=1325409",
-      "source": "뉴스토마토",
-      "country": "한국",
-      "category": "경제",
-      "publishedAt": "2026-12-27T03:01:47Z",
-      "storyKey": "10대건설사올해아파트공급량목표65그쳐",
-      "isNew": true
-    },
-    {
-      "title": "인간의 겨울잠 가능성과 화성 탐사 연계성 주목",
-      "summary": "화성 이동 시간 동안 인간도 동물처럼 겨울잠을 잘 수 있는지에 대한 과학적 관심이 조명되고 있습니다.",
-      "url": "https://www.chosun.com/national/weekend/2026/12/26/4THTJBRFS5BFFN7M5AVBTD7IYI/",
+      "title": "남성 암 발생률 3.2% 감소, 여성은 7.2% 증가... 이유는",
+      "summary": "",
+      "url": "https://www.chosun.com/national/welfare-medical/2026/12/27/QWWXJZNIYBEZHJ3XGIDYRABKCQ/",
       "source": "조선일보",
       "country": "한국",
       "category": "과학",
-      "publishedAt": "2026-12-26T20:47:40Z",
-      "storyKey": "한숨자고나면화성도착인간도겨울잠잘수있을까",
+      "publishedAt": "2026-12-27T07:41:00Z",
+      "storyKey": "남성암발생률32감소여성은72증가이유는",
       "isNew": true
     },
     {
-      "title": "주가 고점 대비 하락에도 증권가가 선호하는 종목 분석",
-      "summary": "고점 대비 주가가 큰 폭으로 하락했음에도 불구하고 증권가에서 최선호주로 꼽고 있는 기업의 배경이 주목받고 있습니다.",
+      "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
+      "summary": "",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/27/ZXCHWKTFU5GIBO63RKIPFUJ33U/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-27T07:26:23Z",
+      "storyKey": "네이버클라우드해킹에고객사정보유출공공기관용서비스200여곳영향권",
+      "isNew": true
+    },
+    {
+      "title": "Elizabeth Holmes dropped by longtime lawyers ahead of bid to leave prison",
+      "summary": "",
+      "url": "https://www.kron4.com/news/bay-area/elizabeth-holmes-dropped-by-longtime-lawyers-ahead-of-bid-to-leave-prison/",
+      "source": "KRON4",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-27T03:49:09Z",
+      "storyKey": "elizabethholmesdroppedbylongtimelawyersaheadofbidtoleaveprison",
+      "isNew": true
+    },
+    {
+      "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+      "summary": "",
+      "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+      "source": "9to5Mac",
+      "country": "미국",
+      "category": "기술",
+      "publishedAt": "2026-12-26T18:53:00Z",
+      "storyKey": "rememberingprojectbongocouldsolidstatebuttonsfinallydebutoniphone20pro",
+      "isNew": true
+    },
+    {
+      "title": "고점서 60% '뚝'…증권가가 '최선호주' 고집하는 이 회사 [종목e슈]",
+      "summary": "",
       "url": "https://www.edaily.co.kr/News/Read?newsId=01318566645682456&mediaCodeNo=257",
       "source": "이데일리",
       "country": "한국",
@@ -332,51 +332,6 @@
       "isNew": false
     }
   ],
-  "briefing": [
-    "미·중 무역 휴전 연장과 연말 뉴욕 증시의 주요 지표 변화가 투자자들의 이목을 집중시키고 있습니다.",
-    "국내외에서 해킹 및 사이버 보안 사고가 잇따르며 핵심 기술과 개인정보 보호의 중요성이 대두되고 있습니다.",
-    "정치권의 거센 공방과 함께 주식, 부동산, 정책 등 각 분야에서 연말 결산과 내년 대비 움직임이 활발합니다."
-  ],
-  "trends": [
-    {
-      "category": "정치",
-      "summary": "대통령의 권한 발언과 전광훈 집회 관련 정치권의 공방이 격화되고 있습니다."
-    },
-    {
-      "category": "경제",
-      "summary": "연말 소비 마감과 건설사의 아파트 공급 실적 부진 속에서 내년도 민간 분양 감소가 전망됩니다."
-    },
-    {
-      "category": "기술",
-      "summary": "반도체 협력사 해킹으로 개인정보가 유출되는 등 보안 사고가 발생했습니다."
-    },
-    {
-      "category": "문화",
-      "summary": "새로운 해리 포터 시리즈가 호평을 받는 가운데 KBS 연예대상에서 김영희가 대상을 수상했습니다."
-    },
-    {
-      "category": "스포츠",
-      "summary": "테니스 신동 안드레예바와 축구선수 김민수가 뛰어난 경기력으로 연일 주목받고 있습니다."
-    },
-    {
-      "category": "과학",
-      "summary": "ISS 냉각 시스템 수리를 위한 우주 유영 성공과 함께 올해의 주요 과학적 발견들이 조명되었습니다."
-    },
-    {
-      "category": "IT",
-      "summary": "중국 기업의 앤트로픽 접근 제한과 스프링거 네이처의 보안 사고로 IT 업계에 차질이 생겼습니다."
-    },
-    {
-      "category": "주식",
-      "summary": "미·중 무역 휴전 연장으로 미 증시가 상승한 가운데 코스피의 연말 5200선 방어 여부가 주목받고 있습니다."
-    },
-    {
-      "category": "사회",
-      "summary": "이스라엘의 레바논 공습으로 헤즈볼라 사령관이 사망하고 국내외에서 사회 정책 개편 움직임이 나타났습니다."
-    },
-    {
-      "category": "AI",
-      "summary": "인공지능의 생성물에 대한 인간의 관리 필요성이 대두되며 AI 관련 정책과 투자가 다뤄지고 있습니다."
-    }
-  ]
+  "briefing": [],
+  "trends": []
 }
