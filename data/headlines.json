@@ -1,262 +1,295 @@
 {
-  "generatedAt": "2026-12-29T21:17:19.756992Z",
+  "generatedAt": "2026-12-30T01:58:42.674412Z",
   "items": [
     {
-      "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-      "summary": "",
+      "title": "유엔 긴급회의서 미국·쿠바 공습 비판 쏟아져",
+      "summary": "유엔 사무총장과 미국의 동맹 및 적대국들이 긴급회의에서 쿠바 공습을 비판한 가운데, 법률 전문가들은 이번 공격이 명백히 불법이라고 지적했다.",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/29/un-chief-china-russia-condemn-trumps-cuba-strikes-emergency-meeting/",
+      "source": "The Washington Post",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2026-12-30T01:49:14Z",
+      "storyKey": "unchiefusalliesandrivalscriticizecubastrikesatemergencymeeting",
+      "isNew": true
+    },
+    {
+      "title": "2026년 사이버보안: AI가 시험대에 올린 헬스케어 방어망",
+      "summary": "2026년 사이버보안 분야에서는 AI가 헬스케어 산업의 방어 체계를 시험대에 오르게 만들 전망이다.",
+      "url": "https://www.healthcareitnews.com/news/2026-cybersecurity-ai-puts-healthcares-defenses-test",
+      "source": "Healthcare IT News",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2026-12-30T01:01:39Z",
+      "storyKey": "2026incybersecurityaiputshealthcaresdefensestothetest",
+      "isNew": true
+    },
+    {
+      "title": "김연경, 여성 운동선수 최초로 MBC 방송연예대상 수상",
+      "summary": "배구선수 김연경이 강호동 이후 18년 만에 선수 출신이자 여성 운동선수 최초로 MBC 연예대상을 수상하며 큰 감동을 선사했다.",
+      "url": "https://www.khan.co.kr/article/202612300952001",
+      "source": "경향신문",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2026-12-30T00:52:00Z",
+      "storyKey": "큰용기드리고파코트넘어예능정상에선김연경여성운동선수첫mbc연예대상",
+      "isNew": true
+    },
+    {
+      "title": "부산소마고, 마이크로소프트와 AI·사이버보안 교육과정 운영",
+      "summary": "부산소마고가 마이크로소프트와 손잡고 인공지능 및 사이버보안 교육과정을 운영한다.",
+      "url": "https://www.yna.co.kr/view/AKR20261230050700051",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-30T00:48:21Z",
+      "storyKey": "부산소마고마이크로소프트와ai사이버보안교육과정운영",
+      "isNew": true
+    },
+    {
+      "title": "보안기자들이 선정한 2027 사이버보안 핫 키워드",
+      "summary": "보안기자들이 2027년을 이끌어갈 주요 사이버보안 키워드를 선정했다.",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148282",
+      "source": "보안뉴스",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2026-12-30T00:45:03Z",
+      "storyKey": "보안기자들이선정한2027사이버보안hotkeywords",
+      "isNew": true
+    },
+    {
+      "title": "서울성모병원, 생성형 AI 활용 가이드라인 마련",
+      "summary": "서울성모병원이 개인 계정의 AI에는 공개 데이터만 활용하도록 하는 생성형 AI 가이드라인을 마련했다.",
+      "url": "https://www.medigatenews.com/news/4091420593",
+      "source": "MEDI:GATE NEWS",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2026-12-30T00:39:00Z",
+      "storyKey": "개인계정ai엔공개데이터만서울성모병원생성형ai활용가이드라인마련",
+      "isNew": true
+    },
+    {
+      "title": "AI 우려와 국채금리 상승에 뉴욕증시 하락 마감",
+      "summary": "AI 관련 우려와 국채 금리 상승이 맞물리면서 뉴욕증시가 하락세로 장을 마감했다.",
       "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
       "source": "Reuters",
       "country": "미국",
       "category": "주식",
-      "publishedAt": "2026-12-29T21:01:39Z",
-      "storyKey": "sp500nasdaqendlowerasaiworriesrisingyieldsstircaution",
+      "publishedAt": "2026-12-30T00:36:15Z",
+      "storyKey": "equitiesendlowerasaiworriesrisingyieldsstircaution",
       "isNew": true
     },
     {
-      "title": "Anthony Davis traded from Wizards to Warriors: Answering the biggest questions",
-      "summary": "",
-      "url": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
-      "source": "ESPN",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-29T20:25:00Z",
-      "storyKey": "anthonydavistradedfromwizardstowarriorsansweringthebiggestquestions",
-      "isNew": true
-    },
-    {
-      "title": "[2026 산업계 결산⑥] ‘해킹 청구서’ 치른 통신, AI 판 키운 플랫폼",
-      "summary": "",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291054324250123",
-      "source": "대한경제",
-      "country": "한국",
-      "category": "AI",
-      "publishedAt": "2026-12-29T20:20:25Z",
-      "storyKey": "2026산업계결산해킹청구서치른통신ai판키운플랫폼",
-      "isNew": true
-    },
-    {
-      "title": "코스피 5,200선 회복 마감…코스닥 3%대 급등",
-      "summary": "",
-      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261230051924mDF",
-      "source": "연합뉴스TV",
+      "title": "코스피, 마지막 거래일 1%대 하락 출발 후 코스닥은 강세",
+      "summary": "국내 증시 마지막 거래일 코스피는 1%대 하락 출발한 반면 코스닥은 강세를 보였다.",
+      "url": "https://www.yna.co.kr/view/AKR20261230035751008",
+      "source": "연합뉴스",
       "country": "한국",
       "category": "주식",
-      "publishedAt": "2026-12-29T20:19:00Z",
-      "storyKey": "코스피5200선회복마감코스닥3대급등",
+      "publishedAt": "2026-12-30T00:28:02Z",
+      "storyKey": "코스피마지막거래일1대하락출발코스닥강세종합",
       "isNew": true
     },
     {
-      "title": "'AI Pastor' Justin Lester Explains Why Christians Should Embrace Artificial Intelligence, Not Fear It",
-      "summary": "",
-      "url": "https://www.crosswalk.com/video/ai-pastor-justin-lester-explains-why-christians-should-embrace-artificial-intelligence-not-fear-it.html",
-      "source": "Crosswalk.com",
+      "title": "라데인데, 인공지능 관련 신간 저술 및 새로운 시각 제시",
+      "summary": "라데인데가 인공지능에 관한 새로운 책을 저술하고 관련 시각을 공유했다.",
+      "url": "https://www.stonybrook.edu/mechanical-engineering/news/ladeinde-authors-new-book-and-perspective-on-ai.html",
+      "source": "Stony Brook University",
       "country": "미국",
       "category": "AI",
-      "publishedAt": "2026-12-29T19:46:00Z",
-      "storyKey": "aipastorjustinlesterexplainswhychristiansshouldembraceartificialintelligencenotfearit",
+      "publishedAt": "2026-12-30T00:21:52Z",
+      "storyKey": "ladeindeauthorsnewbookandperspectiveonai",
       "isNew": true
     },
     {
-      "title": "Google System Breached by Hacker Who Stole Gemini AI Code",
-      "summary": "",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
-      "source": "Bloomberg.com",
+      "title": "엘리자베스 홈즈, 사기 유죄 판결 무효화 요구",
+      "summary": "엘리자베스 홈즈 측이 사기 유죄 판결을 철회해달라고 요구한 것에 대해 검찰은 재판을 다시 하려는 시도라며 맞섰다.",
+      "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
+      "source": "CBS News",
       "country": "미국",
       "category": "경제",
-      "publishedAt": "2026-12-29T19:37:53Z",
-      "storyKey": "googlesystembreachedbyhackerwhostolegeminiaicode",
+      "publishedAt": "2026-12-29T23:43:04Z",
+      "storyKey": "elizabethholmespushestovacatefraudconvictionasprosecutorscountersheisrelitigatinghertrial",
       "isNew": true
     },
     {
-      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-      "summary": "",
-      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "title": "키움증권, 변동성 줄어든 한국 증시 반도체 비중 축소 지양 조언",
+      "summary": "키움증권이 변동성 부담이 줄어든 한국 증시에서 반도체 비중 축소를 지양하라고 조언한 가운데, 증권가에서는 최근 증시 부진에 대한 이례적인 반성문이 잇따라 나오고 있다.",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451799",
+      "source": "연합인포맥스",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2026-12-29T23:19:00Z",
+      "storyKey": "키움변동성부담줄어든증시반도체비중축소지양",
+      "isNew": true
+    },
+    {
+      "title": "워리어스, 그린 포함 패키지로 위저즈의 앤서니 데이비스 영입",
+      "summary": "골든스테이트 워리어스가 드레이먼드 그린 등을 내주고 워싱턴 위저즈로부터 앤서니 데이비스를 영입했다.",
+      "url": "https://www.nytimes.com/athletic/7896223/2026/12/29/anthony-davis-draymond-green-traded-warriors-wizards-blockbuster/",
       "source": "The New York Times",
       "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-29T23:00:16Z",
+      "storyKey": "wizardstradeanthonydavistowarriorsforpackagethatincludesdraymondgreensources",
+      "isNew": true
+    },
+    {
+      "title": "미 의회, 민주당 주도 속 머스크·알트만 등 AI 최고경영자들 청문회 소환",
+      "summary": "미국 민주당이 인공지능 규제를 추진하는 가운데, 일론 머스크와 샘 알트만 등 주요 AI 기업 최고경영자들이 2월 미 의회 청문회에 출석할 예정이다.",
+      "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
+      "source": "Reuters",
+      "country": "미국",
       "category": "경제",
-      "publishedAt": "2026-12-29T19:12:34Z",
-      "storyKey": "muskaltmanzuckerbergandotherstotestifyincongressonaisafety",
+      "publishedAt": "2026-12-29T22:50:13Z",
+      "storyKey": "muskaltmanamongaibossestofaceuscongressasdemocratsseekregulation",
       "isNew": true
     },
     {
-      "title": "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US",
-      "summary": "",
-      "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
-      "source": "The Guardian",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2026-12-29T18:54:00Z",
-      "storyKey": "verybasicandprettyoldimagesofallegedcubandronesleaveexpertsscepticaloverthreattous",
-      "isNew": true
-    },
-    {
-      "title": "Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’",
-      "summary": "",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/",
-      "source": "Variety",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-29T18:20:00Z",
-      "storyKey": "francescaeastwoodsharesafinalphotoshetookofdadclinteastwoodbeforehisdeathweneversaidgoodbyejustseeyoulater",
-      "isNew": true
-    },
-    {
-      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
-      "summary": "",
-      "url": "https://www.fool.com/investing/2026/12/29/prediction-this-artificial-intelligence-ai-memory-stock-will-beat-micron-in-2027/",
-      "source": "The Motley Fool",
+      "title": "민주당 내 인공지능 합동특별위원회 신설을 둘러싼 주도권 싸움",
+      "summary": "미국 민주당 내에서 인공지능 합동특별위원회 구성을 두고 세력 다툼이 벌어지고 있다.",
+      "url": "https://broadbandbreakfast.com/turf-war-among-democrats-regarding-joint-select-artificial-intelligence-committee/",
+      "source": "Broadband Breakfast",
       "country": "미국",
       "category": "AI",
-      "publishedAt": "2026-12-29T17:57:02Z",
-      "storyKey": "predictionthisartificialintelligenceaimemorystockwillbeatmicronin2027",
+      "publishedAt": "2026-12-29T22:24:49Z",
+      "storyKey": "turfwaramongdemocratsregardingjointselectartificialintelligencecommittee",
       "isNew": true
     },
     {
-      "title": "‘출연료 1000만원 기부’ 김민, 신인상 받고 침묵 왜?",
-      "summary": "",
-      "url": "https://www.donga.com/news/Culture/article/all/20261230/135288271/1",
-      "source": "동아일보",
+      "title": "메타 AI 책임자, 비공개 행사에서 인간을 폄하하는 발언 논란",
+      "summary": "메타의 AI 최고 책임자가 비공개 사적 모임에서 인간을 비하하는 표현을 사용하며 AI가 인간을 대체할 것이라고 언급했다.",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "source": "The New York Times",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2026-12-29T22:24:29Z",
+      "storyKey": "atprivateretreatmetaaichiefcalledhumansretardswhomaiwillsupplant",
+      "isNew": true
+    },
+    {
+      "title": "김정은, 트럼프에 좋은 감정 표명하며 한국은 무조건 배척 선언",
+      "summary": "김정은 북한 국무위원장이 트럼프 미국 대통령에 대해 여전히 좋은 감정을 갖고 있으며 적대 정책 철회 시 관계 개선이 가능하다면서도 한국은 무조건 배척하겠다고 밝혔다.",
+      "url": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
+      "source": "MBC 뉴스",
       "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-29T17:29:49Z",
-      "storyKey": "출연료1000만원기부김민신인상받고침묵왜",
+      "category": "정치",
+      "publishedAt": "2026-12-29T22:21:59Z",
+      "storyKey": "김정은트럼프에여전히좋은감정한국은무조건배척해야",
       "isNew": true
     },
     {
-      "title": "[한국은 지금] 주한 쿠바대사 “국제사회, 미 군사공격 규탄 촉구”",
-      "summary": "",
+      "title": "주말 경기 확대 방안 두고 KOVO와 OK저축은행 간 갈등 격화",
+      "summary": "V리그 주말 경기 확대를 둘러싼 갈등으로 KOVO와 OK저축은행 간에 구단 해체 협박과 총재 제소 등 공방이 거세지고 있다.",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751433",
+      "source": "KBS 뉴스",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-29T21:53:00Z",
+      "storyKey": "주말경기확대놓고kovook저축은행갈등격화해체협박vs총재제소",
+      "isNew": true
+    },
+    {
+      "title": "우주비행사들, 세 차례 우주 유영 끝에 국제우주정거장 냉각장치 수리 완료",
+      "summary": "우주비행사들이 세 번째 우주 유영 임무를 성공적으로 마치며 국제우주정거장의 고장 난 냉각 시스템 복구를 완료했다.",
+      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "source": "The Guardian",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-29T21:03:00Z",
+      "storyKey": "astronautsrestoreissfunctionalityonthirdspacewalktorepairstationscoolingsystem",
+      "isNew": true
+    },
+    {
+      "title": "고 클린트 이스트우드의 딸 프란체스카, 아버지가 남긴 마지막 사진 공개",
+      "summary": "할리우드 전설 고 클린트 이스트우드의 딸 프란체스카가 아버지를 추모하며 생전 마지막 사진을 공개했다.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-last-photo-daughter-francesca-eastwood-1236786713/",
+      "source": "The Hollywood Reporter",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-29T19:53:15Z",
+      "storyKey": "clinteastwoodsdaughterfrancescarevealslastphotoshetookofhim",
+      "isNew": true
+    },
+    {
+      "title": "주한 쿠바대사, 한국 정부에 미 군사공격 규탄 동참 요청",
+      "summary": "주한 쿠바대사가 한국 정부에 미국의 군사 공격을 규탄해 줄 것을 공식 요청했다.",
       "url": "https://www.voakorea.com/a/cuba-korea/8241379.html",
       "source": "VOA 한국어 홈페이지",
       "country": "한국",
       "category": "사회",
       "publishedAt": "2026-12-29T16:50:20Z",
-      "storyKey": "한국은지금주한쿠바대사국제사회미군사공격규탄촉구",
+      "storyKey": "한국은지금주한쿠바대사한국정부에미군사공격규탄요청",
       "isNew": true
     },
     {
-      "title": "Nick Cannon in Tax Trouble: IRS Reportedly Claims He Owes Them $6.6 Million",
-      "summary": "",
-      "url": "https://www.yahoo.com/entertainment/celebrity/articles/nick-cannon-tax-trouble-irs-162113150.html",
-      "source": "Yahoo",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-29T16:21:13Z",
-      "storyKey": "nickcannonintaxtroubleirsreportedlyclaimsheowesthem66million",
-      "isNew": true
-    },
-    {
-      "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
-      "summary": "",
-      "url": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/",
-      "source": "9to5Mac",
+      "title": "우팅, 2027년 출시 목표로 풀사이즈 키보드 100HE 공개",
+      "summary": "우팅이 2027년 3분기 생산을 목표로 하는 풀사이즈 게이밍 키보드 '100HE'의 로드맵을 공개했다.",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "source": "The Verge",
       "country": "미국",
       "category": "기술",
-      "publishedAt": "2026-12-29T15:52:00Z",
-      "storyKey": "newdetailsarriveforiphone20proiphoneair2andmore",
+      "publishedAt": "2026-12-29T16:04:50Z",
+      "storyKey": "wootings100heisitsnextfullsizekeyboardcomingin2027",
       "isNew": true
     },
     {
-      "title": "탄핵심판 1회초 ‘소추권 남용’ vs ‘사법권 일탈’…‘대법관 격려금’ 공방에 고성",
-      "summary": "",
+      "title": "탄핵심판 1회 변론서 소추권 남용과 사법권 일탈 두고 고성 공방",
+      "summary": "헌법재판소 탄핵심판 첫 변론에서 '소추권 남용'과 '사법권 일탈' 주장이 맞부딪치며 대법관 격려금 문제를 두고 고성이 오갔다.",
       "url": "https://www.hani.co.kr/arti/society/society_general/1294246.html",
       "source": "한겨레",
       "country": "한국",
       "category": "정치",
       "publishedAt": "2026-12-29T15:44:00Z",
       "storyKey": "탄핵심판1회초소추권남용vs사법권일탈대법관격려금공방에고성",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "Hackers breached Citrix’s cloud service for managing work devices",
-      "summary": "",
-      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
-      "source": "CyberScoop",
-      "country": "미국",
-      "category": "IT",
-      "publishedAt": "2026-12-29T15:37:29Z",
-      "storyKey": "hackersbreachedcitrixscloudserviceformanagingworkdevices",
-      "isNew": true
-    },
-    {
-      "title": "배구연맹 “이사회서 구단 해체 협박”… OK저축은행 “이호진 총재 반말·고성, 상벌위 신고”",
-      "summary": "",
-      "url": "https://www.seoul.co.kr/news/sport/volleyball/2026/12/30/20261230034002",
-      "source": "서울신문",
+      "title": "지하 벙커 찾는 테크 기업가들… 현실로 다가온 AI 둠스데이 공포",
+      "summary": "샘 알트만을 비롯한 주요 기술 개발자들이 인공지능의 위협에 대비해 지하 벙커를 찾는 현상이 주목받고 있다.",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/30/J4KFX45JTFBHBGPXBUVBKNDHBM/",
+      "source": "조선일보",
       "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-29T15:34:30Z",
-      "storyKey": "배구연맹이사회서구단해체협박ok저축은행이호진총재반말고성상벌위신고",
+      "category": "기술",
+      "publishedAt": "2026-12-29T15:32:00Z",
+      "storyKey": "진짜ai둠스데이오나올트먼이어개발자들도지하벙커",
       "isNew": true
     },
     {
-      "title": "World Congress of the International Federation of Otorhinolaryngological Societies Reinforces International Miller School of Medicine Otolaryngology Leadership",
-      "summary": "",
-      "url": "https://news.med.miami.edu/miller-school-otolaryngology-ifos-2026/",
-      "source": "University of Miami",
+      "title": "잭 브라운 전처 켈리 야즈디, 이혼 발표 후 카르마 언급",
+      "summary": "가수 잭 브라운과 켄드라 스콧의 이혼 소식 이후 전처 켈리 야즈디가 소셜미디어를 통해 의미심장한 글을 게시했다.",
+      "url": "https://www.usatoday.com/story/entertainment/music/2026/12/29/zac-brown-ex-wife-kelly-yazdi-kendra-scott-split/93408085007/",
+      "source": "USA Today",
       "country": "미국",
-      "category": "사회",
-      "publishedAt": "2026-12-29T14:44:14Z",
-      "storyKey": "worldcongressoftheinternationalfederationofotorhinolaryngologicalsocietiesreinforcesinternationalmillerschoolofmedicineotolaryngologyleadership",
+      "category": "문화",
+      "publishedAt": "2026-12-29T14:49:00Z",
+      "storyKey": "zacbrownsexwifekellyyazdipostsaboutkarmaafterkendrascottsplit",
       "isNew": true
     },
     {
-      "title": "Astronauts complete successful 3-spacewalk repair of critical ISS cooling system",
-      "summary": "",
-      "url": "https://www.cbsnews.com/news/spacewalkers-restore-normal-cooling-space-station-pump-replacement/",
-      "source": "CBS News",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-29T13:03:00Z",
-      "storyKey": "astronautscompletesuccessful3spacewalkrepairofcriticalisscoolingsystem",
-      "isNew": true
-    },
-    {
-      "title": "[프로축구] '해산 위기' 광주FC, 이정규 감독 경질…전남광주통합시 고강도 감사 착수",
-      "summary": "",
+      "title": "광주FC, 이정규 감독 경질 속 전남광주시 고강도 감사 착수",
+      "summary": "해체 위기에 놓인 광주FC가 이정규 감독을 전격 경질하고 전남광주시로부터 5대 분야에 걸친 고강도 감사를 받게 되었다.",
       "url": "https://www.newspim.com/news/view/20261229001216",
       "source": "뉴스핌",
       "country": "한국",
       "category": "스포츠",
       "publishedAt": "2026-12-29T12:09:00Z",
       "storyKey": "프로축구해산위기광주fc이정규감독경질전남광주통합시고강도감사착수",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
-      "summary": "",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229195145O6b",
-      "source": "연합뉴스TV",
-      "country": "한국",
-      "category": "경제",
-      "publishedAt": "2026-12-29T10:51:00Z",
-      "storyKey": "동일콜센터오뚜기매일유업등식품업계줄줄이해킹",
-      "isNew": true
-    },
-    {
-      "title": "'성북구 10대 살인범' 아들, 고가 시계 절도 혐의 무죄",
-      "summary": "",
-      "url": "https://imnews.imbc.com/news/2026/society/article/10003987_36918.html",
-      "source": "MBC 뉴스",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-29T10:01:50Z",
-      "storyKey": "성북구10대살인범아들고가시계절도혐의무죄",
-      "isNew": true
-    },
-    {
-      "title": "Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
-      "summary": "",
+      "title": "2027년 S&P 500 폭락 시 과거 5대 약세장만큼 심각하지 않을 것이라는 전망",
+      "summary": "2027년 S&P 500 지수가 폭락하더라도 과거 역사적 약세장들만큼 파괴적이지는 않을 것이라는 전망이 나왔다.",
       "url": "https://www.nasdaq.com/articles/prediction-if-sp-500-crashes-2027-it-wont-be-bad-these-5-historic-bear-markets",
       "source": "Nasdaq",
       "country": "미국",
       "category": "주식",
       "publishedAt": "2026-12-29T09:50:00Z",
       "storyKey": "predictionifthesp500crashesin2027itwontbeasbadasthese5historicbearmarkets",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "한국사회복지협의회, 2026년도 정기 이사회 및 총회 개최",
-      "summary": "",
+      "summary": "한국사회복지협의회가 2026년도 사업을 결산하고 논의하기 위한 정기 이사회와 총회를 개최했다.",
       "url": "http://www.bokjitimes.com/news/articleView.html?idxno=45256",
       "source": "복지타임즈",
       "country": "한국",
@@ -266,30 +299,8 @@
       "isNew": false
     },
     {
-      "title": "정부, 잇단 해킹에 클라우드 업계 긴급소집…\"보안 점검 강화\"(종합)",
-      "summary": "",
-      "url": "https://www.yna.co.kr/view/AKR20261229073351017",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-29T06:00:00Z",
-      "storyKey": "정부잇단해킹에클라우드업계긴급소집보안점검강화종합",
-      "isNew": true
-    },
-    {
-      "title": "카카오클라우드, 해킹으로 개인정보 유출…인증 정보도 포함",
-      "summary": "",
-      "url": "https://news.kbs.co.kr/news/view.do?ncd=8750761",
-      "source": "KBS 뉴스",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-29T04:32:00Z",
-      "storyKey": "카카오클라우드해킹으로개인정보유출인증정보도포함",
-      "isNew": true
-    },
-    {
-      "title": "챗GPT도 제미나이도 아니다…한·미 AI 개발자들이 꼽은 최고 모델은?",
-      "summary": "",
+      "title": "한·미 AI 개발자들이 꼽은 최고의 AI 모델은 무엇인가",
+      "summary": "챗GPT나 제미나이가 아닌 한·미 AI 개발자들이 직접 선택한 최고 성능의 인공지능 모델에 관심이 집중되고 있다.",
       "url": "https://www.chosun.com/economy/tech_it/2026/12/29/7PXU7577ANCJBD4DRRTWGEMMBE/",
       "source": "조선일보",
       "country": "한국",
@@ -299,30 +310,19 @@
       "isNew": false
     },
     {
-      "title": "\"이런 수준의 드론으로 미국 위협?\" 미·유럽 전문가들 트럼프 의도 의문",
-      "summary": "",
-      "url": "https://www.chosun.com/international/international_general/2026/12/29/54FTRKM55ZGLJM6XOVERKEYLRQ/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-28T23:23:00Z",
-      "storyKey": "이런수준의드론으로미국위협미유럽전문가들트럼프의도의문",
-      "isNew": false
-    },
-    {
-      "title": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
-      "summary": "",
-      "url": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
-      "source": "PBS",
+      "title": "좀비 개미 감염시키는 동충하초 진균의 생존력 입증",
+      "summary": "인기를 끌었던 게임 소재인 '라스트 오브 어스' 속 좀비 개미 균류의 실제 감염 사체 생존력이 과학적 연구를 통해 확인됐다.",
+      "url": "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html",
+      "source": "Phys.org",
       "country": "미국",
       "category": "과학",
-      "publishedAt": "2026-12-28T20:59:03Z",
-      "storyKey": "asolareclipseagiantasteroidandrovermoonlandings2027promisesanotherbigyearinspace",
+      "publishedAt": "2026-12-28T12:00:01Z",
+      "storyKey": "thelastofusfunguszombieantcorpsesreallydolast",
       "isNew": true
     },
     {
-      "title": "백신 설계 묻자 ‘작업 중단’… 서울대 교수가 클로드 끊은 이유",
-      "summary": "",
+      "title": "백신 설계 질문에 작업 중단… 서울대 교수가 클로드 사용 중단한 이유",
+      "summary": "서울대 교수가 인공지능 클로드에 백신 설계를 질의했을 때 작업이 중단된 사연이 전해졌다.",
       "url": "https://www.chosun.com/economy/science/2026/12/28/G6EWBHAUJJC6HEV3RHSS5CDOOY/",
       "source": "조선일보",
       "country": "한국",
@@ -332,6 +332,51 @@
       "isNew": false
     }
   ],
-  "briefing": [],
-  "trends": []
+  "briefing": [
+    "미국의 쿠바 공습과 북한의 대남 배척 선언 등으로 외교 및 안보 갈등이 고조되고 있다.",
+    "미국 의회의 AI 기업 CEO 청문회 소환과 의료·보안 분야의 AI 도입 가속화 등 인공지능 규제와 기술 적용이 화두로 떠올랐다.",
+    "국내외 증시의 변동성 확대와 함께 증권가의 반성문 발표 및 종목별 장세가 이어지고 있다."
+  ],
+  "trends": [
+    {
+      "category": "정치",
+      "summary": "미국의 쿠바 공습을 둘러싼 국제사회의 비판과 유엔 긴급회의 개최가 주목받고 있다."
+    },
+    {
+      "category": "경제",
+      "summary": "미국 의회의 빅테크 청문회 추진과 국내 증시의 변동성 완화 및 반도체 투자 전략이 주목받고 있다."
+    },
+    {
+      "category": "기술",
+      "summary": "게이밍 기어 제조사들의 신제품 공개와 함께 사이버보안 기술 발전 동향이 이어지고 있다."
+    },
+    {
+      "category": "문화",
+      "summary": "배구선수 김연경의 방송연예대상 수상과 문화계 인물들의 소식이 전해졌다."
+    },
+    {
+      "category": "스포츠",
+      "summary": "프로농구 트레이드 단행과 프로배구·축구단의 내홍 및 감독 경질 사태가 발생했다."
+    },
+    {
+      "category": "과학",
+      "summary": "국제우주정거장 수리 완료와 곤충을 감염시키는 진균류에 대한 연구 결과가 발표됐다."
+    },
+    {
+      "category": "IT",
+      "summary": "의료 분야의 AI 방어망 구축과 마이크로소프트의 교육 과정 협력이 진행 중이다."
+    },
+    {
+      "category": "주식",
+      "summary": "뉴욕증시가 AI 우려와 금리 상승으로 하락 마감한 가운데 국내 증시도 등락을 거듭했다."
+    },
+    {
+      "category": "사회",
+      "summary": "주한 쿠바대사의 규탄 요청과 복지협의회 총회 개최 등 사회 현안이 다뤄졌다."
+    },
+    {
+      "category": "AI",
+      "summary": "생성형 AI 활용 가이드라인 마련과 인공지능 최고경영자들의 의회 증언이 예고됐다."
+    }
+  ]
 }
