@@ -1,64 +1,229 @@
 {
-  "generatedAt": "2027-01-01T02:49:28.916023Z",
+  "generatedAt": "2027-01-01T11:19:57.745562Z",
   "items": [
     {
-      "title": "미 FCC, 스타클라우드의 우주 데이터센터 위성 8만8000개 승인",
-      "summary": "미 FCC가 스타클라우드의 우주 데이터센터 위성 8만8000개를 승인했다.",
+      "title": "2027년부터 시행되는 인공지능 및 차량 공유 관련 신규 콜로라도 법률",
+      "summary": "2027년부터 인공지능과 차량 공유 기업에 관한 새로운 콜로라도 법률이 시행된다.",
+      "url": "https://coloradonewsline.com/2027/01/01/new-colorado-laws-2027/",
+      "source": "Colorado Newsline",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2027-01-01T11:07:17Z",
+      "storyKey": "newcoloradolawsonartificialintelligenceridesharecompaniesbeginin2027",
+      "isNew": true
+    },
+    {
+      "title": "‘탄핵 철회 대 헌재 승복’... AI에게 물어본 김민석",
+      "summary": "김민석이 인공지능에게 탄핵 철회와 헌재 승복에 대한 질문을 던졌다.",
+      "url": "https://www.chosun.com/politics/assembly/2027/01/01/3H6SMSB4K5GCNACUYEOAIOHHTQ/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2027-01-01T10:09:00Z",
+      "storyKey": "탄핵철회vs헌재승복ai에게물어본김민석",
+      "isNew": true
+    },
+    {
+      "title": "로스 로보스의 공동 창립자 루이 페레즈, 73세로 별세",
+      "summary": "라 밤바 히트곡의 주인공인 로스 로보스의 공동 창립자이자 작사가인 루이 페레즈가 73세를 일기로 사망했다.",
+      "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+      "source": "The New York Times",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2027-01-01T09:47:47Z",
+      "storyKey": "louieprezcofounderofloslobosdiesat73",
+      "isNew": true
+    },
+    {
+      "title": "호남대, ‘인문사회과학연구’ KCI 등재학술지 지위 유지…재인증 평가 94.72점",
+      "summary": "호남대의 ‘인문사회과학연구’가 재인증 평가에서 94.72점을 받아 KCI 등재학술지 지위를 유지했다.",
+      "url": "https://news.unn.net/news/articleView.html?idxno=603759",
+      "source": "한국대학신문",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2027-01-01T09:14:33Z",
+      "storyKey": "호남대인문사회과학연구kci등재학술지지위유지재인증평가9472점",
+      "isNew": true
+    },
+    {
+      "title": "한준호 장관 학력에 ‘서울대 철학과’ 노출…행안부 “수정 중 전임자 파일 노출”",
+      "summary": "한준호 장관의 영문 프로필에 서울대 철학과 학력이 노출된 것에 대해 행안부는 전임자 파일이 노출된 해명이라고 밝혔다.",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20270101173947g6B",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2027-01-01T08:39:00Z",
+      "storyKey": "한준호학력에서울대철학과행안부수정중노출",
+      "isNew": true
+    },
+    {
+      "title": "윤상현 “국민의힘, ‘계엄 사과’ 청년 요구에 분명히 답해야”",
+      "summary": "윤상현은 국민의힘이 계엄 사과를 요구하는 청년들의 목소리에 분명하게 답변해야 한다고 촉구했다.",
+      "url": "https://imnews.imbc.com/news/2027/politics/article/10004698_36911.html",
+      "source": "MBC 뉴스",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2027-01-01T08:22:11Z",
+      "storyKey": "윤상현국민의힘계엄사과청년요구에분명히답해야",
+      "isNew": true
+    },
+    {
+      "title": "남궁민, 지상파 3사 연기대상 석권…고두심 이후 26년 만에 대기록",
+      "summary": "남궁민이 KBS 연기대상까지 거머쥐며 고두심 이후 26년 만에 지상파 3사 연기대상을 석권했다.",
+      "url": "https://www.hani.co.kr/arti/culture/culture_general/1294647.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2027-01-01T08:03:00Z",
+      "storyKey": "남궁민지상파3사연기대상석권고두심이후26년만에해냈다",
+      "isNew": true
+    },
+    {
+      "title": "트럼프 행정부의 표적이 된 제임스 코미 등 인물 목록",
+      "summary": "트럼프 행정부의 표적이 된 제임스 코미 등 관련 인물들의 목록이 공개되었다.",
+      "url": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2027-01-01T08:02:10Z",
+      "storyKey": "heresalistoftheindividualsincludingjamescomeytargetedbythetrumpadministration",
+      "isNew": true
+    },
+    {
+      "title": "2026년 수출 ‘역대 최대’ 1조1931억 달러…세계 4위 전망",
+      "summary": "반도체 호황 등에 힘입어 2026년 수출이 역대 최대인 1조 1931억 달러를 기록하며 세계 4위로 전망되었다.",
+      "url": "https://www.hani.co.kr/arti/economy/marketing/1294614.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2027-01-01T08:02:00Z",
+      "storyKey": "2026년수출역대최대1조1931억달러세계4위전망",
+      "isNew": true
+    },
+    {
+      "title": "레이븐스, 연장 접전 끝에 벵골스에 패하며 플레이오프 진출 좌절",
+      "summary": "레이븐스가 벵골스와의 연장 접전 끝에 패하며 플레이오프 진출이 좌절되었다.",
+      "url": "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over",
+      "source": "ESPN",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2027-01-01T07:40:00Z",
+      "storyKey": "ravensfumbleawayshotatupsetfallinottobengalsinlatestcollapse",
+      "isNew": true
+    },
+    {
+      "title": "AI 시대의 민주주의는 어떤 모습이어야 하는가? 오스틴 사라트가 제안하는 인간 중심의 자치",
+      "summary": "오스틴 사라트는 인공지능 시대에도 자기치가 인간의 손에 남아있어야 한다고 강조한다.",
+      "url": "https://thefulcrum.us/governance-legislation/rethinking-democracy-artificial-intelligence",
+      "source": "The Fulcrum",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2027-01-01T07:30:00Z",
+      "storyKey": "whatshoulddemocracylooklikeintheageofaiaustinsaratonkeepingselfgovernmentinhumanhands",
+      "isNew": true
+    },
+    {
+      "title": "중국, 신규 초안 법률을 통해 AI의 ‘극단적 위험’ 통제 위한 엄격한 규제 촉구",
+      "summary": "중국 최고 입법기관이 인공지능의 극단적 위험을 억제하기 위한 첫 종합 인공지능 법안의 심사에 착수했다.",
+      "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+      "source": "AP News",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2027-01-01T07:03:00Z",
+      "storyKey": "chinacallsforstrictcontrolsonaitocurbextremerisksinnewdraftlaw",
+      "isNew": true
+    },
+    {
+      "title": "5천~9천 코스피? ‘그 전망, 나도 한다’…걸림돌은 바로",
+      "summary": "코스피 5천에서 9천 전망에 대한 논의와 그 걸림돌을 다룬다.",
+      "url": "https://news.jtbc.co.kr/article/NB12335836",
+      "source": "JTBC",
+      "country": "한국",
+      "category": "주식",
+      "publishedAt": "2027-01-01T06:35:00Z",
+      "storyKey": "5천9천코스피그전망나도한다걸림돌은바로이슈가머니",
+      "isNew": true
+    },
+    {
+      "title": "크리스토퍼 렌스트롬이 전하는 별자리 운세",
+      "summary": "크리스토퍼 렌스트롬이 제공하는 날짜별 별자리 운세 정보이다.",
+      "url": "https://www.sfgate.com/horoscope/article/horoscope-friday-01-01-27-christopher-renstrom-22598166.php",
+      "source": "SFGATE",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2027-01-01T06:16:30Z",
+      "storyKey": "horoscopeforfriday010127bychristopherrenstrom",
+      "isNew": true
+    },
+    {
+      "title": "캘리포니아 대법원, 뉴섬 주지사의 사형수 감형 요청 기각",
+      "summary": "캘리포니아 대법원이 뉴섬 주지사의 사형수 전원 감형 요청을 거부했다.",
+      "url": "https://www.kcra.com/article/california-supreme-court-denies-newsom-death-row-commutations/74825684",
+      "source": "KCRA",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2027-01-01T05:48:00Z",
+      "storyKey": "californiasupremecourtdeniesgovnewsomsrequestfordeathrowcommutations",
+      "isNew": true
+    },
+    {
+      "title": "'자동차 해킹 최대 징역 10년' 커넥티드카 사이버보안 규제 강화 추진",
+      "summary": "자동차 해킹에 최대 징역 10년형을 부과하는 등 커넥티드카 사이버보안 규제가 강화된다.",
+      "url": "https://auto.danawa.com/news/6094284",
+      "source": "다나와 자동차",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2027-01-01T05:13:41Z",
+      "storyKey": "자동차해킹최대징역10년커넥티드카사이버보안규제강화추진",
+      "isNew": true
+    },
+    {
+      "title": "드리블하는 테슬라 로봇, 안에 사람이 들어있는 줄 알았다는 반응",
+      "summary": "놀라운 성능으로 드리블을 선보인 테슬라 로봇에 대한 반응을 다룬다.",
+      "url": "https://www.chosun.com/economy/tech_it/2027/01/01/WJG5QQCS4BHSLPM7VEPBA6NDRM/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "기술",
+      "publishedAt": "2027-01-01T03:59:42Z",
+      "storyKey": "드리블하는테슬라로봇안에사람들어있는줄",
+      "isNew": true
+    },
+    {
+      "title": "김민수, 4경기 연속 득점 및 멀티골 폭발…레인저스 레전드의 조언 받아",
+      "summary": "김민수가 시즌 첫 멀티골과 함께 4경기 연속 득점을 기록하며 맹활약하고 레인저스 동료들의 찬사를 받았다.",
+      "url": "https://www.mt.co.kr/sports/2027/01/01/2027010110025293331",
+      "source": "머니투데이",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2027-01-01T02:53:32Z",
+      "storyKey": "김민수이제는축구전설과비교되는수준레인저스레전드도감독에게조언그냥뛰게놔둬라",
+      "isNew": true
+    },
+    {
+      "title": "미 FCC, 스타클라우드의 우주 데이터센터 위성 8만 8000개 승인",
+      "summary": "미국 FCC가 스타클라우드의 우주 데이터센터용 위성 8만 8000개를 승인했다.",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219092",
       "source": "AI타임스",
       "country": "한국",
       "category": "IT",
       "publishedAt": "2027-01-01T02:35:49Z",
       "storyKey": "미fcc스타클라우드의우주데이터센터위성8만8000개승인",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "트럼프의 포토맥 골프장 계획, 연방 계획위원회 통과",
-      "summary": "트럼프의 D.C. 골프장 계획이 연방 계획위원회를 통과했으며 링컨 메모리얼 산책로 조성안도 함께 진전됐다.",
-      "url": "https://www.washingtonpost.com/sports/2026/12/31/trumps-east-potomac-golf-course-plan-clears-federal-planning-commission/",
-      "source": "The Washington Post",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2027-01-01T02:24:46Z",
-      "storyKey": "trumpseastpotomacgolfcourseplanclearsfederalplanningcommission",
-      "isNew": true
-    },
-    {
-      "title": "2027년, 인공지능의 발전은 인류에게 무엇을 남길 것인가?",
-      "summary": "2027년 인공지능의 발전이 인류에게 남길 영향에 대한 전망이다.",
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43519",
-      "source": "인공지능신문",
+      "title": "뉴스투데이",
+      "summary": "다양한 주요 소식을 전하는 뉴스투데이 프로그램이다.",
+      "url": "https://usmbc.co.kr/NewsToday/132/read/180044",
+      "source": "울산MBC",
       "country": "한국",
-      "category": "AI",
-      "publishedAt": "2027-01-01T02:07:08Z",
-      "storyKey": "2027년인공지능의발전은인류에게무엇을남길것인가",
+      "category": "사회",
+      "publishedAt": "2027-01-01T02:33:42Z",
+      "storyKey": "뉴스투데이",
       "isNew": true
     },
     {
-      "title": "가수 비, 미얀마 공연 논란에 “정치적 목적 없는 행사”",
-      "summary": "가수 비가 논란 속에도 미얀마 공연을 강행하며 정치적 목적이 없는 민간 문화 행사이자 하룻밤 무대라고 밝혔다.",
-      "url": "https://www.khan.co.kr/article/202701011045001",
-      "source": "경향신문",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2027-01-01T01:45:00Z",
-      "storyKey": "가수비내전중인미얀마공연논란에정치적목적없는행사",
-      "isNew": true
-    },
-    {
-      "title": "울산 HD, 창단 44년 만에 첫 외국인 사령탑으로 호주 대표팀 이끈 포포비치 감독 선임",
-      "summary": "울산 HD가 창단 43~44년 역사상 처음으로 호주 국가대표 사령탑 출신인 포포비치 감독을 공식 선임했다.",
-      "url": "https://www.mt.co.kr/sports/2027/01/01/202701010954779606O",
-      "source": "머니투데이",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2027-01-01T01:01:00Z",
-      "storyKey": "k리그에부는외국인감독바람울산도창단44년만에첫외국인사령탑선임호주대표팀이끈포포비치지휘봉잡았다",
-      "isNew": true
-    },
-    {
-      "title": "미국 주식시장, 2026년 말 4거래일 연속 하락세로 마감",
-      "summary": "미국 주식시장이 2026년 말 4거래일 연속 하락하며 부진하게 마감했다.",
+      "title": "미국 주식 시장, 2026년 마감 앞두고 4거래일 연속 하락세 기록",
+      "summary": "미국 증시가 2026년 마지막 거래일을 앞두고 나흘 연속 하락하며 부진하게 마감했다.",
       "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
       "source": "Reuters",
       "country": "미국",
@@ -68,195 +233,74 @@
       "isNew": false
     },
     {
-      "title": "12월 반도체 수출 745억달러 기록… 월간 첫 700억달러 돌파",
-      "summary": "반도체 호황에 힘입어 12월 반도체 수출이 월간 기준 처음으로 700억 달러를 돌파하며 역대 최대 실적을 기록했다.",
-      "url": "https://stock.mk.co.kr/news/view/1226566",
-      "source": "매일경제 마켓",
+      "title": "이용수 축구협회장 직무대행 신년사 \"신뢰 회복·공정한 회장 선거에 총력\"",
+      "summary": "이용수 축구협회장 직무대행이 신년사를 통해 신뢰 회복과 공정한 차기 회장 선거 진행에 총력을 기울이겠다고 밝혔다.",
+      "url": "https://www.newspim.com/news/view/20270101000061",
+      "source": "뉴스핌",
       "country": "한국",
-      "category": "경제",
-      "publishedAt": "2027-01-01T00:04:57Z",
-      "storyKey": "속보12월반도체수출745억달러월간첫700달러돌파",
+      "category": "스포츠",
+      "publishedAt": "2026-12-31T23:42:00Z",
+      "storyKey": "프로축구이용수축구협회장직무대행신년사신뢰회복공정한회장선거에총력",
       "isNew": true
     },
     {
-      "title": "일자리도 내 집도 ‘하늘의 별 따기’… 위기의 청년 미래",
-      "summary": "일자리와 주거난 속에서 청년들의 미래가 흔들리고 있다.",
-      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=132062",
-      "source": "투데이신문",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2027-01-01T00:00:00Z",
-      "storyKey": "신년특집위기의대한민국일자리도내집도하늘의별따기흔들리는청년미래",
-      "isNew": true
-    },
-    {
-      "title": "산드라 블록, 아들 루이스의 17세 생일을 맞아 희귀 사진 공개",
-      "summary": "배우 산드라 블록이 아들 루이스의 17세 생일을 기념하여 보기 드문 어린 시절 사진과 영상을 공개했다.",
-      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/31/sandra-bullock-son-louis-birthday-rare-photos/93441269007/",
-      "source": "USA Today",
+      "title": "갤럭시 S27 울트라 가격 유출, 시장 점유율을 희생하려는 삼성의 의도 반영",
+      "summary": "갤럭시 S27 울트라의 가격 인상 유출 내용과 삼성의 전략적 변화를 다룬다.",
+      "url": "https://www.phonearena.com/news/samsung-galaxy-s27-plus-ultra-price_id185873",
+      "source": "PhoneArena",
       "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-31T22:59:00Z",
-      "storyKey": "sandrabullocksharesrarephotosofsonlouisonhis17thbirthday",
+      "category": "기술",
+      "publishedAt": "2026-12-31T23:15:42Z",
+      "storyKey": "galaxys27ultrapriceleakreflectssamsungswillingnesstosacrificemarketshare",
       "isNew": true
     },
     {
-      "title": "2027 라이언 시크레스트의 뉴이어스 록킨 이브 온라인 시청 방법",
-      "summary": "라이언 시크레스트가 진행하는 2027년 뉴이어스 록킨 이브 방송과 신년 카운트다운 행사의 온라인 시청 안내다.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-dick-clarks-new-years-rockin-eve-2027-streaming-free-1236786959/",
-      "source": "The Hollywood Reporter",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-31T22:15:08Z",
-      "storyKey": "wheretowatchdickclarksnewyearsrockineve2027withryanseacrestonline",
-      "isNew": true
-    },
-    {
-      "title": "이 대통령 신년사 “탈진영·탈이념 실용 국정 펼칠 것”",
-      "summary": "이재명 대통령은 신년사에서 저항이 있더라도 비정상의 정상화를 추진하며 탈진영·탈이념 실용 국정을 펼치겠다고 밝혔다.",
-      "url": "https://www.hani.co.kr/arti/politics/politics_general/1294599.html",
-      "source": "한겨레",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-31T22:08:00Z",
-      "storyKey": "이대통령신년사탈진영탈이념실용국정펼칠것전문",
-      "isNew": true
-    },
-    {
-      "title": "미국 증시, 연말 하락세에도 2026년 한 해 동안 한자리수 상승 기록",
-      "summary": "미국 증시는 연말 급락과 인플레이션 우려 속에서도 2026년을 한자리수 상승률로 마무리했다.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+      "title": "2027년 말 엔비디아 주가 전망 예측",
+      "summary": "최근 부진을 겪은 엔비디아 주식의 2027년 반등 가능성과 전망을 분석했다.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-trade-price-225301026.html",
       "source": "Yahoo Finance",
       "country": "미국",
       "category": "경제",
-      "publishedAt": "2026-12-31T21:24:59Z",
-      "storyKey": "stockmarkettodaydowsp500nasdaqnotchsingledigitgainsin2026despitelateyearslump",
-      "isNew": false
-    },
-    {
-      "title": "“양극화 사회적 재난… 민생 역전의 시간”",
-      "summary": "사회적 재난 수준의 양극화를 극복하기 위한 민생 역전의 필요성을 다루고 있다.",
-      "url": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004584_37012.html",
-      "source": "MBC 뉴스",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-31T21:14:30Z",
-      "storyKey": "양극화사회적재난민생역전의시간",
-      "isNew": false
-    },
-    {
-      "title": "롤러코스피에 증권사 실적도 '출렁'… 올해도 순익 24% 급감 전망",
-      "summary": "증시 변동성 확대의 여파로 증권사들의 실적이 출렁이며 올해 순이익도 급감할 것으로 전망된다.",
-      "url": "https://www.yna.co.kr/view/AKR20261231077600008",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "주식",
-      "publishedAt": "2026-12-31T21:10:00Z",
-      "storyKey": "롤러코스피에증권사실적도출렁올해도순익24급감전망",
-      "isNew": false
-    },
-    {
-      "title": "'KBO MVP' 김도영부터 배준호·황유민까지… 2027년 빛낼 양띠 스타는",
-      "summary": "붉은 양의 해인 2027년을 맞아 김도영, 윤동희 등 스포츠계를 빛낼 양띠 스타들의 활약이 기대를 모으고 있다.",
-      "url": "https://www.news1.kr/sports/baseball/6404305",
-      "source": "뉴스1",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-31T21:00:00Z",
-      "storyKey": "kbomvp김도영부터배준호황유민까지2027년빛낼양띠스타는",
+      "publishedAt": "2026-12-31T22:53:01Z",
+      "storyKey": "predictionnvidiastockwilltradeatthispricebytheendof2027",
       "isNew": true
     },
     {
-      "title": "MAI Cyber 2 Flash로 에이전틱 사이버 보안 경제학 변화시키기",
-      "summary": "MAI Cyber 2 Flash를 통해 에이전틱 사이버 보안 분야의 경제적 구조를 변화시키는 내용을 다룬다.",
+      "title": "2026년은 AI, 2027년 강타할 키워드 ‘양자컴’ 핵심만 뽑았다",
+      "summary": "2027년을 강타할 기술 키워드로 꼽히는 양자컴퓨터의 핵심 내용을 정리했다.",
+      "url": "https://www.chosun.com/economy/money/2027/01/01/HFF7B2QUQJGS3JPAC7A334TJ6I/",
+      "source": "조선일보",
+      "country": "한국",
+      "category": "과학",
+      "publishedAt": "2026-12-31T20:32:05Z",
+      "storyKey": "2026년은ai2027년강타할키워드양자컴핵심만뽑았다",
+      "isNew": true
+    },
+    {
+      "title": "MAI 사이버 2 플래시를 통한 에이전트 사이버 보안 경제학 변화",
+      "summary": "MAI Cyber 2 Flash 도입에 따른 에이전트 사이버 보안 경제 구조의 변화를 다룬다.",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
       "source": "Microsoft",
       "country": "미국",
       "category": "IT",
-      "publishedAt": "2026-12-31T20:35:14Z",
+      "publishedAt": "2026-12-31T20:00:00Z",
       "storyKey": "changingtheeconomicsofagenticcybersecuritywithmaicyber2flash",
-      "isNew": true
-    },
-    {
-      "title": "미국 기준 국채금리, 25년 만의 최고치로 한 해 마감",
-      "summary": "미국 국채금리가 유가 상승과 인플레이션 우려 속에 25년 만에 최고 수준으로 치솟으며 한 해를 마감했다.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-      "source": "Bloomberg.com",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-31T19:43:52Z",
-      "storyKey": "theusbenchmarkyieldissettoendtheyearat25yearpeak",
-      "isNew": true
-    },
-    {
-      "title": "NFL 17주차 경기 예상 및 매치업 분석",
-      "summary": "NFL 17주차 주요 경기들의 승패 예측과 전문가들의 매치업 분석이 공개됐다.",
-      "url": "https://www.nfl.com/news/nfl-picks-week-17-2026-nfl-season",
-      "source": "NFL.com",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-31T19:17:39Z",
-      "storyKey": "nflweek17picksupsetandscorepredictionsmatchupbreakdownsforeverygame",
-      "isNew": true
-    },
-    {
-      "title": "인공지능 선구자 “AI가 스스로 돈을 벌지 못하도록 막아야 한다”",
-      "summary": "인공지능 분야의 선구자가 AI가 스스로 수익을 창출하는 것을 규제해야 한다고 주장했다.",
-      "url": "https://www.spokesman.com/stories/2026/dec/31/artificial-intelligence-trailblazer-says-ai-must-b/",
-      "source": "The Spokesman-Review",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-31T19:00:00Z",
-      "storyKey": "artificialintelligencetrailblazersaysaimustbestoppedfromearningmoneyonitsown",
       "isNew": false
     },
     {
-      "title": "미 FCC, 스페이스X에 이어 스타클라우드 우주 데이터센터 승인",
-      "summary": "미 FCC가 스타클라우드의 우주 데이터센터 프로젝트를 승인했다.",
-      "url": "https://www.yna.co.kr/view/AKR20270101004900091",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2026-12-31T18:41:58Z",
-      "storyKey": "fcc스페이스x이어스타클라우드우주데이터센터승인",
-      "isNew": false
-    },
-    {
-      "title": "BigBear.ai 대 인노데이터: 20년에 주목할 인공지능 주식",
-      "summary": "2027년에 주목해야 할 인공지능 관련 주식 종목을 비교 분석했다.",
-      "url": "https://www.nasdaq.com/articles/bigbearai-vs-innodata-heres-artificial-intelligence-stock-buy-2027",
-      "source": "Nasdaq",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-31T17:05:00Z",
-      "storyKey": "bigbearaivsinnodataherestheartificialintelligencestocktobuyfor2027",
-      "isNew": false
-    },
-    {
-      "title": "아르테미스 발사대 파티 등 2026년 12월 31일 오늘의 사진",
-      "summary": "나사가 아르테미스 3호 로켓을 발사대에 배치해 연료 주입 테스트를 진행하는 등 과학계 소식을 전했다.",
+      "title": "아르테미스 발사대의 파티 모습 및 SLS 로켓 롤아웃 현장",
+      "summary": "아르테미스 SLS 로켓의 연료 주입 테스트를 위한 롤아웃 및 발사대 주변의 풍경을 전한다.",
       "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
       "source": "Space",
       "country": "미국",
       "category": "과학",
       "publishedAt": "2026-12-31T15:52:16Z",
       "storyKey": "partyattheartemislaunchpadphotoofthedayfordec312026",
-      "isNew": true
-    },
-    {
-      "title": "2027년 사분의자리 유성우 관측 안내",
-      "summary": "2027년에 찾아오는 사분의자리 유성우 관측에 대한 정보를 제공한다.",
-      "url": "https://www.amsmeteors.org/2026/12/viewing-the-2027-quadrantid-meteor-shower/",
-      "source": "American Meteor Society",
-      "country": "미국",
-      "category": "사회",
-      "publishedAt": "2026-12-31T14:10:04Z",
-      "storyKey": "viewingthe2027quadrantidmeteorshower",
       "isNew": false
     },
     {
-      "title": "S&P 500 지수는 생각보다 수동적이지 않다: 백스테이지의 진실",
-      "summary": "S&P 500 지수가 운용되는 과정에서 무대 뒤편에서 일어나는 실제 작동 방식을 설명한다.",
+      "title": "S&P 500 지수 운영의 이면과 투자자들이 모르는 사실들",
+      "summary": "S&P 500 지수가 작동하는 백스테이지의 패시브 투자 이면을 다룬다.",
       "url": "https://www.nasdaq.com/articles/sp-500-isnt-passive-most-investors-think-heres-what-happens-behind-scenes",
       "source": "Nasdaq",
       "country": "미국",
@@ -267,116 +311,72 @@
     },
     {
       "title": "저커버그가 영입한 ‘29살 천재’ 메타 AI 수장 “인간은 저능아” 막말 논란",
-      "summary": "메타의 29세 AI 수장이 인간을 비하하는 발언을 해 논란이 일고 있다.",
+      "summary": "메타의 AI 수장으로 영입된 29세 천재 개발자가 인간을 비하하는 발언으로 논란이 되고 있다.",
       "url": "https://www.hani.co.kr/arti/international/international_general/1294431.html",
       "source": "한겨레",
       "country": "한국",
       "category": "기술",
       "publishedAt": "2026-12-31T13:11:00Z",
       "storyKey": "저커버그가영입한29살천재메타ai수장인간은저능아막말논란",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "2026년 최고의 천문학 이미지로 떠나는 우주 시간 여행",
-      "summary": "2026년 한 해 동안 전 세계 포토그래퍼들이 포착한 최고의 우주 이미지와 과학적 발견들을 조명했다.",
+      "summary": "아르테미스 II 등 2026년 한 해 동안 포착된 최고의 우주 및 과학적 발견 사진들을 소개한다.",
       "url": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
       "source": "Space",
       "country": "미국",
       "category": "과학",
       "publishedAt": "2026-12-31T11:00:00Z",
       "storyKey": "travelthroughcosmictimewiththebestastronomyimagesof2026",
-      "isNew": true
-    },
-    {
-      "title": "국민의힘 \"밤 8시 필리버스터 중단… 지방세·지방세기본법 처리\"",
-      "summary": "여야가 일몰 시한을 코앞에 두고 필리버스터를 일시 중단한 뒤 지방세 관련 일몰법들을 가까스로 처리했다.",
-      "url": "https://imnews.imbc.com/news/2026/politics/article/10004533_36911.html",
-      "source": "MBC 뉴스",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-31T10:21:49Z",
-      "storyKey": "국민의힘밤8시필리버스터중단지방세지방세기본법처리",
       "isNew": false
-    },
-    {
-      "title": "여전한 삼성전자와 어려움을 겪는 현대차의 명암",
-      "summary": "국내 주요 기업인 삼성전자와 현대차의 서로 다른 시장 상황과 흐름을 비교했다.",
-      "url": "https://www.mk.co.kr/news/economy/12246963",
-      "source": "매일경제",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-31T06:09:29Z",
-      "storyKey": "그래도삼성전자어떡하나현대차",
-      "isNew": true
-    },
-    {
-      "title": "“딱 6개월 공부해 합격, 수학 30문항 복원”… 경희대 AI ‘편입냥이’ 의혹",
-      "summary": "경희대 편입 시험에 합격한 AI가 단기간 공부와 수학 문제 복원 과정에서 공정성 의혹을 받고 있다.",
-      "url": "https://www.mk.co.kr/news/society/12246803",
-      "source": "매일경제",
-      "country": "한국",
-      "category": "과학",
-      "publishedAt": "2026-12-31T02:26:16Z",
-      "storyKey": "딱6개월공부해합격수학30문항복원경희대ai편입냥이의혹",
-      "isNew": false
-    },
-    {
-      "title": "2027년 애플 출시 예정작: AI 안경, 아이폰 20, 로봇 홈뷰 등",
-      "summary": "애플이 2027년에 AI 안경, 아이폰 18 및 새로운 라인업을 출시할 것이라는 전망과 소식이 이어지고 있다.",
-      "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
-      "source": "MacRumors",
-      "country": "미국",
-      "category": "기술",
-      "publishedAt": "2026-12-30T21:43:59Z",
-      "storyKey": "everythingappleisreleasingin2027aiglassesiphone20robothomeviewandmore",
-      "isNew": true
     }
   ],
   "briefing": [
-    "반도체 수출 호조와 일몰법 극적 처리 등 경제 및 정치 현안이 맞물려 연말 정국과 산업계에 큰 변화를 이끌어내고 있다.",
-    "미국 증시가 연말 금리 상승과 인플레이션 우려로 하락세와 변동성을 겪으며 한 해를 마무리했다.",
-    "우주 데이터센터 승인과 인공지능 발전 및 규제 논란 등 첨단 기술 분야의 새로운 국면이 주목받고 있다."
+    "인공지능 기술의 급격한 발전과 함께 각국에서 AI 관련 법안 입법 및 보안 규제 강화 움직임이 두드러지고 있다.",
+    "2026년 한국 수출이 역대 최대치를 기록하며 경제적 성과를 거둔 반면, 정치권과 스포츠계 등에서는 내홍과 쇄신 요구가 이어지고 있다.",
+    "미국 증시의 연말 부진과 함께 빅테크 및 반도체 등 주요 산업의 차세대 기술 경쟁과 전망에 대한 관심이 고조되고 있다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "여야의 일몰법 처리 협상과 대통령의 실용 국정 기조 및 트럼프 관련 행사가 주목받았다."
+      "summary": "국민의힘 내부의 계엄 사과 요구와 캘리포니아 대법원의 사형수 감형 기각 등 정치적 갈등과 사법적 판단이 이어지고 있다."
     },
     {
       "category": "경제",
-      "summary": "반도체 수출의 역대 최대 실적 달성과 함께 고금리 및 인플레이션 우려가 교차했다."
+      "summary": "반도체 호황에 힘입어 2026년 수출이 역대 최대 규모를 달성하며 세계 4위 반열에 올랐다."
     },
     {
       "category": "기술",
-      "summary": "메타 AI 수장의 막말 논란과 애플의 차기년도 신제품 출시 전망 등이 제기됐다."
+      "summary": "테슬라 로봇과 메타 AI 수장의 논란 등 첨단 기술 발전과 그에 따른 인적 이슈가 주목받고 있다."
     },
     {
       "category": "문화",
-      "summary": "가수 비의 미얀마 공연 강행 논란과 대중문화계 연말 소식이 전해졌다."
+      "summary": "남궁민의 지상파 3사 연기대상 석권과 로스 로보스 공동 창립자 루이 페레즈의 별세 소식이 전해졌다."
     },
     {
       "category": "스포츠",
-      "summary": "K리그 울산 HD의 첫 외국인 감독 선임과 양띠 스타들의 활약 기대감이 보도됐다."
+      "summary": "김민수의 연속 골 맹활약과 축구협회장의 신년사 발표, NFL 경기 결과 등이 보도되었다."
     },
     {
       "category": "과학",
-      "summary": "나사의 아르테미스 로켓 발사대 테스트와 2026년 주요 우주·천문 이미지들이 공개됐다."
+      "summary": "2027년 핵심 키워드로 꼽히는 양자컴퓨터와 아르테미스 로켓 발사 등 우주 과학 소식이 다뤄졌다."
     },
     {
       "category": "IT",
-      "summary": "미 FCC의 스타클라우드 우주 데이터센터 위성 승인 소식이 전해졌다."
+      "summary": "커넥티드카 사이버보안 규제 강화와 미 FCC의 우주 데이터센터 위성 승인이 추진되고 있다."
     },
     {
       "category": "주식",
-      "summary": "미국 증시의 연말 4거래일 연속 하락과 증권사 실적 부진 전망이 이어졌다."
+      "summary": "미국 증시가 연말을 맞아 4거래일 연속 하락세를 보이며 한 해를 마감했다."
     },
     {
       "category": "사회",
-      "summary": "청년층의 일자리 및 주거 위기와 양극화 문제가 화두로 떠올랐다."
+      "summary": "호남대 연구소의 KCI 등재학술지 지위 유지와 트럼프 행정부의 표적 인물 목록 등이 전해졌다."
     },
     {
       "category": "AI",
-      "summary": "인공지능의 발전 방향과 자율 수익 창출 규제 및 관련 주식 종목에 대한 관심이 높아졌다."
+      "summary": "콜로라도주의 신규 AI 법률 시행과 중국의 AI 초안 법률 검토 등 AI 규제 입법이 본격화되고 있다."
     }
   ]
 }
