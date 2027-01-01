@@ -1,218 +1,262 @@
 {
-  "generatedAt": "2026-12-31T21:55:05.619253Z",
+  "generatedAt": "2027-01-01T02:49:28.916023Z",
   "items": [
     {
-      "title": "주정부 사이버 보안 사고 발생",
-      "summary": "주정부에서 사이버 보안 관련 사고가 발생했습니다.",
-      "url": "https://www.newsfromthestates.com/article/state-suffers-cybersecurity-incident",
-      "source": "News From The States",
-      "country": "미국",
+      "title": "미 FCC, 스타클라우드의 우주 데이터센터 위성 8만8000개 승인",
+      "summary": "미 FCC가 스타클라우드의 우주 데이터센터 위성 8만8000개를 승인했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219092",
+      "source": "AI타임스",
+      "country": "한국",
       "category": "IT",
-      "publishedAt": "2026-12-31T21:45:19Z",
-      "storyKey": "statesufferscybersecurityincident",
+      "publishedAt": "2027-01-01T02:35:49Z",
+      "storyKey": "미fcc스타클라우드의우주데이터센터위성8만8000개승인",
       "isNew": true
     },
     {
-      "title": "남캘리포니아 강타한 대규모 겨울 폭풍과 산간 지역 블리자드",
-      "summary": "토네이도, 홍수, 산사태, 강풍을 동반한 강력한 겨울 폭풍이 남캘리포니아를 강타하여 비상 상황이 이어지고 있습니다.",
-      "url": "https://apnews.com/article/california-storm-blizzard-b3f3794cac154266e826daae489be130",
-      "source": "AP News",
+      "title": "트럼프의 포토맥 골프장 계획, 연방 계획위원회 통과",
+      "summary": "트럼프의 D.C. 골프장 계획이 연방 계획위원회를 통과했으며 링컨 메모리얼 산책로 조성안도 함께 진전됐다.",
+      "url": "https://www.washingtonpost.com/sports/2026/12/31/trumps-east-potomac-golf-course-plan-clears-federal-planning-commission/",
+      "source": "The Washington Post",
       "country": "미국",
       "category": "정치",
-      "publishedAt": "2026-12-31T21:22:00Z",
-      "storyKey": "massivewinterstormdrenchessoutherncaliforniaandblizzardconditionshitthemountains",
+      "publishedAt": "2027-01-01T02:24:46Z",
+      "storyKey": "trumpseastpotomacgolfcourseplanclearsfederalplanningcommission",
       "isNew": true
     },
     {
-      "title": "양극화 사회적 재난, 민생 역전의 시간",
-      "summary": "양극화가 사회적 재난 수준으로 대두되며 민생 역전을 위한 시급한 대응이 강조되고 있습니다.",
+      "title": "2027년, 인공지능의 발전은 인류에게 무엇을 남길 것인가?",
+      "summary": "2027년 인공지능의 발전이 인류에게 남길 영향에 대한 전망이다.",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43519",
+      "source": "인공지능신문",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2027-01-01T02:07:08Z",
+      "storyKey": "2027년인공지능의발전은인류에게무엇을남길것인가",
+      "isNew": true
+    },
+    {
+      "title": "가수 비, 미얀마 공연 논란에 “정치적 목적 없는 행사”",
+      "summary": "가수 비가 논란 속에도 미얀마 공연을 강행하며 정치적 목적이 없는 민간 문화 행사이자 하룻밤 무대라고 밝혔다.",
+      "url": "https://www.khan.co.kr/article/202701011045001",
+      "source": "경향신문",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2027-01-01T01:45:00Z",
+      "storyKey": "가수비내전중인미얀마공연논란에정치적목적없는행사",
+      "isNew": true
+    },
+    {
+      "title": "울산 HD, 창단 44년 만에 첫 외국인 사령탑으로 호주 대표팀 이끈 포포비치 감독 선임",
+      "summary": "울산 HD가 창단 43~44년 역사상 처음으로 호주 국가대표 사령탑 출신인 포포비치 감독을 공식 선임했다.",
+      "url": "https://www.mt.co.kr/sports/2027/01/01/202701010954779606O",
+      "source": "머니투데이",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2027-01-01T01:01:00Z",
+      "storyKey": "k리그에부는외국인감독바람울산도창단44년만에첫외국인사령탑선임호주대표팀이끈포포비치지휘봉잡았다",
+      "isNew": true
+    },
+    {
+      "title": "미국 주식시장, 2026년 말 4거래일 연속 하락세로 마감",
+      "summary": "미국 주식시장이 2026년 말 4거래일 연속 하락하며 부진하게 마감했다.",
+      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+      "source": "Reuters",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2027-01-01T00:46:57Z",
+      "storyKey": "usstocksstumbletoend2026downforfourthstraightday",
+      "isNew": false
+    },
+    {
+      "title": "12월 반도체 수출 745억달러 기록… 월간 첫 700억달러 돌파",
+      "summary": "반도체 호황에 힘입어 12월 반도체 수출이 월간 기준 처음으로 700억 달러를 돌파하며 역대 최대 실적을 기록했다.",
+      "url": "https://stock.mk.co.kr/news/view/1226566",
+      "source": "매일경제 마켓",
+      "country": "한국",
+      "category": "경제",
+      "publishedAt": "2027-01-01T00:04:57Z",
+      "storyKey": "속보12월반도체수출745억달러월간첫700달러돌파",
+      "isNew": true
+    },
+    {
+      "title": "일자리도 내 집도 ‘하늘의 별 따기’… 위기의 청년 미래",
+      "summary": "일자리와 주거난 속에서 청년들의 미래가 흔들리고 있다.",
+      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=132062",
+      "source": "투데이신문",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "storyKey": "신년특집위기의대한민국일자리도내집도하늘의별따기흔들리는청년미래",
+      "isNew": true
+    },
+    {
+      "title": "산드라 블록, 아들 루이스의 17세 생일을 맞아 희귀 사진 공개",
+      "summary": "배우 산드라 블록이 아들 루이스의 17세 생일을 기념하여 보기 드문 어린 시절 사진과 영상을 공개했다.",
+      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/31/sandra-bullock-son-louis-birthday-rare-photos/93441269007/",
+      "source": "USA Today",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-31T22:59:00Z",
+      "storyKey": "sandrabullocksharesrarephotosofsonlouisonhis17thbirthday",
+      "isNew": true
+    },
+    {
+      "title": "2027 라이언 시크레스트의 뉴이어스 록킨 이브 온라인 시청 방법",
+      "summary": "라이언 시크레스트가 진행하는 2027년 뉴이어스 록킨 이브 방송과 신년 카운트다운 행사의 온라인 시청 안내다.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-dick-clarks-new-years-rockin-eve-2027-streaming-free-1236786959/",
+      "source": "The Hollywood Reporter",
+      "country": "미국",
+      "category": "문화",
+      "publishedAt": "2026-12-31T22:15:08Z",
+      "storyKey": "wheretowatchdickclarksnewyearsrockineve2027withryanseacrestonline",
+      "isNew": true
+    },
+    {
+      "title": "이 대통령 신년사 “탈진영·탈이념 실용 국정 펼칠 것”",
+      "summary": "이재명 대통령은 신년사에서 저항이 있더라도 비정상의 정상화를 추진하며 탈진영·탈이념 실용 국정을 펼치겠다고 밝혔다.",
+      "url": "https://www.hani.co.kr/arti/politics/politics_general/1294599.html",
+      "source": "한겨레",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2026-12-31T22:08:00Z",
+      "storyKey": "이대통령신년사탈진영탈이념실용국정펼칠것전문",
+      "isNew": true
+    },
+    {
+      "title": "미국 증시, 연말 하락세에도 2026년 한 해 동안 한자리수 상승 기록",
+      "summary": "미국 증시는 연말 급락과 인플레이션 우려 속에서도 2026년을 한자리수 상승률로 마무리했다.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+      "source": "Yahoo Finance",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2026-12-31T21:24:59Z",
+      "storyKey": "stockmarkettodaydowsp500nasdaqnotchsingledigitgainsin2026despitelateyearslump",
+      "isNew": false
+    },
+    {
+      "title": "“양극화 사회적 재난… 민생 역전의 시간”",
+      "summary": "사회적 재난 수준의 양극화를 극복하기 위한 민생 역전의 필요성을 다루고 있다.",
       "url": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004584_37012.html",
       "source": "MBC 뉴스",
       "country": "한국",
       "category": "사회",
       "publishedAt": "2026-12-31T21:14:30Z",
       "storyKey": "양극화사회적재난민생역전의시간",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "2026년 미국 증시, 연말 부진 속 다우·S&P500·나스닥 소폭 상승 마감",
-      "summary": "변동성 큰 한 해를 보낸 미국 증시는 연말 불확실성과 S&P500 지수의 4개월 연속 하락세 속에서도 한 해 동안 미미한 상승률을 기록했습니다.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
-      "source": "Yahoo Finance",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-31T21:11:27Z",
-      "storyKey": "stockmarkettodaydowsp500nasdaqnotchsingledigitgainsin2026despitelateyearslump",
-      "isNew": true
-    },
-    {
-      "title": "롤러코스피에 증권사 실적도 출렁, 올해도 순익 24% 급감 전망",
-      "summary": "증시 변동성 확대의 여파로 국내 증권사들의 실적이 흔들리며 올해 순이익이 24% 급감할 것으로 전망됩니다.",
+      "title": "롤러코스피에 증권사 실적도 '출렁'… 올해도 순익 24% 급감 전망",
+      "summary": "증시 변동성 확대의 여파로 증권사들의 실적이 출렁이며 올해 순이익도 급감할 것으로 전망된다.",
       "url": "https://www.yna.co.kr/view/AKR20261231077600008",
       "source": "연합뉴스",
       "country": "한국",
       "category": "주식",
       "publishedAt": "2026-12-31T21:10:00Z",
       "storyKey": "롤러코스피에증권사실적도출렁올해도순익24급감전망",
+      "isNew": false
+    },
+    {
+      "title": "'KBO MVP' 김도영부터 배준호·황유민까지… 2027년 빛낼 양띠 스타는",
+      "summary": "붉은 양의 해인 2027년을 맞아 김도영, 윤동희 등 스포츠계를 빛낼 양띠 스타들의 활약이 기대를 모으고 있다.",
+      "url": "https://www.news1.kr/sports/baseball/6404305",
+      "source": "뉴스1",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-31T21:00:00Z",
+      "storyKey": "kbomvp김도영부터배준호황유민까지2027년빛낼양띠스타는",
       "isNew": true
     },
     {
-      "title": "미국 증시 2026년 말 부진 속 4거래일 연속 하락 마감",
-      "summary": "미국 주식 시장이 2026년의 마지막 거래일들을 부진하게 마무리하며 4일 연속 하락세를 기록했습니다.",
-      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
-      "source": "Reuters",
+      "title": "MAI Cyber 2 Flash로 에이전틱 사이버 보안 경제학 변화시키기",
+      "summary": "MAI Cyber 2 Flash를 통해 에이전틱 사이버 보안 분야의 경제적 구조를 변화시키는 내용을 다룬다.",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "source": "Microsoft",
       "country": "미국",
-      "category": "주식",
-      "publishedAt": "2026-12-31T21:01:53Z",
-      "storyKey": "usstocksstumbletoend2026downforfourthstraightday",
-      "isNew": true
-    },
-    {
-      "title": "AI 해킹의 진화와 고객 금융자산 피해 우려",
-      "summary": "5대 금융회장이 진화하는 인공지능 해킹으로 인한 고객 금융자산 피해 우려를 제기했습니다.",
-      "url": "https://www.yna.co.kr/view/AKR20261231163200002",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "AI",
-      "publishedAt": "2026-12-31T21:01:05Z",
-      "storyKey": "5대금융회장전망ai해킹의진화고객금융자산피해우려",
-      "isNew": true
-    },
-    {
-      "title": "갈등과 격변 속 맞는 붉은 양의 해와 대한민국의 새해 좌표",
-      "summary": "다양한 갈등과 격변 속에서 붉은 양의 해를 맞이하여 대한민국의 새로운 새해 좌표를 점검합니다.",
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318996",
-      "source": "스트레이트뉴스",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2026-12-31T20:00:00Z",
-      "storyKey": "2027포워드갈등과격변속맞는붉은양의해대한민국의새해좌표는",
-      "isNew": true
-    },
-    {
-      "title": "스타클라우드, 우주 데이터센터 설립 승인 획득",
-      "summary": "스타클라우드가 우주 데이터센터 설립 승인을 받았습니다.",
-      "url": "https://news.kbs.co.kr/news/view.do?ncd=8753621",
-      "source": "KBS 뉴스",
-      "country": "한국",
       "category": "IT",
-      "publishedAt": "2026-12-31T18:49:00Z",
-      "storyKey": "안녕지구인들스타클라우드우주데이터센터승인받아",
+      "publishedAt": "2026-12-31T20:35:14Z",
+      "storyKey": "changingtheeconomicsofagenticcybersecuritywithmaicyber2flash",
       "isNew": true
     },
     {
-      "title": "인디 영화사 A24, 로스앤젤레스의 역사적인 로스펠리즈 극장 인수",
-      "summary": "인디 영화사 A24가 로스앤젤레스의 로스펠리즈 극장을 매입했으며, 2027년에 리모델링을 거쳐 재개관할 예정입니다.",
-      "url": "https://www.hollywoodreporter.com/business/business-news/a24-buys-movie-theater-in-los-angeles-1236787838/",
-      "source": "The Hollywood Reporter",
+      "title": "미국 기준 국채금리, 25년 만의 최고치로 한 해 마감",
+      "summary": "미국 국채금리가 유가 상승과 인플레이션 우려 속에 25년 만에 최고 수준으로 치솟으며 한 해를 마감했다.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+      "source": "Bloomberg.com",
       "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-31T18:44:50Z",
-      "storyKey": "a24buysmovietheaterinlosangeles",
+      "category": "경제",
+      "publishedAt": "2026-12-31T19:43:52Z",
+      "storyKey": "theusbenchmarkyieldissettoendtheyearat25yearpeak",
       "isNew": true
     },
     {
-      "title": "미국 FCC, 스페이스X에 이어 스타클라우드 우주 데이터센터 승인",
-      "summary": "미국 연방통신위원회(FCC)가 스페이스X에 이어 스타클라우드의 우주 데이터센터를 승인했습니다.",
+      "title": "NFL 17주차 경기 예상 및 매치업 분석",
+      "summary": "NFL 17주차 주요 경기들의 승패 예측과 전문가들의 매치업 분석이 공개됐다.",
+      "url": "https://www.nfl.com/news/nfl-picks-week-17-2026-nfl-season",
+      "source": "NFL.com",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2026-12-31T19:17:39Z",
+      "storyKey": "nflweek17picksupsetandscorepredictionsmatchupbreakdownsforeverygame",
+      "isNew": true
+    },
+    {
+      "title": "인공지능 선구자 “AI가 스스로 돈을 벌지 못하도록 막아야 한다”",
+      "summary": "인공지능 분야의 선구자가 AI가 스스로 수익을 창출하는 것을 규제해야 한다고 주장했다.",
+      "url": "https://www.spokesman.com/stories/2026/dec/31/artificial-intelligence-trailblazer-says-ai-must-b/",
+      "source": "The Spokesman-Review",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2026-12-31T19:00:00Z",
+      "storyKey": "artificialintelligencetrailblazersaysaimustbestoppedfromearningmoneyonitsown",
+      "isNew": false
+    },
+    {
+      "title": "미 FCC, 스페이스X에 이어 스타클라우드 우주 데이터센터 승인",
+      "summary": "미 FCC가 스타클라우드의 우주 데이터센터 프로젝트를 승인했다.",
       "url": "https://www.yna.co.kr/view/AKR20270101004900091",
       "source": "연합뉴스",
       "country": "한국",
       "category": "IT",
       "publishedAt": "2026-12-31T18:41:58Z",
       "storyKey": "fcc스페이스x이어스타클라우드우주데이터센터승인",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "라나 델 레이, 신보 '스토브'와 '유브 갓 어 프렌드' 발표 예고",
-      "summary": "라나 델 레이가 4월 더블 앨범 발매 계획과 함께 신곡에 대한 세부 정보를 공개했습니다.",
-      "url": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
-      "source": "Pitchfork",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2026-12-31T18:17:27Z",
-      "storyKey": "lanadelreyannouncesnewalbumsstoveandyouvegotafriend",
-      "isNew": true
-    },
-    {
-      "title": "트럼프, 구리에 15% 관세 부과… 주택 및 기술 분야 인플레이션 압박 우려",
-      "summary": "트럼프가 구리에 15%의 관세를 부과하면서 주택 및 기술 분야의 인플레이션 압박이 가중될 가능성이 제기되었습니다.",
-      "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2026-12-31T18:09:32Z",
-      "storyKey": "trumphitscopperwitha15tariffpotentiallyaddingtoinflationarypressureinhousingandtech",
-      "isNew": true
-    },
-    {
-      "title": "애틀랜타 팰컨스, 팀 동료와 잇따른 난투극 벌인 제임스 피어스 방출",
-      "summary": "애틀랜타 팰컨스가 훈련 중 팀 동료와 여러 차례 싸움을 벌인 제임스 피어스 주니어를 방출했습니다.",
-      "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
-      "source": "ESPN",
-      "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-31T17:50:00Z",
-      "storyKey": "falconsreleasejamespearceafter2fightswithteammatezadariussmith",
-      "isNew": true
-    },
-    {
-      "title": "빅베어 AI 대 이노데이터: 2027년 주목할 AI 주식",
-      "summary": "2027년에 투자할 만한 인공지능 관련 유망 주식으로 빅베어 AI와 이노데이터가 거론되었습니다.",
+      "title": "BigBear.ai 대 인노데이터: 20년에 주목할 인공지능 주식",
+      "summary": "2027년에 주목해야 할 인공지능 관련 주식 종목을 비교 분석했다.",
       "url": "https://www.nasdaq.com/articles/bigbearai-vs-innodata-heres-artificial-intelligence-stock-buy-2027",
       "source": "Nasdaq",
       "country": "미국",
       "category": "AI",
       "publishedAt": "2026-12-31T17:05:00Z",
       "storyKey": "bigbearaivsinnodataherestheartificialintelligencestocktobuyfor2027",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "인공지능 선구자, AI가 스스로 수익을 창출하지 못하도록 막아야 한다고 주장",
-      "summary": "인공지능 분야의 선구자가 AI가 스스로 돈을 벌어들이는 행위를 차단해야 한다는 입장을 밝혔습니다.",
-      "url": "https://www.latimes.com/business/story/2026-12-31/mustafa-suleyman-of-microsoft-ai-said-ai-has-to-be-kept-from-earning-in-his-predictions-for-2027",
-      "source": "Los Angeles Times",
+      "title": "아르테미스 발사대 파티 등 2026년 12월 31일 오늘의 사진",
+      "summary": "나사가 아르테미스 3호 로켓을 발사대에 배치해 연료 주입 테스트를 진행하는 등 과학계 소식을 전했다.",
+      "url": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026",
+      "source": "Space",
       "country": "미국",
-      "category": "AI",
-      "publishedAt": "2026-12-31T15:30:29Z",
-      "storyKey": "artificialintelligencetrailblazersaysaimustbestoppedfromearningmoneyonitsown",
-      "isNew": true
-    },
-    {
-      "title": "KBS 연기대상 남궁민·장혁 공동 수상",
-      "summary": "남궁민이 고두심 이후 26년 만에 지상파 3사 연기대상을 석권하고 장혁이 16년 만에 대상을 수상하며 KBS 연기대상 공동 수상의 영예를 안았습니다.",
-      "url": "https://www.yna.co.kr/view/AKR20261231169000005",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2026-12-31T14:56:38Z",
-      "storyKey": "kbs연기대상에남궁민장혁연기특별하고절실해",
-      "isNew": true
-    },
-    {
-      "title": "프로농구 정관장, 농구영신 맞대결 대승으로 선두 질주",
-      "summary": "프로농구 정관장이 사상 첫 1·2위 맞대결로 치러진 농구영신 경기에서 삼성을 꺾고 대승을 거두며 4연승과 함께 선두를 질주했습니다.",
-      "url": "https://www.yna.co.kr/view/AKR20261231165051007",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-31T14:25:44Z",
-      "storyKey": "프로농구정관장농구영신최초12위맞대결대승선두질주종합",
+      "category": "과학",
+      "publishedAt": "2026-12-31T15:52:16Z",
+      "storyKey": "partyattheartemislaunchpadphotoofthedayfordec312026",
       "isNew": true
     },
     {
       "title": "2027년 사분의자리 유성우 관측 안내",
-      "summary": "2027년에 찾아오는 사분의자리 유성우를 관측하는 방법에 대한 내용입니다.",
+      "summary": "2027년에 찾아오는 사분의자리 유성우 관측에 대한 정보를 제공한다.",
       "url": "https://www.amsmeteors.org/2026/12/viewing-the-2027-quadrantid-meteor-shower/",
       "source": "American Meteor Society",
       "country": "미국",
       "category": "사회",
       "publishedAt": "2026-12-31T14:10:04Z",
       "storyKey": "viewingthe2027quadrantidmeteorshower",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "S&P 500 지수 운영의 숨겨진 구조와 투자자 인식",
-      "summary": "대다수 투자자들이 생각하는 것과 다른 S&P 500 지수의 백스테이지 운영 구조를 살펴봅니다.",
+      "title": "S&P 500 지수는 생각보다 수동적이지 않다: 백스테이지의 진실",
+      "summary": "S&P 500 지수가 운용되는 과정에서 무대 뒤편에서 일어나는 실제 작동 방식을 설명한다.",
       "url": "https://www.nasdaq.com/articles/sp-500-isnt-passive-most-investors-think-heres-what-happens-behind-scenes",
       "source": "Nasdaq",
       "country": "미국",
@@ -222,30 +266,30 @@
       "isNew": false
     },
     {
-      "title": "석유 최고가격제 새해 첫날 휘발유부터 해제, 경유·등유는 동결 연장",
-      "summary": "10개월 만에 휘발유 최고가격제가 해제되어 가격이 더 내려갈 것으로 보이며, 경유와 등유는 가격이 동결 연장되었습니다.",
-      "url": "https://www.hani.co.kr/arti/economy/economy_general/1294563.html",
+      "title": "저커버그가 영입한 ‘29살 천재’ 메타 AI 수장 “인간은 저능아” 막말 논란",
+      "summary": "메타의 29세 AI 수장이 인간을 비하하는 발언을 해 논란이 일고 있다.",
+      "url": "https://www.hani.co.kr/arti/international/international_general/1294431.html",
       "source": "한겨레",
       "country": "한국",
-      "category": "경제",
-      "publishedAt": "2026-12-31T12:43:00Z",
-      "storyKey": "석유최고가격제새해첫날휘발유부터풀린다경유등유는연장",
-      "isNew": false
-    },
-    {
-      "title": "2026년 12월 최고의 혁신적인 기술 가젯 소개",
-      "summary": "에스콰이어와 가디언 등 매체들이 2026년을 빛낸 혁신적인 소비자 가젯과 주요 기술 트렌드를 조명했습니다.",
-      "url": "https://gizmodo.com/best-gadgets-december-2026-2000858234",
-      "source": "Gizmodo",
-      "country": "미국",
       "category": "기술",
-      "publishedAt": "2026-12-31T11:00:55Z",
-      "storyKey": "thebestgadgetsofdecember2026",
+      "publishedAt": "2026-12-31T13:11:00Z",
+      "storyKey": "저커버그가영입한29살천재메타ai수장인간은저능아막말논란",
       "isNew": true
     },
     {
-      "title": "국민의힘 필리버스터 중단 및 지방세 관련 법안 처리",
-      "summary": "여야가 시한을 앞두고 임시 국무회의와 본회의를 열어 일몰법 5건을 처리했습니다.",
+      "title": "2026년 최고의 천문학 이미지로 떠나는 우주 시간 여행",
+      "summary": "2026년 한 해 동안 전 세계 포토그래퍼들이 포착한 최고의 우주 이미지와 과학적 발견들을 조명했다.",
+      "url": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
+      "source": "Space",
+      "country": "미국",
+      "category": "과학",
+      "publishedAt": "2026-12-31T11:00:00Z",
+      "storyKey": "travelthroughcosmictimewiththebestastronomyimagesof2026",
+      "isNew": true
+    },
+    {
+      "title": "국민의힘 \"밤 8시 필리버스터 중단… 지방세·지방세기본법 처리\"",
+      "summary": "여야가 일몰 시한을 코앞에 두고 필리버스터를 일시 중단한 뒤 지방세 관련 일몰법들을 가까스로 처리했다.",
       "url": "https://imnews.imbc.com/news/2026/politics/article/10004533_36911.html",
       "source": "MBC 뉴스",
       "country": "한국",
@@ -255,52 +299,19 @@
       "isNew": false
     },
     {
-      "title": "울산 HD, 창단 첫 외국인 사령탑으로 호주 국대 출신 포포비치 감독 선임",
-      "summary": "울산 HD가 창단 43년 만에 처음으로 호주 국가대표팀을 이끌었던 포포비치 감독을 외국인 사령탑으로 선임했습니다.",
-      "url": "https://www.newspim.com/news/view/20261231000875",
-      "source": "뉴스핌",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2026-12-31T10:00:00Z",
-      "storyKey": "프로축구울산호주국대포포비치감독선임창단43년만에첫외국인사령탑",
-      "isNew": true
-    },
-    {
-      "title": "2027년 관측할 수 있는 일식, 슈퍼문, 유성우 등 주요 천문 현상",
-      "summary": "2027년에 예정된 세기의 일식을 포함한 다양한 천문 현상과 우주 탐사 임무 일정이 공개되었습니다.",
-      "url": "https://www.cnn.com/2026/12/31/science/celestial-events-supermoons-meteor-showers-2027",
-      "source": "CNN",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-31T09:00:21Z",
-      "storyKey": "alltheeclipsessupermoonsmeteorshowersandplanetstospotin2027",
-      "isNew": true
-    },
-    {
-      "title": "이재명 대통령 신년사, 필리버스터 지적 및 민생·통합 정치 강조",
-      "summary": "이재명 대통령이 신년사를 통해 필리버스터로 인한 일몰 법안 처리 지연을 비판하며 양극화 극복과 민생 안정을 최우선 과제로 제시했습니다.",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261231144631RX4",
-      "source": "연합뉴스TV",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2026-12-31T05:46:00Z",
-      "storyKey": "이대통령필리버스터로일몰법안처리지연국민삶망치면되겠나",
-      "isNew": true
-    },
-    {
-      "title": "가상화폐 가격 폭락으로 골머리 앓는 게임업계",
-      "summary": "가상화폐 가격이 큰 폭으로 폭락하면서 관련 게임업계가 대응책 마련에 고심하고 있습니다.",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/31/ZH4CJJIO6ZDO3FYY4TPGKBALZ4/",
-      "source": "Chosunbiz",
+      "title": "여전한 삼성전자와 어려움을 겪는 현대차의 명암",
+      "summary": "국내 주요 기업인 삼성전자와 현대차의 서로 다른 시장 상황과 흐름을 비교했다.",
+      "url": "https://www.mk.co.kr/news/economy/12246963",
+      "source": "매일경제",
       "country": "한국",
       "category": "기술",
-      "publishedAt": "2026-12-31T05:26:00Z",
-      "storyKey": "9만5989원에서21원으로가상화폐가격폭락에골머리앓는게임업계",
+      "publishedAt": "2026-12-31T06:09:29Z",
+      "storyKey": "그래도삼성전자어떡하나현대차",
       "isNew": true
     },
     {
-      "title": "경희대 AI 편입학 시험 합격 의혹 제기",
-      "summary": "경희대 인공지능이 단기간 공부하여 편입 시험에 합격했다는 의혹과 관련 복원 문항이 화제가 되었습니다.",
+      "title": "“딱 6개월 공부해 합격, 수학 30문항 복원”… 경희대 AI ‘편입냥이’ 의혹",
+      "summary": "경희대 편입 시험에 합격한 AI가 단기간 공부와 수학 문제 복원 과정에서 공정성 의혹을 받고 있다.",
       "url": "https://www.mk.co.kr/news/society/12246803",
       "source": "매일경제",
       "country": "한국",
@@ -310,73 +321,62 @@
       "isNew": false
     },
     {
-      "title": "전통적 자동차 산업의 종말 위기와 한국의 대응 지적",
-      "summary": "우리가 알던 전통적인 자동차 시대의 종말 속에서 한국 자동차 산업의 변화 대응 필요성이 제기되었습니다.",
-      "url": "https://www.chosun.com/opinion/economic_focus/2026/12/30/DMQ6UK5YR5E3LF3F3WTLYW5FBU/",
-      "source": "조선일보",
-      "country": "한국",
-      "category": "기술",
-      "publishedAt": "2026-12-30T14:37:00Z",
-      "storyKey": "경제포커스우리가알던의종말한국은모른다",
-      "isNew": true
-    },
-    {
-      "title": "2027년 새해 밤하늘을 수놓을 강력한 유성우 관측",
-      "summary": "달빛이 거의 없는 맑은 조건 속에서 2027년 새해를 여는 강력한 사분의자리 유성우가 밤하늘에서 절정을 이룰 예정입니다.",
-      "url": "https://www.cleveland.com/weather/2026/12/one-of-the-years-strongest-meteor-showers-will-kick-off-2027-under-nearly-moonless-skies.html",
-      "source": "Cleveland.com",
+      "title": "2027년 애플 출시 예정작: AI 안경, 아이폰 20, 로봇 홈뷰 등",
+      "summary": "애플이 2027년에 AI 안경, 아이폰 18 및 새로운 라인업을 출시할 것이라는 전망과 소식이 이어지고 있다.",
+      "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
+      "source": "MacRumors",
       "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-30T13:00:00Z",
-      "storyKey": "oneoftheyearsstrongestmeteorshowerswillkickoff2027undernearlymoonlessskies",
+      "category": "기술",
+      "publishedAt": "2026-12-30T21:43:59Z",
+      "storyKey": "everythingappleisreleasingin2027aiglassesiphone20robothomeviewandmore",
       "isNew": true
     }
   ],
   "briefing": [
-    "새해를 맞아 각국 정부와 정치권은 민생 경제 안정 및 주요 법안 처리에 집중하고 있습니다.",
-    "미국 증시는 연말 변동성과 부진 속에서 한 해를 마무리했으며, 한국 증권가 역시 실적 악화 우려를 겪고 있습니다.",
-    "우주 데이터센터 승인과 AI 해킹 우려 등 첨단 기술 및 인공지능 분야의 새로운 변화가 주목받고 있습니다."
+    "반도체 수출 호조와 일몰법 극적 처리 등 경제 및 정치 현안이 맞물려 연말 정국과 산업계에 큰 변화를 이끌어내고 있다.",
+    "미국 증시가 연말 금리 상승과 인플레이션 우려로 하락세와 변동성을 겪으며 한 해를 마무리했다.",
+    "우주 데이터센터 승인과 인공지능 발전 및 규제 논란 등 첨단 기술 분야의 새로운 국면이 주목받고 있다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "여야의 대립과 필리버스터 대치 속에서 민생 관련 일몰 법안들이 극적으로 처리되었습니다."
+      "summary": "여야의 일몰법 처리 협상과 대통령의 실용 국정 기조 및 트럼프 관련 행사가 주목받았다."
     },
     {
       "category": "경제",
-      "summary": "미국 증시가 변동성 큰 한 해를 마감한 가운데, 한국은 휘발유 최고가격제 해제 등 물가 안정 조치가 시행되었습니다."
+      "summary": "반도체 수출의 역대 최대 실적 달성과 함께 고금리 및 인플레이션 우려가 교차했다."
     },
     {
       "category": "기술",
-      "summary": "우주 데이터센터 설립이 승인되고 2026년을 결산하는 혁신적인 가젯과 기술 트렌드가 주목받았습니다."
+      "summary": "메타 AI 수장의 막말 논란과 애플의 차기년도 신제품 출시 전망 등이 제기됐다."
     },
     {
       "category": "문화",
-      "summary": "연말을 맞아 대중문화계에서는 지상파 연기대상 공동 수상과 인디 영화사 극장 인수 등이 화제가 되었습니다."
+      "summary": "가수 비의 미얀마 공연 강행 논란과 대중문화계 연말 소식이 전해졌다."
     },
     {
       "category": "스포츠",
-      "summary": "프로농구에서 농구영신 맞대결 대승이 나온 한편, 울산 HD가 창단 첫 외국인 감독을 선임했습니다."
+      "summary": "K리그 울산 HD의 첫 외국인 감독 선임과 양띠 스타들의 활약 기대감이 보도됐다."
     },
     {
       "category": "과학",
-      "summary": "2027년 새해를 맞아 세기의 일식을 비롯한 유성우와 슈퍼문 등 다양한 천문 관측 이벤트가 예고되었습니다."
+      "summary": "나사의 아르테미스 로켓 발사대 테스트와 2026년 주요 우주·천문 이미지들이 공개됐다."
     },
     {
       "category": "IT",
-      "summary": "주정부 차원의 사이버 보안 사고가 발생하고 우주 데이터센터 관련 승인 소식이 이어졌습니다."
+      "summary": "미 FCC의 스타클라우드 우주 데이터센터 위성 승인 소식이 전해졌다."
     },
     {
       "category": "주식",
-      "summary": "미국 증시가 4거래일 연속 하락으로 연말을 마감했고, 국내 증권사들은 롤러코스터 장세에 순이익 감소 전망을 보였습니다."
+      "summary": "미국 증시의 연말 4거래일 연속 하락과 증권사 실적 부진 전망이 이어졌다."
     },
     {
       "category": "사회",
-      "summary": "사회적 재난으로 꼽히는 양극화 문제와 함께 붉은 양의 해를 맞아 새로운 새해 좌표를 모색하는 움직임이 나타났습니다."
+      "summary": "청년층의 일자리 및 주거 위기와 양극화 문제가 화두로 떠올랐다."
     },
     {
       "category": "AI",
-      "summary": "진화하는 AI 해킹에 따른 금융자산 피해 우려와 함께 AI의 자율 수익 창출을 제한해야 한다는 주장이 제기되었습니다."
+      "summary": "인공지능의 발전 방향과 자율 수익 창출 규제 및 관련 주식 종목에 대한 관심이 높아졌다."
     }
   ]
 }
