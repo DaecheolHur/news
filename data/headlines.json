@@ -1,382 +1,382 @@
 {
-  "generatedAt": "2027-01-01T19:58:26.708084Z",
+  "generatedAt": "2027-01-02T01:15:02.250799Z",
   "items": [
     {
-      "title": "S&P 500 지수, 1941년 이후 처음으로 4개월 연속 하락하며 연말 마감",
-      "summary": "S&P 500 지수가 1941년 이후 처음으로 4개월 연속 하락세를 기록하며 한 해를 마감했다.",
+      "title": "미국과 이스라엘, 이란 최고지도자를 겨냥한 대규모 공습 재개",
+      "summary": "미국과 이스라엘이 이란을 상대로 신규 공습을 단행하며 전쟁이 다시 격화되고 있습니다.",
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+      "source": "CBS News",
+      "country": "미국",
+      "category": "정치",
+      "publishedAt": "2027-01-02T00:51:00Z",
+      "storyKey": "usisraellaunchrenewedairstrikesonirantargetingiraniansupremeleader",
+      "isNew": true
+    },
+    {
+      "title": "남부 캘리포니아 폭풍우로 로즈 보울 경기 토요일로 연기",
+      "summary": "지속되는 악천후와 고속도로 일부 붕괴 등 지역을 강타한 폭풍우로 인해 로즈 보울 경기가 토요일로 연기되었습니다.",
+      "url": "https://www.cbsnews.com/losangeles/news/rose-bowl-game-postponed-southern-california-storm/",
+      "source": "CBS News",
+      "country": "미국",
+      "category": "스포츠",
+      "publishedAt": "2027-01-02T00:44:10Z",
+      "storyKey": "rosebowlgamepostponedtosaturdayamidsoutherncaliforniastorm",
+      "isNew": true
+    },
+    {
+      "title": "플로리다 공항서 앞바퀴 접힌 채 착륙한 제트블루 여객기 비상 탈출",
+      "summary": "제트블루 항공기 전방 랜딩기어가 접힌 채 비상 착륙하면서 승객들이 비상 슬라이드를 이용해 탈출했습니다.",
+      "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+      "source": "The New York Times",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2027-01-02T00:19:28Z",
+      "storyKey": "jetblueplaneevacuatedinfloridaafterlandingwithitsnosegearup",
+      "isNew": true
+    },
+    {
+      "title": "스완지 엄지성, 새해 첫 경기서 리그 8호골 터뜨리며 5경기 연속 공격포인트 달성",
+      "summary": "엄지성이 새해 첫 경기에서 감아차기로 시즌 8호 골을 기록하며 5경기 연속 공격포인트의 상승세를 이어갔습니다.",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20270102090145TAp",
+      "source": "연합뉴스TV",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2027-01-02T00:01:00Z",
+      "storyKey": "스완지엄지성새해첫경기서리그8호골5경기연속공격포인트",
+      "isNew": true
+    },
+    {
+      "title": "AI 논문 검증 확산에 과학계는 후속 검증할 인간 과학자 부족을 우려",
+      "summary": "AI 논문 검증이 확산되는 가운데 과학계에서는 이를 후속 검증할 인간 과학자가 부족하다는 지적이 나오고 있습니다.",
+      "url": "https://www.dongascience.com/ko/news/81693",
+      "source": "DongA Science",
+      "country": "한국",
+      "category": "AI",
+      "publishedAt": "2027-01-01T23:00:00Z",
+      "storyKey": "ai논문검증확산에과학계후속검증할인간과학자부족",
+      "isNew": true
+    },
+    {
+      "title": "뉴욕주의 2027년 새 법안들, 인공지능과 소셜미디어 및 보험 분야 규정 다뤄",
+      "summary": "뉴욕주에서 인공지능과 소셜미디어, 보험 등을 다루는 새로운 2027년 법안들이 마련되었습니다.",
+      "url": "https://www.cbsnews.com/newyork/news/new-york-new-laws-2027/",
+      "source": "CBS News",
+      "country": "미국",
+      "category": "AI",
+      "publishedAt": "2027-01-01T22:43:07Z",
+      "storyKey": "new2027lawsinnewyorkaddressartificialintelligencesocialmediainsuranceandmore",
+      "isNew": true
+    },
+    {
+      "title": "주가조작 합동대응단, 허위공시 부당이득 혐의로 코스닥 '알파AI' 압수수색",
+      "summary": "주가조작 합동대응단이 허위 공시를 통해 부당 이득을 챙긴 혐의로 코스닥 상장사 알파AI를 압수수색했습니다.",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8607478&ref=A",
+      "source": "KBS 뉴스",
+      "country": "한국",
+      "category": "주식",
+      "publishedAt": "2027-01-01T22:08:48Z",
+      "storyKey": "주가조작합동대응단코스닥알파ai압수수색허위공시로부당이득",
+      "isNew": true
+    },
+    {
+      "title": "목돈 없어 찾은 2평 고시원, 평당 월세는 강남 아파트 웃돌아",
+      "summary": "목돈이 부족해 찾게 되는 2평 고시원의 평당 월세가 강남 아파트 가격을 웃돌고 있습니다.",
+      "url": "https://www.news1.kr/realestate/general/6404639",
+      "source": "뉴스1",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2027-01-01T22:05:00Z",
+      "storyKey": "목돈없어찾은2평고시원평당월세는강남아파트웃돈다",
+      "isNew": true
+    },
+    {
+      "title": "S&P 500 전망: 시장 약세 다시 찾아오나",
+      "summary": "S&P 500 지수의 향방을 두고 시장의 약세가 다시 이어질지에 대한 우려가 제기되고 있습니다.",
+      "url": "https://www.stonex.com/en-gb/news-and-analysis/sandp-500-forecast-is-market-weakness-taking-over-again/",
+      "source": "www.stonex.com",
+      "country": "미국",
+      "category": "주식",
+      "publishedAt": "2027-01-01T21:45:41Z",
+      "storyKey": "sp500forecastismarketweaknesstakingoveragain",
+      "isNew": true
+    },
+    {
+      "title": "시골 공동체 프로필: 미네소타주 세인트클라우드 탐구",
+      "summary": "미네소타주 세인트클라우드의 지역 사회와 특징을 조명합니다.",
+      "url": "https://news.va.gov/151959/rural-community-exploring-st-cloud-minnesota/",
+      "source": "VA News (.gov)",
+      "country": "미국",
+      "category": "IT",
+      "publishedAt": "2027-01-01T21:30:00Z",
+      "storyKey": "ruralcommunityprofileexploringstcloudminnesota",
+      "isNew": true
+    },
+    {
+      "title": "GS칼텍스 이영택 감독 \"권민지 대신 유서연 기용한 내 판단이 틀렸다\"",
+      "summary": "최하위 팀 SOOP에 패하며 창단 첫 연승을 허용한 GS칼텍스 이영택 감독이 경기 결과에 대해 자신의 판단 실수를 인정했습니다.",
+      "url": "https://www.newspim.com/news/view/20270101000203",
+      "source": "뉴스핌",
+      "country": "한국",
+      "category": "스포츠",
+      "publishedAt": "2027-01-01T20:00:00Z",
+      "storyKey": "핌in장충권민지대신유서연gs칼텍스이영택감독결과적으로내판단이틀렸다",
+      "isNew": true
+    },
+    {
+      "title": "S&P 500, 연말 기준 4개월 연속 하락… 1941년 이후 처음",
+      "summary": "S&P 500 지수가 연말을 맞아 4개월 연속 하락세를 기록하며 1941년 이래 드문 부진을 보였습니다.",
       "url": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/",
       "source": "The Motley Fool",
       "country": "미국",
       "category": "주식",
       "publishedAt": "2027-01-01T19:52:24Z",
       "storyKey": "thesp500justfell4monthsinarowtoendtheyearthathasnthappenedsince1941",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "미국 남부 캘리포니아의 극심한 폭우로 로즈볼 경기 연기",
-      "summary": "지속적인 폭우가 남부 캘리포니아 지역을 강타하면서 로즈볼 경기가 토요일로 연기되었다.",
-      "url": "https://www.latimes.com/california/live/extreme-storms-slam-into-southern-california",
-      "source": "Los Angeles Times",
+      "title": "댄싱 위드 더 스타 발 쳔코프스키, 알몸으로 무장 침입자 쫓아낸 아찔한 순간 공개",
+      "summary": "발 쳔코프스키가 집에 침입한 괴한들을 완전히 나체인 상태로 총을 들고 쫓아낸 아찔한 일화를 공개했습니다.",
+      "url": "https://www.eonline.com/news/1439204/val-chmerkovskiy-shares-naked-video-chasing-masked-intruders-with-gun",
+      "source": "E! News",
       "country": "미국",
-      "category": "스포츠",
-      "publishedAt": "2027-01-01T19:33:53Z",
-      "storyKey": "rosebowlpostponedasextremestormssoaksoutherncalifornia",
-      "isNew": true
-    },
-    {
-      "title": "캐나다, 'AI 해킹 공포'로 현금 인출 쇄도하자 당국이 불안 진화에 나서",
-      "summary": "캐나다에서 AI 해킹 공포가 확산되며 현금 인출이 쇄도하자 당국이 직접 불안 진화에 나섰다.",
-      "url": "https://www.yna.co.kr/view/AKR20270102003400072",
-      "source": "연합뉴스",
-      "country": "한국",
-      "category": "AI",
-      "publishedAt": "2027-01-01T18:59:52Z",
-      "storyKey": "캐나다ai해킹공포에현금인출쇄도당국불안진화나서",
-      "isNew": true
-    },
-    {
-      "title": "미 정보기관, 의회에 쿠바 드론 프로그램 보고… 공습 전 임박한 위협은 평가하지 않아",
-      "summary": "미 정보기관은 의회에 쿠바의 드론 프로그램을 브리핑했으나, 공습 전 쿠바의 임박한 공격 증거는 제시하지 않았다.",
-      "url": "https://apnews.com/article/united-states-cuba-trump-b122dbcad8d8a49c6a1238245b3a7799",
-      "source": "AP News",
-      "country": "미국",
-      "category": "정치",
-      "publishedAt": "2027-01-01T18:25:00Z",
-      "storyKey": "intelagenciesbriefcongressoncubadroneprogrambutdidntassessimminentthreatbeforestrike",
-      "isNew": true
-    },
-    {
-      "title": "2026년 SaaS 대폭락의 현실화와 이를 감춘 사이버 보안",
-      "summary": "2026년에 발생한 SaaS 대폭락 현상이 실제로 존재했으며, 사이버 보안 분야가 이를 가려주었다.",
-      "url": "https://www.saastr.com/the-saaspocalypse-of-2026-was-real-cybersecurity-hid-it/",
-      "source": "www.saastr.com",
-      "country": "미국",
-      "category": "IT",
-      "publishedAt": "2027-01-01T18:04:23Z",
-      "storyKey": "thesaaspocalypseof2026wasrealcybersecurityhidit",
+      "category": "문화",
+      "publishedAt": "2027-01-01T18:38:00Z",
+      "storyKey": "dwtsvalchmerkovskiysharesterrifyingmomenthechasedmaskedintruderswithagunwhilenaked",
       "isNew": true
     },
     {
       "title": "구글, 픽셀 11 가격 최대 350달러 인상",
-      "summary": "구글이 픽셀 11 시리즈의 가격을 최대 350달러까지 대폭 인상했다.",
+      "summary": "구글이 픽셀 11 프로 시리즈 등 신제품 가격을 대폭 인상했습니다.",
       "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
       "source": "The Verge",
       "country": "미국",
       "category": "기술",
       "publishedAt": "2027-01-01T18:03:32Z",
       "storyKey": "googleraisespixel11pricesbyupto350",
+      "isNew": false
+    },
+    {
+      "title": "플라우드 클라우드 외부인 접근으로 녹음 및 AI 요약 노출됐으나 고객은 파일 내용 파악 불가",
+      "summary": "플라우드 클라우드에 외부인 접근이 허용되면서 녹음과 AI 요약 파일이 열렸으나 고객들은 어떤 파일이 유출됐는지 아직 알지 못하고 있습니다.",
+      "url": "https://www.wikitree.co.kr/articles/1188372",
+      "source": "위키트리",
+      "country": "한국",
+      "category": "IT",
+      "publishedAt": "2027-01-01T18:00:00Z",
+      "storyKey": "플라우드클라우드에외부인접근녹음ai요약열렸지만어떤파일인지고객은아직모른다",
       "isNew": true
     },
     {
-      "title": "인공지능부터 실제 어리석음까지: 2027년을 향한 대담한 예측",
-      "summary": "인공지능 기술부터 실제 어리석음에 이르기까지 2027년을 바라보는 대담한 전망들이 제기되었다.",
+      "title": "인공지능부터 취향·건강·케이컬처까지, 2027년 7대 사회문화 흐름 전망",
+      "summary": "2027년을 맞아 인공지능과 취향, 건강, 케이컬처 등을 아우르는 7대 사회문화 흐름이 전망되었습니다.",
+      "url": "https://blog.naver.com/PostView.naver?blogId=mcstkorea&logNo=224534042048&redirect=Dlog",
+      "source": "Naver Blog",
+      "country": "한국",
+      "category": "사회",
+      "publishedAt": "2027-01-01T17:03:11Z",
+      "storyKey": "인공지능부터취향건강케이컬처까지2027년7대사회문화흐름전망네이버블로그",
+      "isNew": false
+    },
+    {
+      "title": "인공지능부터 극단적 우매함까지, 2027년을 향한 대담한 전망들",
+      "summary": "인공지능 기술 발전부터 사회적 현상까지 2027년에 대한 대담한 예측들이 제기되었습니다.",
       "url": "https://nhjournal.com/point-fearless-predictions-for-2027-from-artificial-intelligence-to-actual-stupidity/",
       "source": "NH Journal",
       "country": "미국",
       "category": "AI",
       "publishedAt": "2027-01-01T16:56:55Z",
       "storyKey": "pointfearlesspredictionsfor2027fromartificialintelligencetoactualstupidity",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "'슈퍼스타' 김도영·환갑 김희애·핑클 이효리… 2027 양띠 스타들이 뛴다",
-      "summary": "올림픽이나 월드컵이 없어도 2027년 붉은 양의 해를 맞아 김도영과 김희애 등 양띠 스타들이 활약을 예고하고 있다.",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102228",
-      "source": "전남일보|진일보",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2027-01-01T16:37:00Z",
-      "storyKey": "슈퍼스타김도영환갑김희애핑클이효리2027양띠가뛴다",
-      "isNew": true
-    },
-    {
-      "title": "2027년 가장 기대되는 영화 작품들",
-      "summary": "'스타워즈: 스타파이터'부터 '겨울왕국 3'까지 2027년에 개봉할 가장 흥미진진한 영화들이 주목받고 있다.",
+      "title": "스타워즈와 겨울왕국 3 등 2027년에 가장 기대되는 영화 작품들",
+      "summary": "스타워즈: 스타파이터와 겨울왕국 3를 비롯해 2027년에 개봉할 예정인 주요 기대작 영화들이 소개되었습니다.",
       "url": "https://variety.com/lists/biggest-movies-2027-most-anticipated/",
       "source": "Variety",
       "country": "미국",
       "category": "문화",
       "publishedAt": "2027-01-01T16:15:00Z",
       "storyKey": "themostanticipatedfilmsof2027",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "2027년 코스피 9000선 열리나…증권사 8곳 전망은 4300~9000",
-      "summary": "2027년 코스피 지수에 대해 증권사 8곳이 4300에서 9000 사이의 전망치를 내놓았다.",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000100308",
-      "source": "전남일보|진일보",
-      "country": "한국",
-      "category": "주식",
+      "title": "아르테미스 III와 스타십 등 2027년에 주목해야 할 우주 임무 12선",
+      "summary": "중국과 미국의 달 탐사 경쟁을 비롯해 2027년에 예정된 주요 우주 임무와 천문 현상들이 주목받고 있습니다.",
+      "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "source": "Space",
+      "country": "미국",
+      "category": "과학",
       "publishedAt": "2027-01-01T16:00:00Z",
-      "storyKey": "2027년코스피9000선열리나증권사8곳전망은43009000",
+      "storyKey": "artemisiiistarshipbluemoonandmore12spacemissionstowatchin2027",
       "isNew": true
     },
     {
-      "title": "이현중의 뭉클한 새해 인사 \"관심과 응원 덕분에 외롭지 않았다\"… NBA 도전은 계속",
-      "summary": "이현중이 새해 첫 경기에서 3점슛 4개를 포함해 12점을 올리며 역전승을 견인하고 NBA를 향한 지속적인 도전을 다짐했다.",
-      "url": "https://www.mt.co.kr/sports/2027/01/02/2027010123205890281",
-      "source": "머니투데이",
-      "country": "한국",
-      "category": "스포츠",
-      "publishedAt": "2027-01-01T15:07:15Z",
-      "storyKey": "이현중의뭉클한새해인사관심과응원덕분에먼타지에서도외롭지않았다nba도전은계속된다",
+      "title": "2027년 미국의 고등교육계에서 기대하는 여섯 가지 변화",
+      "summary": "미국 고등교육 분야가 2027년에 이루어내기를 바라는 여섯 가지 발전 방향이 제시되었습니다.",
+      "url": "https://www.forbes.com/sites/davidrosowsky/2027/01/01/six-things-we-hope-to-see-from-us-higher-education-in-2027/",
+      "source": "Forbes",
+      "country": "미국",
+      "category": "사회",
+      "publishedAt": "2027-01-01T16:00:00Z",
+      "storyKey": "sixthingswehopetoseefromushighereducationin2027",
       "isNew": true
     },
     {
-      "title": "NHN·네이버·카카오까지 공격… 전 세계 클라우드는 초비상",
-      "summary": "국내 주요 IT 기업들까지 공격에 나서면서 전 세계 클라우드 업계가 초비상 상태에 빠졌다.",
-      "url": "https://theguru.co.kr/news/article.html?no=111781",
+      "title": "NHN·네이버·카카오까지 공세… 전 세계 클라우드 시장 초비상",
+      "summary": "국내 빅테크 기업들의 클라우드 시장 진출과 함께 전 세계 클라우드 업계가 긴장하고 있습니다.",
+      "url": "https://www.theguru.co.kr/news/article.html?no=111781",
       "source": "더구루",
       "country": "한국",
       "category": "IT",
       "publishedAt": "2027-01-01T15:00:11Z",
       "storyKey": "nhn네이버카카오까지공격전세계클라우드는초비상",
-      "isNew": true
-    },
-    {
-      "title": "스페인의 고대 농부들, 7,400년 전에 돌을 구워 칼날 제작",
-      "summary": "7,400년 전 스페인 지역의 초기 농부들이 돌을 구워 도구 칼날을 만들었다.",
-      "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
-      "source": "Phys.org",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2027-01-01T15:00:01Z",
-      "storyKey": "earlyfarmersinspainbakedstonetomakeblades7400yearsago",
-      "isNew": true
-    },
-    {
-      "title": "젠슨 황, 하루 만에 1억 2,600만 달러 상당 엔비디아 주식 기부",
-      "summary": "젠슨 황이 하루 만에 1억 2,600만 달러 규모의 엔비디아 주식을 자신의 재단과 기부 펀드에 양도했다.",
-      "url": "https://fortune.com/2027/01/01/jensen-huang-nvidia-stock-donation-126-million-donor-advised-fund/",
-      "source": "Fortune",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2027-01-01T12:58:00Z",
-      "storyKey": "jensenhuangdonated126millioninnvidiastockinonedayhereswheretheshareswent",
-      "isNew": true
-    },
-    {
-      "title": "[2027 보안리더] 이원태 \"보안 부채 민낯… 대한민국 사이버보안 리셋해야\"",
-      "summary": "이원태 보안리더가 누적된 보안 부채의 실체를 지적하며 대한민국의 사이버보안을 전면 리셋해야 한다고 강조했다.",
-      "url": "https://zdnet.co.kr/view/?no=20270101215023",
-      "source": "지디넷코리아",
-      "country": "한국",
-      "category": "IT",
-      "publishedAt": "2027-01-01T12:50:23Z",
-      "storyKey": "2027보안리더이원태보안부채민낯대한민국사이버보안리셋해야",
-      "isNew": true
-    },
-    {
-      "title": "TV에서 볼 수 없는 '록인 뉴이어스 이브'? 일부 방송국의 라이언 시크레스트 방송 건너뛰기",
-      "summary": "일부 방송국들이 연말 카운트다운 방송을 송출하지 않으면서 시청자들이 대체 시청 가이드를 찾고 있다.",
-      "url": "https://www.syracuse.com/us-news/2027/01/why-wasnt-rockin-new-years-eve-on-tv-some-stations-skip-ryan-seacrest-broadcast.html",
-      "source": "Syracuse.com",
-      "country": "미국",
-      "category": "문화",
-      "publishedAt": "2027-01-01T12:43:00Z",
-      "storyKey": "rockinnewyearsevenotontvsomestationsskipryanseacrestbroadcast",
-      "isNew": true
-    },
-    {
-      "title": "올해 약 26% 하락한 엔비디아 주식, 투자자라면 1월 15일을 주목하라",
-      "summary": "엔비디아 주가가 부진한 한 해를 보낸 가운데, 분석가들은 2027년 반등 가능성을 주시하며 특정 날짜에 주목하고 있다.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-nearly-26-anyone-123321469.html",
-      "source": "Yahoo Finance",
-      "country": "미국",
-      "category": "경제",
-      "publishedAt": "2027-01-01T12:33:21Z",
-      "storyKey": "nvidiahaslostnearly26thisyearanyoneinvestinginthestockshouldcirclejan15",
-      "isNew": true
-    },
-    {
-      "title": "인공지능과 차량 공유 기업에 관한 새로운 콜로라도주 법률, 2027년 시행",
-      "summary": "인공지능과 차량 공유 기업을 규제하는 새로운 콜로라도주 법률이 2027년에 본격적으로 시행된다.",
-      "url": "https://coloradonewsline.com/2027/01/01/new-colorado-laws-2027/",
-      "source": "Colorado Newsline",
-      "country": "미국",
-      "category": "AI",
-      "publishedAt": "2027-01-01T11:07:45Z",
-      "storyKey": "newcoloradolawsonartificialintelligenceridesharecompaniesbeginin2027",
       "isNew": false
     },
     {
-      "title": "인공지능부터 취향·건강·케이-컬처까지! 2027년 7대 사회문화 흐름 전망",
-      "summary": "인공지능과 취향, 건강, K-컬처를 아우르는 2027년의 주요 사회문화적 흐름 전망이 제시되었다.",
-      "url": "https://blog.naver.com/PostView.naver?blogId=mcstkorea&logNo=224534042048&redirect=Dlog",
-      "source": "Naver Blog",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2027-01-01T11:03:11Z",
-      "storyKey": "인공지능부터취향건강케이컬처까지2027년7대사회문화흐름전망네이버블로그",
+      "title": "엔비디아 주가 선행 주가수익비율 9.3배로 떨어진 가운데 월가의 관심 시들어",
+      "summary": "엔비디아의 주가수익비율이 낮아지고 주가 부진이 이어지면서 월가의 투자 관심도가 식어가고 있습니다.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-9-3-times-forward-143714218.html",
+      "source": "Yahoo Finance",
+      "country": "미국",
+      "category": "경제",
+      "publishedAt": "2027-01-01T14:37:14Z",
+      "storyKey": "nvidiaisat93timesforwardearningsandwallstreetislosinginterest",
       "isNew": true
     },
     {
-      "title": "내란 때와 다른 학생총회, 16곳에서 115곳으로 소집 증가",
-      "summary": "내란 당시 16곳에 그쳤던 대학생 총회가 115곳으로 늘어나며 대법원장 탄핵 규탄 등 정치적 요구를 결의하고 있다.",
+      "title": "서울역 진입하던 KTX, 선로 무단 진입자와 충돌해 1명 병원 이송",
+      "summary": "서울역으로 진입하던 KTX 열차가 선로에 무단으로 들어온 20대 남성과 충돌해 1명이 중상을 입고 병원으로 옮겨졌습니다.",
+      "url": "https://www.yna.co.kr/view/AKR20270101070100004",
+      "source": "연합뉴스",
+      "country": "한국",
+      "category": "정치",
+      "publishedAt": "2027-01-01T14:03:00Z",
+      "storyKey": "서울역진입하던ktx선로진입자와충돌1명병원이송",
+      "isNew": true
+    },
+    {
+      "title": "유시은·이관희의 결혼식 예행연습 해명과 미스코리아 대서특필 소식",
+      "summary": "민폐 하객 논란에 해명한 유시은과 이관희의 결혼식 예행연습 및 미스코리아 관련 보도가 주목받고 있습니다.",
+      "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/MNRTKNBVMEYGGYRSGFRTINZSGA/",
+      "source": "Chosunbiz",
+      "country": "한국",
+      "category": "문화",
+      "publishedAt": "2027-01-01T11:38:00Z",
+      "storyKey": "민폐하객사과유시은이관희결혼식예행연습맞았다아름다운행보미스코리아도대서특필핫피플",
+      "isNew": true
+    },
+    {
+      "title": "내란 당시보다 대폭 늘어난 대학생 학생총회 소집과 향후 행보",
+      "summary": "비상시국 당시와 비교해 대학가 학생총회 소집이 크게 늘어난 가운데 학생들의 자발적인 정치적 요구가 이어지고 있습니다.",
       "url": "https://www.hani.co.kr/arti/society/society_general/1294680.html",
       "source": "한겨레",
       "country": "한국",
       "category": "정치",
       "publishedAt": "2027-01-01T09:19:00Z",
       "storyKey": "내란땐16곳그친학생총회115곳소집무엇이달라졌나",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "반도체 수출 3배 급증에 힘입어 한국, 사상 첫 '세계 4위' 수출국 도약 눈앞",
-      "summary": "반도체 호황과 역대 최대 무역 흑자에 힘입어 한국이 사상 처음으로 세계 4위 수출국 진입을 목전에 두고 있다.",
+      "title": "반도체 수출 급증에 힘입어 한국, 사상 첫 세계 4위 무역 강국 진입 눈앞",
+      "summary": "반도체 호황에 힘입어 한국의 작년 수출이 역대 최대로 마감되며 사상 첫 세계 4위 무역 강국 등극을 앞두고 있습니다.",
       "url": "https://www.hankyung.com/article/2027010152331",
       "source": "한국경제",
       "country": "한국",
       "category": "경제",
       "publishedAt": "2027-01-01T08:43:19Z",
       "storyKey": "반도체수출3배뛰더니한국사상첫세계4위눈앞",
-      "isNew": true
-    },
-    {
-      "title": "한준호 장관 프로필에 '서울대 철학과' 노출… 행안부 \"수정 중 전임자 파일 노출\"",
-      "summary": "행정안전부가 영문 프로필 수정 과정에서 전임자의 학력 파일이 잘못 노출된 해프닝이라고 해명했다.",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20270101173947g6B",
-      "source": "연합뉴스TV",
-      "country": "한국",
-      "category": "정치",
-      "publishedAt": "2027-01-01T08:39:00Z",
-      "storyKey": "한준호학력에서울대철학과행안부수정중노출",
       "isNew": false
     },
     {
-      "title": "제임스 코미를 포함해 트럼프 행정부의 표적이 된 인물들 목록",
-      "summary": "트럼프 행정부로부터 표적이 된 제임스 코미 등 주요 인물들의 명단이 공개되었다.",
-      "url": "https://abcnews.com/US/list-individuals-including-lisa-cook-targeted-trump-administration/story?id=124968309",
-      "source": "ABC News - Breaking News, Latest News and Videos",
+      "title": "슈퍼문과 유성우 및 밝은 금성이 펼쳐지는 1월의 밤하늘",
+      "summary": "1월 한 달 동안 관측할 수 있는 주요 유성우와 행성 삼중주 등 다채로운 밤하늘 천문 현상들이 예고되었습니다.",
+      "url": "https://www.forbes.com/sites/jamiecartereurope/2027/01/01/a-supermoon-meteor-shower-and-a-bright-venus-januarys-night-sky/",
+      "source": "Forbes",
       "country": "미국",
-      "category": "사회",
-      "publishedAt": "2027-01-01T08:02:10Z",
-      "storyKey": "heresalistoftheindividualsincludingjamescomeytargetedbythetrumpadministration",
-      "isNew": false
-    },
-    {
-      "title": "메르세데스-벤츠 사회공헌위원회, 전국 소방기관에 전기 SUV EQB 5대 기증",
-      "summary": "메르세데스-벤츠 사회공헌위원회가 전국 소방기관에 전기 SUV EQB 5대를 전달했다.",
-      "url": "https://auto.danawa.com/news/all/6037868?sa=X&ved=2ahUKEwjCrvfD2d3xAhWIBt4KHZLYAs0Q9QF6BAgGEAI&pcUse=y",
-      "source": "다나와 자동차",
-      "country": "한국",
-      "category": "사회",
-      "publishedAt": "2027-01-01T06:07:33Z",
-      "storyKey": "메르세데스벤츠사회공헌위원회전국소방기관에전기suveqb5대기증",
+      "category": "과학",
+      "publishedAt": "2027-01-01T07:00:00Z",
+      "storyKey": "asupermoonameteorshowerandabrightvenusjanuarysnightsky",
       "isNew": true
     },
     {
-      "title": "드리블하는 테슬라 로봇, 안에 사람이 들어있는 줄 알았다는 반응 이어져",
-      "summary": "자유롭게 드리블을 선보인 테슬라 로봇의 모습에 사람처럼 정교하다는 놀라운 반응이 나오고 있다.",
-      "url": "https://www.chosun.com/economy/tech_it/2027/01/01/WJG5QQCS4BHSLPM7VEPBA6NDRM/",
-      "source": "조선일보",
+      "title": "삼성전자와 SK하이닉스에 투자한 개인 투자자들과 고점 전 매도한 외국인",
+      "summary": "국내 반도체 대형주에 투자한 개인 투자자들이 손실을 보는 동안 외국인 투자자들은 고점 이전에 주식을 매도한 것으로 나타났습니다.",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02210726648593456&mediaCodeNo=257",
+      "source": "이데일리",
       "country": "한국",
       "category": "기술",
-      "publishedAt": "2027-01-01T03:59:42Z",
-      "storyKey": "드리블하는테슬라로봇안에사람들어있는줄",
-      "isNew": false
-    },
-    {
-      "title": "가수 비, 'VVIP석 320만 원' 미얀마 공연 강행 논란에 정치적 목적 없는 민간 행사라고 반박",
-      "summary": "미얀마 군부 미화 및 피 묻은 돈을 받았다는 비판 속에 가수 비 측이 정치적 목적 없는 민간 문화 행사라고 입장을 밝혔다.",
-      "url": "https://www.seoul.co.kr/news/life/2027/01/01/20270101500050",
-      "source": "서울신문",
-      "country": "한국",
-      "category": "문화",
-      "publishedAt": "2027-01-01T01:25:07Z",
-      "storyKey": "vvip석320만원새해공연강행한비특정세력연관사실과달라미얀마군부미화의혹반박",
+      "publishedAt": "2027-01-01T06:43:13Z",
+      "storyKey": "삼전닉스에물린개미외국인은고점전에팔았다",
       "isNew": true
     },
     {
-      "title": "미국 증시, 4거래일 연속 하락하며 2026년 부진하게 마감",
-      "summary": "미국 주식 시장이 4거래일 연속 하락세를 기록하며 2026년 거래를 마무리했다.",
-      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
-      "source": "Reuters",
-      "country": "미국",
-      "category": "주식",
-      "publishedAt": "2027-01-01T00:46:57Z",
-      "storyKey": "usstocksstumbletoend2026downforfourthstraightday",
-      "isNew": false
-    },
-    {
-      "title": "\"노벨상 받기엔 너무 다방면에 뛰어났다\"… 세계 최고 화학자의 역설",
-      "summary": "세계 최고 수준의 화학자가 너무 다양한 분야에 뛰어났다는 이유로 노벨상을 받지 못했다는 역설적인 평가가 나왔다.",
+      "title": "너무 다방면에 뛰어난 재능을 보여 노벨상을 받지 못한 세계 최고 화학자의 역설",
+      "summary": "다양한 분야에서 뛰어난 역량을 발휘했음 오히려 노벨상 수상과는 인연이 없었던 세계 최고 화학자의 사연이 조명되었습니다.",
       "url": "https://www.chosun.com/economy/science/2027/01/01/CRNEJBJBMBHMHA3KQIHBDVUHEU/",
       "source": "조선일보",
       "country": "한국",
       "category": "과학",
       "publishedAt": "2026-12-31T18:07:03Z",
       "storyKey": "노벨상받기엔너무다방면에뛰어났다세계최고화학자의역설",
-      "isNew": true
-    },
-    {
-      "title": "2026년 최고의 천문학 이미지로 떠나는 우주 시간 여행",
-      "summary": "2026년 한 해 동안 과학계에 큰 영향을 미친 혁신적인 발견들과 최고의 천문학 이미지들이 공개되었다.",
-      "url": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
-      "source": "Space",
-      "country": "미국",
-      "category": "과학",
-      "publishedAt": "2026-12-31T11:00:00Z",
-      "storyKey": "travelthroughcosmictimewiththebestastronomyimagesof2026",
       "isNew": false
     },
     {
-      "title": "삼성전자는 버티지만 현대차는 어떡하나… 업계 희비 엇갈려",
-      "summary": "국내 주요 기업들 사이에서 실적과 상황에 따라 삼성전자와 현대차의 희비가 엇갈리고 있다.",
+      "title": "삼성전자는 선방하는 반면 깊은 부진에 빠진 현대차",
+      "summary": "국내 주요 대기업 중 삼성전자는 상대적으로 양호한 흐름을 보이는 반면 현대차는 어려움을 겪고 있습니다.",
       "url": "https://www.mk.co.kr/news/economy/12246963",
       "source": "매일경제",
       "country": "한국",
       "category": "기술",
       "publishedAt": "2026-12-31T06:09:29Z",
       "storyKey": "그래도삼성전자어떡하나현대차",
-      "isNew": true
+      "isNew": false
     }
   ],
   "briefing": [
-    "반도체 수출 호조와 역대 최대 무역 흑자를 기록한 한국이 사상 첫 세계 4위 수출국 진입을 눈앞에 두고 있다.",
-    "엔비디아 주가 하락과 S&P 500 지수의 연말 부진 등 주요 증시와 빅테크 기업들이 새로운 반등 전략을 모색하고 있다.",
-    "2027년을 앞두고 AI 기술 확산에 따른 사회적 불안과 규제 도입, 그리고 각 분야의 새로운 전망과 도전이 이어지고 있다."
+    "미국과 이스라엘의 대규모 공습 재개 등 지정학적 긴장과 충돌이 국제사회 주요 뉴스로 부각되고 있습니다.",
+    "한국은 반도체 수출 호조에 힘입어 사상 첫 세계 4위 무역 강국 진입을 앞두고 있으나 일부 대기업과 증시를 둘러싼 우려도 공존하고 있습니다.",
+    "기상 악화와 교통 사고 등 안전사고 소식과 함께 2027년을 향한 과학·문화·기술 분야의 미래 전망이 다수 보도되었습니다."
   ],
   "trends": [
     {
       "category": "정치",
-      "summary": "미국 의회의 쿠바 드론 관련 정보기관 브리핑과 국내 대학가 중심의 시국 성명 등 정치적 현안이 이어지고 있다."
+      "summary": "미국과 이스라엘의 이란 공습 재개와 국내 대학가의 학생총회 소집 등 정치외교 및 사회적 갈등 보도가 이어졌습니다."
     },
     {
       "category": "경제",
-      "summary": "반도체 수출 호조로 한국이 세계 4위 수출국 도약을 앞둔 반면, 미국 증시는 연말 하락세를 기록했다."
+      "summary": "반도체 수출 호조로 한국의 무역 규모가 사상 첫 세계 4위 진입을 눈앞에 둔 반면 미국 증시의 약세 흐름도 관찰됩니다."
     },
     {
       "category": "기술",
-      "summary": "구글의 픽셀 11 가격 인상과 고대 농부들의 도구 제작 역사 등 첨단 기기부터 고고학까지 기술적 소식이 전해졌다."
+      "summary": "구글의 픽셀 11 시리즈 가격 인상과 국내 주요 대기업들의 실적 및 시장 대응 소식이 전해졌습니다."
     },
     {
       "category": "문화",
-      "summary": "가수 비의 미얀마 공연 논란과 2027년 개봉 예정인 기대작 영화 소식들이 문화계의 주목을 받고 있다."
+      "summary": "스타워즈와 겨울왕국 3 등 2027년 개봉 예정작과 연예계의 다양한 사생활 소식이 주목받았습니다."
     },
     {
       "category": "스포츠",
-      "summary": "남부 캘리포니아의 폭우로 로즈볼 경기가 연기되고, 이현중의 NBA 도전과 양띠 스타들의 활약 예고가 전해졌다."
+      "summary": "스완지의 엄지성이 새해 첫 경기에서 골을 터뜨리며 활약한 반면 캘리포니아 폭풍으로 로즈 보울 경기가 연기되었습니다."
     },
     {
       "category": "과학",
-      "summary": "2026년을 결산하는 최고의 천문학 이미지들과 다방면으로 뛰어났던 화학자의 역설적인 일화가 소개되었다."
+      "summary": "2027년에 예정된 아르테미스 III 등 주요 우주 임무와 1월 밤하늘의 천문 현상들이 소개되었습니다."
     },
     {
       "category": "IT",
-      "summary": "국내 주요 IT 기업들의 공세로 전 세계 클라우드 업계가 비상에 걸리며 보안 리셋의 필요성이 대두되었다."
+      "summary": "플라우드 클라우드의 외부인 접근 문제 발생 및 국내외 클라우드 시장의 경쟁 심화 소식이 보도되었습니다."
     },
     {
       "category": "주식",
-      "summary": "S&P 500 지수가 오랜만에 4개월 연속 하락하며 연말을 마감한 가운데, 2027년 코스피 전망이 엇갈리고 있다."
+      "summary": "주가조작 합동대응단의 알파AI 압수수색과 S&P 500의 연말 연속 하락 및 엔비디아의 투자 심리 약화가 나타났습니다."
     },
     {
       "category": "사회",
-      "summary": "메르세데스-벤츠의 소방차 기증과 2027년 사회문화 흐름 전망 및 트럼프 행정부의 표적 인물 명단이 공개되었다."
+      "summary": "고시원 월세 급등 문제와 서울역 KTX 선로 무단 침입 사고 등 민생 및 안전 관련 소식이 전해졌습니다."
     },
     {
       "category": "AI",
-      "summary": "캐나다의 AI 해킹 공포로 인한 현금 인출 쇄도와 콜로라도주의 새로운 AI 관련 법률 시행이 주목받고 있다."
+      "summary": "AI 논문 검증의 확산과 함께 검증 인력 부족 문제 및 2027년 시행될 관련 법안들이 다뤄졌습니다."
     }
   ]
 }
